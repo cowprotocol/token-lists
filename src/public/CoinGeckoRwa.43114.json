@@ -6,7 +6,7 @@
   "version": {
     "major": 0,
     "minor": 4,
-    "patch": 4
+    "patch": 5
   },
   "tokens": [
     {
@@ -67,17 +67,6 @@
     },
     {
       "chainId": 43114,
-      "address": "0xa5d465251fbcc907f5dd6bb2145488dfc6a2627b",
-      "name": "Janus Henderson Anemoy Treasury Fund",
-      "symbol": "JTRSY",
-      "decimals": 6,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/70445/large/JTRSY.png?1762078582",
-      "extensions": {
-        "assetType": "bond"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0x5954ff4099ac47c4d6d098a9216f3278bb8c9506",
       "name": "Securitize",
       "symbol": "SECZ",
@@ -86,6 +75,17 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Securitize"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xa5d465251fbcc907f5dd6bb2145488dfc6a2627b",
+      "name": "Janus Henderson Anemoy Treasury Fund",
+      "symbol": "JTRSY",
+      "decimals": 6,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/70445/large/JTRSY.png?1762078582",
+      "extensions": {
+        "assetType": "bond"
       }
     },
     {
@@ -219,18 +219,6 @@
     },
     {
       "chainId": 43114,
-      "address": "0x4193c2b9b176763f48b1ef5266aed71f6348ba81",
-      "name": "Tesla (Dinari Tokenized Stock)",
-      "symbol": "TSLA",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174917/large/dinari-logo-green-with-margin.png?1785402556",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0x7944e6f238f13740121323f837f2f1022b38525e",
       "name": "Strategy (Dinari Tokenized Stock)",
       "symbol": "MSTR",
@@ -266,18 +254,6 @@
     },
     {
       "chainId": 43114,
-      "address": "0x36e78da8653946108c83941cf5818013cca86eda",
-      "name": "Strive (Dinari Tokenized Stock)",
-      "symbol": "ASST",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175177/large/dinari-logo-green-with-margin.png?1785403475",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0x82e9e5725da9050e121d12802fcc302752abaa1a",
       "name": "State Street SPDR S&P 500 ETF Trust (Dinari Tokenized ETF)",
       "symbol": "SPY",
@@ -290,6 +266,18 @@
     },
     {
       "chainId": 43114,
+      "address": "0x36e78da8653946108c83941cf5818013cca86eda",
+      "name": "Strive (Dinari Tokenized Stock)",
+      "symbol": "ASST",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175177/large/dinari-logo-green-with-margin.png?1785403475",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0x00386cf770ba7d8aff9e650a20750f498ad83f41",
       "name": "Vanguard S&P 500 ETF (Dinari Tokenized ETF)",
       "symbol": "VOO",
@@ -297,6 +285,18 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175073/large/dinari-logo-green-with-margin.png?1785403108",
       "extensions": {
         "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x4193c2b9b176763f48b1ef5266aed71f6348ba81",
+      "name": "Tesla (Dinari Tokenized Stock)",
+      "symbol": "TSLA",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174917/large/dinari-logo-green-with-margin.png?1785402556",
+      "extensions": {
+        "assetType": "stock",
         "issuer": "Dinari"
       }
     },
@@ -374,6 +374,18 @@
     },
     {
       "chainId": 43114,
+      "address": "0x82013d59c643b91972245a2e2cbfe796cf52de1e",
+      "name": "Nike (Dinari Tokenized Stock)",
+      "symbol": "NKE",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175033/large/dinari-logo-green-with-margin.png?1785402967",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0x296f68e3896d5603c39169f116f84373f245ad72",
       "name": "abrdn Physical Silver ETF (Dinari Tokenized ETF)",
       "symbol": "SIVR",
@@ -398,13 +410,13 @@
     },
     {
       "chainId": 43114,
-      "address": "0x82013d59c643b91972245a2e2cbfe796cf52de1e",
-      "name": "Nike (Dinari Tokenized Stock)",
-      "symbol": "NKE",
+      "address": "0xd1234e7dc6c710e9f95c4eec5f90907d0db2daf1",
+      "name": "Invesco QQQ Trust, Series 1 (Dinari Tokenized ETF)",
+      "symbol": "QQQ",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175033/large/dinari-logo-green-with-margin.png?1785402967",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174974/large/dinari-logo-green-with-margin.png?1785402758",
       "extensions": {
-        "assetType": "stock",
+        "assetType": "etf",
         "issuer": "Dinari"
       }
     },
@@ -417,18 +429,6 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174908/large/dinari-logo-green-with-margin.png?1785402523",
       "extensions": {
         "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0xd1234e7dc6c710e9f95c4eec5f90907d0db2daf1",
-      "name": "Invesco QQQ Trust, Series 1 (Dinari Tokenized ETF)",
-      "symbol": "QQQ",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174974/large/dinari-logo-green-with-margin.png?1785402758",
-      "extensions": {
-        "assetType": "etf",
         "issuer": "Dinari"
       }
     },
@@ -494,6 +494,30 @@
     },
     {
       "chainId": 43114,
+      "address": "0xa771a7e3bb88846396e415cd8be920c767672aad",
+      "name": "Oracle (Dinari Tokenized Stock)",
+      "symbol": "ORCL",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175029/large/dinari-logo-green-with-margin.png?1785402953",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xe21888102558deeebc4ca875ad99b7dd7368e6b2",
+      "name": "IREN (Dinari Tokenized Stock)",
+      "symbol": "IREN",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175132/large/dinari-logo-green-with-margin.png?1785403317",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0x7ee2c4be439b9571fabc520de92ad05582492a3d",
       "name": "Coinbase Global (Dinari Tokenized Stock)",
       "symbol": "COIN",
@@ -554,11 +578,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0xe21888102558deeebc4ca875ad99b7dd7368e6b2",
-      "name": "IREN (Dinari Tokenized Stock)",
-      "symbol": "IREN",
+      "address": "0x32d96cb21be0274d66d20e78bb9f35d66438c912",
+      "name": "Taiwan Semiconductor Manufacturing (Dinari Tokenized Stock)",
+      "symbol": "TSM",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175132/large/dinari-logo-green-with-margin.png?1785403317",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175082/large/dinari-logo-green-with-margin.png?1785403140",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -578,18 +602,6 @@
     },
     {
       "chainId": 43114,
-      "address": "0xa771a7e3bb88846396e415cd8be920c767672aad",
-      "name": "Oracle (Dinari Tokenized Stock)",
-      "symbol": "ORCL",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175029/large/dinari-logo-green-with-margin.png?1785402953",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0x0f8a621bb8ad16225b41b665e09e36e87b9d7229",
       "name": "Coca-Cola (Dinari Tokenized Stock)",
       "symbol": "KO",
@@ -602,11 +614,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0x32d96cb21be0274d66d20e78bb9f35d66438c912",
-      "name": "Taiwan Semiconductor Manufacturing (Dinari Tokenized Stock)",
-      "symbol": "TSM",
+      "address": "0x421ff0997aa7e403715611dde8f977915beafdee",
+      "name": "Rocket Lab (Dinari Tokenized Stock)",
+      "symbol": "RKLB",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175082/large/dinari-logo-green-with-margin.png?1785403140",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174979/large/dinari-logo-green-with-margin.png?1785402776",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -633,18 +645,6 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175127/large/dinari-logo-green-with-margin.png?1785403299",
       "extensions": {
         "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x421ff0997aa7e403715611dde8f977915beafdee",
-      "name": "Rocket Lab (Dinari Tokenized Stock)",
-      "symbol": "RKLB",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174979/large/dinari-logo-green-with-margin.png?1785402776",
-      "extensions": {
-        "assetType": "stock",
         "issuer": "Dinari"
       }
     },
@@ -698,18 +698,6 @@
     },
     {
       "chainId": 43114,
-      "address": "0xecccaa2032ba1426b090c55a5f42e68ddff6d33b",
-      "name": "Vanguard High Dividend Yield ETF (Dinari Tokenized ETF)",
-      "symbol": "VYM",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175028/large/dinari-logo-green-with-margin.png?1785402949",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0xcae346a500bb9a6e4b58e8049928267b6ebdb1a1",
       "name": "Direxion Daily Semiconductor Bull 3X ETF (Dinari Tokenized E",
       "symbol": "SOXL",
@@ -722,13 +710,13 @@
     },
     {
       "chainId": 43114,
-      "address": "0x54e768f72a6492130b39ed120504c60e608bffad",
-      "name": "Arm Holdings (Dinari Tokenized Stock)",
-      "symbol": "ARM",
+      "address": "0xecccaa2032ba1426b090c55a5f42e68ddff6d33b",
+      "name": "Vanguard High Dividend Yield ETF (Dinari Tokenized ETF)",
+      "symbol": "VYM",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174921/large/dinari-logo-green-with-margin.png?1785402570",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175028/large/dinari-logo-green-with-margin.png?1785402949",
       "extensions": {
-        "assetType": "stock",
+        "assetType": "etf",
         "issuer": "Dinari"
       }
     },
@@ -739,6 +727,18 @@
       "symbol": "PFE",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174915/large/dinari-logo-green-with-margin.png?1785402549",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x54e768f72a6492130b39ed120504c60e608bffad",
+      "name": "Arm Holdings (Dinari Tokenized Stock)",
+      "symbol": "ARM",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174921/large/dinari-logo-green-with-margin.png?1785402570",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -806,6 +806,17 @@
     },
     {
       "chainId": 43114,
+      "address": "0xdec933e2392ad908263e70a386fbf34e703ffe8f",
+      "name": "Wrapped Backed Coinbase Global",
+      "symbol": "WBCOIN",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/54429/large/bCOIN_200p.png?1740041341",
+      "extensions": {
+        "assetType": "stock"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0xe5b19b10d3cd669f8e743fee6a5328a2ad59f26e",
       "name": "Cypherpunk Technologies (Dinari Tokenized Stock)",
       "symbol": "CYPH",
@@ -818,13 +829,13 @@
     },
     {
       "chainId": 43114,
-      "address": "0x2b3cf592a5084287ff5e0dd3169951b3a953b5a4",
-      "name": "iShares MSCI Emerging Markets ETF (Dinari Tokenized ETF)",
-      "symbol": "EEM",
+      "address": "0x2ebbd389bf504fa9f0600361ef70c15eb62cc93b",
+      "name": "Circle Internet Group (Dinari Tokenized Stock)",
+      "symbol": "CRCL",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175004/large/dinari-logo-green-with-margin.png?1785402864",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175035/large/dinari-logo-green-with-margin.png?1785402974",
       "extensions": {
-        "assetType": "etf",
+        "assetType": "stock",
         "issuer": "Dinari"
       }
     },
@@ -842,24 +853,13 @@
     },
     {
       "chainId": 43114,
-      "address": "0xdec933e2392ad908263e70a386fbf34e703ffe8f",
-      "name": "Wrapped Backed Coinbase Global",
-      "symbol": "WBCOIN",
+      "address": "0x2b3cf592a5084287ff5e0dd3169951b3a953b5a4",
+      "name": "iShares MSCI Emerging Markets ETF (Dinari Tokenized ETF)",
+      "symbol": "EEM",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/54429/large/bCOIN_200p.png?1740041341",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175004/large/dinari-logo-green-with-margin.png?1785402864",
       "extensions": {
-        "assetType": "stock"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x2ebbd389bf504fa9f0600361ef70c15eb62cc93b",
-      "name": "Circle Internet Group (Dinari Tokenized Stock)",
-      "symbol": "CRCL",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175035/large/dinari-logo-green-with-margin.png?1785402974",
-      "extensions": {
-        "assetType": "stock",
+        "assetType": "etf",
         "issuer": "Dinari"
       }
     },
@@ -870,6 +870,18 @@
       "symbol": "GME",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174947/large/dinari-logo-green-with-margin.png?1785402661",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x6c37f91dde919fa6740678bcb6222c84f6bb1adb",
+      "name": "International Business Machines (Dinari Tokenized Stock)",
+      "symbol": "IBM",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175049/large/dinari-logo-green-with-margin.png?1785403023",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -889,11 +901,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0xff86288a6cfab16f6eab36e816ca72a134ba7ac4",
-      "name": "Hut 8 (Dinari Tokenized Stock)",
-      "symbol": "HUT",
+      "address": "0x3e40426b9965c474f9363ac6ffe7f59519b698fa",
+      "name": "Berkshire Hathaway Class B (Dinari Tokenized Stock)",
+      "symbol": "BRK.B",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174995/large/dinari-logo-green-with-margin.png?1785402833",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175090/large/dinari-logo-green-with-margin.png?1785403168",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -901,11 +913,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0x3e40426b9965c474f9363ac6ffe7f59519b698fa",
-      "name": "Berkshire Hathaway Class B (Dinari Tokenized Stock)",
-      "symbol": "BRK.B",
+      "address": "0xff86288a6cfab16f6eab36e816ca72a134ba7ac4",
+      "name": "Hut 8 (Dinari Tokenized Stock)",
+      "symbol": "HUT",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175090/large/dinari-logo-green-with-margin.png?1785403168",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174995/large/dinari-logo-green-with-margin.png?1785402833",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -925,11 +937,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0x6c37f91dde919fa6740678bcb6222c84f6bb1adb",
-      "name": "International Business Machines (Dinari Tokenized Stock)",
-      "symbol": "IBM",
+      "address": "0x9662bfbae559e6b959fd02064c0eadef0d330737",
+      "name": "Palantir Technologies (Dinari Tokenized Stock)",
+      "symbol": "PLTR",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175049/large/dinari-logo-green-with-margin.png?1785403023",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175013/large/dinari-logo-green-with-margin.png?1785402896",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -942,18 +954,6 @@
       "symbol": "JNJ",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174955/large/dinari-logo-green-with-margin.png?1785402689",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x9662bfbae559e6b959fd02064c0eadef0d330737",
-      "name": "Palantir Technologies (Dinari Tokenized Stock)",
-      "symbol": "PLTR",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175013/large/dinari-logo-green-with-margin.png?1785402896",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -985,18 +985,6 @@
     },
     {
       "chainId": 43114,
-      "address": "0xee5eb208426d7e0a61719b4ed9815c5b537786dc",
-      "name": "abrdn Physical Platinum Shares ETF (Dinari Tokenized ETF)",
-      "symbol": "PPLT",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174968/large/dinari-logo-green-with-margin.png?1785402737",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0x751d24d3b6657328623d88bc196efaf11ff1bb29",
       "name": "Shell (Dinari Tokenized Stock)",
       "symbol": "SHEL",
@@ -1021,11 +1009,35 @@
     },
     {
       "chainId": 43114,
+      "address": "0xee5eb208426d7e0a61719b4ed9815c5b537786dc",
+      "name": "abrdn Physical Platinum Shares ETF (Dinari Tokenized ETF)",
+      "symbol": "PPLT",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174968/large/dinari-logo-green-with-margin.png?1785402737",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0x751ef3bc42413194e41540403419de5f585b1fbc",
       "name": "MP Materials (Dinari Tokenized Stock)",
       "symbol": "MP",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175122/large/dinari-logo-green-with-margin.png?1785403281",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xa0623a45317b50520b053e056f99e649978601fd",
+      "name": "Strategy Stride Preferred (Dinari Tokenized Stock)",
+      "symbol": "STRD",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175116/large/dinari-logo-green-with-margin.png?1785403260",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1045,18 +1057,6 @@
     },
     {
       "chainId": 43114,
-      "address": "0x2f6e0db24ac68b966364c04a1d74c2b2fa1a118a",
-      "name": "Paypal Holdings (Dinari Tokenized Stock)",
-      "symbol": "PYPL",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174916/large/dinari-logo-green-with-margin.png?1785402552",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0xfa73a951a3380243a074db5494d36a5c96da7a4a",
       "name": "ProShares UltraPro QQQ (Dinari Tokenized ETF)",
       "symbol": "TQQQ",
@@ -1064,6 +1064,30 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174990/large/dinari-logo-green-with-margin.png?1785402815",
       "extensions": {
         "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xbfb211b276788551f4531d120e0bdb5151102f69",
+      "name": "Hims & Hers Health (Dinari Tokenized Stock)",
+      "symbol": "HIMS",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175097/large/dinari-logo-green-with-margin.png?1785403193",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x7562a0076091db742fd4d328327669d2b8d644f9",
+      "name": "Roblox (Dinari Tokenized Stock)",
+      "symbol": "RBLX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174989/large/dinari-logo-green-with-margin.png?1785402812",
+      "extensions": {
+        "assetType": "stock",
         "issuer": "Dinari"
       }
     },
@@ -1086,18 +1110,6 @@
       "symbol": "LLY",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175104/large/dinari-logo-green-with-margin.png?1785403218",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0xc0fb7203304217e947506e55b8e8c9ee825e6e9f",
-      "name": "Robinhood (Dinari Tokenized Stock)",
-      "symbol": "HOOD",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174988/large/dinari-logo-green-with-margin.png?1785402808",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1129,23 +1141,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0x7562a0076091db742fd4d328327669d2b8d644f9",
-      "name": "Roblox (Dinari Tokenized Stock)",
-      "symbol": "RBLX",
+      "address": "0xc0fb7203304217e947506e55b8e8c9ee825e6e9f",
+      "name": "Robinhood (Dinari Tokenized Stock)",
+      "symbol": "HOOD",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174989/large/dinari-logo-green-with-margin.png?1785402812",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0xbfb211b276788551f4531d120e0bdb5151102f69",
-      "name": "Hims & Hers Health (Dinari Tokenized Stock)",
-      "symbol": "HIMS",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175097/large/dinari-logo-green-with-margin.png?1785403193",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174988/large/dinari-logo-green-with-margin.png?1785402808",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1165,6 +1165,18 @@
     },
     {
       "chainId": 43114,
+      "address": "0xb1b82f6a3bd2985dca337d9ee3a816fe7859fb76",
+      "name": "Sprott Funds Trust Sprott Junior Uranium Miners ETF (Dinari ",
+      "symbol": "URNJ",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175163/large/dinari-logo-green-with-margin.png?1785403426",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0xe7118dc777c5b9f95a65a5c759d1994802b5abd4",
       "name": "Exxon Mobil (Dinari Tokenized Stock)",
       "symbol": "XOM",
@@ -1177,23 +1189,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0xce05e31d034f7ecfdd908c501eb42e3ea48e5f87",
-      "name": "BlackRock (Dinari Tokenized Stock)",
-      "symbol": "BLK",
+      "address": "0x2f6e0db24ac68b966364c04a1d74c2b2fa1a118a",
+      "name": "Paypal Holdings (Dinari Tokenized Stock)",
+      "symbol": "PYPL",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174984/large/dinari-logo-green-with-margin.png?1785402794",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x09b787e54b4860fe33006dea526b42a8aaffb257",
-      "name": "Adobe (Dinari Tokenized Stock)",
-      "symbol": "ADBE",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174951/large/dinari-logo-green-with-margin.png?1785402674",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174916/large/dinari-logo-green-with-margin.png?1785402552",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1213,11 +1213,23 @@
     },
     {
       "chainId": 43114,
-      "address": "0xa7bcc2fdfc857ba3d7112346cd0cf5c919c2053e",
-      "name": "TRON (Dinari Tokenized Stock)",
-      "symbol": "TRON",
+      "address": "0x09b787e54b4860fe33006dea526b42a8aaffb257",
+      "name": "Adobe (Dinari Tokenized Stock)",
+      "symbol": "ADBE",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175050/large/dinari-logo-green-with-margin.png?1785403027",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174951/large/dinari-logo-green-with-margin.png?1785402674",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xce05e31d034f7ecfdd908c501eb42e3ea48e5f87",
+      "name": "BlackRock (Dinari Tokenized Stock)",
+      "symbol": "BLK",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174984/large/dinari-logo-green-with-margin.png?1785402794",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1249,23 +1261,23 @@
     },
     {
       "chainId": 43114,
-      "address": "0xb1b82f6a3bd2985dca337d9ee3a816fe7859fb76",
-      "name": "Sprott Funds Trust Sprott Junior Uranium Miners ETF (Dinari ",
-      "symbol": "URNJ",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175163/large/dinari-logo-green-with-margin.png?1785403426",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0x64c69324e058f9af28f7d3c10f17231236cab0b2",
       "name": "McDonald's (Dinari Tokenized Stock)",
       "symbol": "MCD",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174926/large/dinari-logo-green-with-margin.png?1785402587",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xa7bcc2fdfc857ba3d7112346cd0cf5c919c2053e",
+      "name": "TRON (Dinari Tokenized Stock)",
+      "symbol": "TRON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175050/large/dinari-logo-green-with-margin.png?1785403027",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1280,18 +1292,6 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175027/large/dinari-logo-green-with-margin.png?1785402946",
       "extensions": {
         "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0xa0623a45317b50520b053e056f99e649978601fd",
-      "name": "Strategy Stride Preferred (Dinari Tokenized Stock)",
-      "symbol": "STRD",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175116/large/dinari-logo-green-with-margin.png?1785403260",
-      "extensions": {
-        "assetType": "stock",
         "issuer": "Dinari"
       }
     },
@@ -1333,95 +1333,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0x5682c94f8beb75b5e5cb57e41fe8c2429d9d84b5",
-      "name": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
-      "symbol": "XOP",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175084/large/dinari-logo-green-with-margin.png?1785403147",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x1bc1b7b658ed3af23eb1ee0a39ebb43ff23ae576",
-      "name": "Procter & Gamble (Dinari Tokenized Stock)",
-      "symbol": "PG",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174958/large/dinari-logo-green-with-margin.png?1785402699",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x78b5fd139d69a1097fc4956202a055297d39de48",
-      "name": "ARK 21 Bitcoin ETF (Dinari Tokenized ETF)",
-      "symbol": "ARKB",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174937/large/dinari-logo-green-with-margin.png?1785402626",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0x2ab3f023dc8e2066d66a3d275df5ffa07c591f2b",
       "name": "2x Ether ETF (Dinari Tokenized ETF)",
       "symbol": "ETHU",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175046/large/dinari-logo-green-with-margin.png?1785403013",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x7f7a731e180f7dd4497c751afcee4f4009d9c046",
-      "name": "Walt Disney (Dinari Tokenized Stock)",
-      "symbol": "DIS",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174909/large/dinari-logo-green-with-margin.png?1785402527",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x282e10e2e85387c1f9214ecac11f0b27af3c4a36",
-      "name": "Listed Funds Trust Wahed FTSE USA Shariah ETF (Dinari Tokeni",
-      "symbol": "HLAL",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175045/large/dinari-logo-green-with-margin.png?1785403009",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x6843cb79f3b44740d84c0203f61bad2d4c1f4ab2",
-      "name": "Roundhill Magnificent Seven ETF (Dinari Tokenized ETF)",
-      "symbol": "MAGS",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175018/large/dinari-logo-green-with-margin.png?1785402914",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0xd68213853308644d016d0e120b3d2bb1f67c8126",
-      "name": "VanEck Steel ETF (Dinari Tokenized ETF)",
-      "symbol": "SLX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174942/large/dinari-logo-green-with-margin.png?1785402644",
       "extensions": {
         "assetType": "etf",
         "issuer": "Dinari"
@@ -1441,13 +1357,85 @@
     },
     {
       "chainId": 43114,
-      "address": "0x313c91e6ef96f54d90317b43c6b52bcaebb5a5fb",
-      "name": "Fold Holdings (Dinari Tokenized Stock)",
-      "symbol": "FLD",
+      "address": "0x1bc1b7b658ed3af23eb1ee0a39ebb43ff23ae576",
+      "name": "Procter & Gamble (Dinari Tokenized Stock)",
+      "symbol": "PG",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175072/large/dinari-logo-green-with-margin.png?1785403105",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174958/large/dinari-logo-green-with-margin.png?1785402699",
       "extensions": {
         "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x5682c94f8beb75b5e5cb57e41fe8c2429d9d84b5",
+      "name": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
+      "symbol": "XOP",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175084/large/dinari-logo-green-with-margin.png?1785403147",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x78b5fd139d69a1097fc4956202a055297d39de48",
+      "name": "ARK 21 Bitcoin ETF (Dinari Tokenized ETF)",
+      "symbol": "ARKB",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174937/large/dinari-logo-green-with-margin.png?1785402626",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x282e10e2e85387c1f9214ecac11f0b27af3c4a36",
+      "name": "Listed Funds Trust Wahed FTSE USA Shariah ETF (Dinari Tokeni",
+      "symbol": "HLAL",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175045/large/dinari-logo-green-with-margin.png?1785403009",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x7f7a731e180f7dd4497c751afcee4f4009d9c046",
+      "name": "Walt Disney (Dinari Tokenized Stock)",
+      "symbol": "DIS",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174909/large/dinari-logo-green-with-margin.png?1785402527",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xd68213853308644d016d0e120b3d2bb1f67c8126",
+      "name": "VanEck Steel ETF (Dinari Tokenized ETF)",
+      "symbol": "SLX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174942/large/dinari-logo-green-with-margin.png?1785402644",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x6843cb79f3b44740d84c0203f61bad2d4c1f4ab2",
+      "name": "Roundhill Magnificent Seven ETF (Dinari Tokenized ETF)",
+      "symbol": "MAGS",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175018/large/dinari-logo-green-with-margin.png?1785402914",
+      "extensions": {
+        "assetType": "etf",
         "issuer": "Dinari"
       }
     },
@@ -1525,35 +1513,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0x5013413e2224c26a9f4d1f94c0ae99debfbc54ef",
-      "name": "Direxion Daily Semiconductor Bear 3X ETF (Dinari Tokenized E",
-      "symbol": "SOXS",
+      "address": "0x313c91e6ef96f54d90317b43c6b52bcaebb5a5fb",
+      "name": "Fold Holdings (Dinari Tokenized Stock)",
+      "symbol": "FLD",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175024/large/dinari-logo-green-with-margin.png?1785402935",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x329afa0ab8e40c803f1206af8225f34261db5f85",
-      "name": "VanEck Bitcoin ETF (Dinari Tokenized ETF)",
-      "symbol": "HODL",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174935/large/dinari-logo-green-with-margin.png?1785402620",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0xc8b23d3fa71c9c8586f50d32a98a6678253c91ba",
-      "name": "American Bitcoin (Dinari Tokenized Stock)",
-      "symbol": "ABTC",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175172/large/dinari-logo-green-with-margin.png?1785403458",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175072/large/dinari-logo-green-with-margin.png?1785403105",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1573,11 +1537,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0x005b3d7a44e5bab3bd4df66fd71cc7089af5c776",
-      "name": "Applied Digital (Dinari Tokenized Stock)",
-      "symbol": "APLD",
+      "address": "0xc8b23d3fa71c9c8586f50d32a98a6678253c91ba",
+      "name": "American Bitcoin (Dinari Tokenized Stock)",
+      "symbol": "ABTC",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175156/large/dinari-logo-green-with-margin.png?1785403401",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175172/large/dinari-logo-green-with-margin.png?1785403458",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1609,13 +1573,25 @@
     },
     {
       "chainId": 43114,
-      "address": "0x77695f942f3ebfa5a92c0dad6a5e9a4612ea30fe",
-      "name": "Twenty One Capital (Dinari Tokenized Stock)",
-      "symbol": "XXI",
+      "address": "0x005b3d7a44e5bab3bd4df66fd71cc7089af5c776",
+      "name": "Applied Digital (Dinari Tokenized Stock)",
+      "symbol": "APLD",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175012/large/dinari-logo-green-with-margin.png?1785402892",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175156/large/dinari-logo-green-with-margin.png?1785403401",
       "extensions": {
         "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x329afa0ab8e40c803f1206af8225f34261db5f85",
+      "name": "VanEck Bitcoin ETF (Dinari Tokenized ETF)",
+      "symbol": "HODL",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174935/large/dinari-logo-green-with-margin.png?1785402620",
+      "extensions": {
+        "assetType": "etf",
         "issuer": "Dinari"
       }
     },
@@ -1626,18 +1602,6 @@
       "symbol": "PH",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175067/large/dinari-logo-green-with-margin.png?1785403087",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0xf9879f509cc783a67126a37a665d2d592f339278",
-      "name": "Alibaba Group Holding (Dinari Tokenized Stock)",
-      "symbol": "BABA",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175165/large/dinari-logo-green-with-margin.png?1785403433",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1657,6 +1621,18 @@
     },
     {
       "chainId": 43114,
+      "address": "0xf9879f509cc783a67126a37a665d2d592f339278",
+      "name": "Alibaba Group Holding (Dinari Tokenized Stock)",
+      "symbol": "BABA",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175165/large/dinari-logo-green-with-margin.png?1785403433",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0x653e68794227f860808b0bc1a31749e99a2cd441",
       "name": "D-Wave Quantum (Dinari Tokenized Stock)",
       "symbol": "QBTS",
@@ -1669,11 +1645,35 @@
     },
     {
       "chainId": 43114,
-      "address": "0xaaded2b650b542212df90baabb784435d9fcb1ae",
-      "name": "Bit Digital (Dinari Tokenized Stock)",
-      "symbol": "BTBT",
+      "address": "0x77695f942f3ebfa5a92c0dad6a5e9a4612ea30fe",
+      "name": "Twenty One Capital (Dinari Tokenized Stock)",
+      "symbol": "XXI",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175124/large/dinari-logo-green-with-margin.png?1785403288",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175012/large/dinari-logo-green-with-margin.png?1785402892",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x2b0f12497bd48c8300e29bf67b83569cb963098b",
+      "name": "Kratos Defense and Security Solutions (Dinari Tokenized Stoc",
+      "symbol": "KTOS",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175101/large/dinari-logo-green-with-margin.png?1785403207",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x6cf16148943b6f2d31a510885841925545a4f989",
+      "name": "Netcapital (Dinari Tokenized Stock)",
+      "symbol": "NCPL",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175041/large/dinari-logo-green-with-margin.png?1785402995",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1705,11 +1705,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0xaa353fefc1b8ca05fa699543b374d03567eafe7c",
-      "name": "Global X Funds Global X Robotics & Artificial Intelligence E",
-      "symbol": "BOTZ",
+      "address": "0x5013413e2224c26a9f4d1f94c0ae99debfbc54ef",
+      "name": "Direxion Daily Semiconductor Bear 3X ETF (Dinari Tokenized E",
+      "symbol": "SOXS",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175076/large/dinari-logo-green-with-margin.png?1785403119",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175024/large/dinari-logo-green-with-margin.png?1785402935",
       "extensions": {
         "assetType": "etf",
         "issuer": "Dinari"
@@ -1717,13 +1717,13 @@
     },
     {
       "chainId": 43114,
-      "address": "0x2b0f12497bd48c8300e29bf67b83569cb963098b",
-      "name": "Kratos Defense and Security Solutions (Dinari Tokenized Stoc",
-      "symbol": "KTOS",
+      "address": "0xaa353fefc1b8ca05fa699543b374d03567eafe7c",
+      "name": "Global X Funds Global X Robotics & Artificial Intelligence E",
+      "symbol": "BOTZ",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175101/large/dinari-logo-green-with-margin.png?1785403207",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175076/large/dinari-logo-green-with-margin.png?1785403119",
       "extensions": {
-        "assetType": "stock",
+        "assetType": "etf",
         "issuer": "Dinari"
       }
     },
@@ -1777,18 +1777,6 @@
     },
     {
       "chainId": 43114,
-      "address": "0xa159af47d6c3aa5e3846cdf7de9cb18ef051522f",
-      "name": "Sony Group (Dinari Tokenized Stock)",
-      "symbol": "SONY",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175007/large/dinari-logo-green-with-margin.png?1785402875",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0xb4a0d418a150c2deb96970277332e032c79d0832",
       "name": "Invesco Exchange-Traded Fund Trust Invesco Water Resources E",
       "symbol": "PHO",
@@ -1837,6 +1825,18 @@
     },
     {
       "chainId": 43114,
+      "address": "0xa159af47d6c3aa5e3846cdf7de9cb18ef051522f",
+      "name": "Sony Group (Dinari Tokenized Stock)",
+      "symbol": "SONY",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175007/large/dinari-logo-green-with-margin.png?1785402875",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0xb970ed047600e24e2428cbef20e074e5a593ce1b",
       "name": "AMC ENTERTAINMENT HOLDINGS (Dinari Tokenized Stock)",
       "symbol": "AMC",
@@ -1854,18 +1854,6 @@
       "symbol": "WEAT",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174943/large/dinari-logo-green-with-margin.png?1785402647",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x704dffb5165fbde372db380add0fc856eaff1311",
-      "name": "Global X Uranium ETF (Dinari Tokenized ETF)",
-      "symbol": "URA",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175151/large/dinari-logo-green-with-margin.png?1785403384",
       "extensions": {
         "assetType": "etf",
         "issuer": "Dinari"
@@ -1897,11 +1885,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0xb79509f6407061cfcceeb94cbf699e7ea5a346f9",
-      "name": "Starbucks (Dinari Tokenized Stock)",
-      "symbol": "SBUX",
+      "address": "0x48fae96733c9b511cfa14cb401ffc65cfd64a1cf",
+      "name": "Mastercard (Dinari Tokenized Stock)",
+      "symbol": "MA",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175001/large/dinari-logo-green-with-margin.png?1785402854",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175015/large/dinari-logo-green-with-margin.png?1785402903",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1909,11 +1897,23 @@
     },
     {
       "chainId": 43114,
-      "address": "0xe7ed64e9ba778e0814f911f59ed14989151bc4d4",
-      "name": "Quantumscape (Dinari Tokenized Stock)",
-      "symbol": "QS",
+      "address": "0x704dffb5165fbde372db380add0fc856eaff1311",
+      "name": "Global X Uranium ETF (Dinari Tokenized ETF)",
+      "symbol": "URA",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175066/large/dinari-logo-green-with-margin.png?1785403084",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175151/large/dinari-logo-green-with-margin.png?1785403384",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xb79509f6407061cfcceeb94cbf699e7ea5a346f9",
+      "name": "Starbucks (Dinari Tokenized Stock)",
+      "symbol": "SBUX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175001/large/dinari-logo-green-with-margin.png?1785402854",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1933,23 +1933,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0x48fae96733c9b511cfa14cb401ffc65cfd64a1cf",
-      "name": "Mastercard (Dinari Tokenized Stock)",
-      "symbol": "MA",
+      "address": "0xe7ed64e9ba778e0814f911f59ed14989151bc4d4",
+      "name": "Quantumscape (Dinari Tokenized Stock)",
+      "symbol": "QS",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175015/large/dinari-logo-green-with-margin.png?1785402903",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x6cf16148943b6f2d31a510885841925545a4f989",
-      "name": "Netcapital (Dinari Tokenized Stock)",
-      "symbol": "NCPL",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175041/large/dinari-logo-green-with-margin.png?1785402995",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175066/large/dinari-logo-green-with-margin.png?1785403084",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1968,11 +1956,35 @@
     },
     {
       "chainId": 43114,
+      "address": "0x77eb61b64c333b11bfa69ac38cec99a0c38fa9d7",
+      "name": "GraniteShares ETF Trust GraniteShares 2x Short NVDA Daily ET",
+      "symbol": "NVD",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175096/large/dinari-logo-green-with-margin.png?1785403189",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0x49cfef3288d81ae2ca4956bd90f881dc7f662c38",
       "name": "Ford Motor (Dinari Tokenized Stock)",
       "symbol": "F",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175002/large/dinari-logo-green-with-margin.png?1785402858",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xaaded2b650b542212df90baabb784435d9fcb1ae",
+      "name": "Bit Digital (Dinari Tokenized Stock)",
+      "symbol": "BTBT",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175124/large/dinari-logo-green-with-margin.png?1785403288",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -1987,18 +1999,6 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175051/large/dinari-logo-green-with-margin.png?1785403030",
       "extensions": {
         "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x77eb61b64c333b11bfa69ac38cec99a0c38fa9d7",
-      "name": "GraniteShares ETF Trust GraniteShares 2x Short NVDA Daily ET",
-      "symbol": "NVD",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175096/large/dinari-logo-green-with-margin.png?1785403189",
-      "extensions": {
-        "assetType": "etf",
         "issuer": "Dinari"
       }
     },
@@ -2040,6 +2040,42 @@
     },
     {
       "chainId": 43114,
+      "address": "0x2c5c46fce70e366f8255ed2725b7f988b8433aec",
+      "name": "Fidelity Total Bond ETF (Dinari Tokenized ETF)",
+      "symbol": "FBND",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175140/large/dinari-logo-green-with-margin.png?1785403345",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xe7edd6453b9656603991bc32eec03ef22a963ec7",
+      "name": "ARK Space & Defense Innovation ETF (Dinari Tokenized ETF)",
+      "symbol": "ARKX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174980/large/dinari-logo-green-with-margin.png?1785402779",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xb7c153d774258588fbb978f3a2c4209dfd4944fb",
+      "name": "Bitmine Immersion Technologies (Dinari Tokenized Stock)",
+      "symbol": "BMNR",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175158/large/dinari-logo-green-with-margin.png?1785403409",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0xb192ffaa9ce8c141a532ea24aeeb4794dbecddd6",
       "name": "Delta Air Lines (Dinari Tokenized Stock)",
       "symbol": "DAL",
@@ -2052,13 +2088,13 @@
     },
     {
       "chainId": 43114,
-      "address": "0x2c5c46fce70e366f8255ed2725b7f988b8433aec",
-      "name": "Fidelity Total Bond ETF (Dinari Tokenized ETF)",
-      "symbol": "FBND",
+      "address": "0x9e43e16b727630d765ae50d89198dc3192fa55d5",
+      "name": "Prospect Capital (Dinari Tokenized Stock)",
+      "symbol": "PSEC",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175140/large/dinari-logo-green-with-margin.png?1785403345",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175099/large/dinari-logo-green-with-margin.png?1785403200",
       "extensions": {
-        "assetType": "etf",
+        "assetType": "stock",
         "issuer": "Dinari"
       }
     },
@@ -2076,11 +2112,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0x9e43e16b727630d765ae50d89198dc3192fa55d5",
-      "name": "Prospect Capital (Dinari Tokenized Stock)",
-      "symbol": "PSEC",
+      "address": "0xca90994a982c4919c4c948c5d8bf3da60dcfdffd",
+      "name": "Amphenol (Dinari Tokenized Stock)",
+      "symbol": "APH",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175099/large/dinari-logo-green-with-margin.png?1785403200",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175071/large/dinari-logo-green-with-margin.png?1785403101",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -2112,18 +2148,6 @@
     },
     {
       "chainId": 43114,
-      "address": "0xe7edd6453b9656603991bc32eec03ef22a963ec7",
-      "name": "ARK Space & Defense Innovation ETF (Dinari Tokenized ETF)",
-      "symbol": "ARKX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174980/large/dinari-logo-green-with-margin.png?1785402779",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0xa10bbc04f00f01a879fe9dd77e618c91a43dd3bd",
       "name": "Invesco Galaxy Bitcoin ETF (Dinari Tokenized ETF)",
       "symbol": "BTCO",
@@ -2141,30 +2165,6 @@
       "symbol": "TCEHY",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175094/large/dinari-logo-green-with-margin.png?1785403182",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0xb7c153d774258588fbb978f3a2c4209dfd4944fb",
-      "name": "Bitmine Immersion Technologies (Dinari Tokenized Stock)",
-      "symbol": "BMNR",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175158/large/dinari-logo-green-with-margin.png?1785403409",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0xca90994a982c4919c4c948c5d8bf3da60dcfdffd",
-      "name": "Amphenol (Dinari Tokenized Stock)",
-      "symbol": "APH",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175071/large/dinari-logo-green-with-margin.png?1785403101",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -2203,6 +2203,18 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174933/large/dinari-logo-green-with-margin.png?1785402613",
       "extensions": {
         "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xe12712ec991dd6beb17c0e540c5634c9254fd81e",
+      "name": "Galaxy Digital (Dinari Tokenized Stock)",
+      "symbol": "GLXY",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175102/large/dinari-logo-green-with-margin.png?1785403211",
+      "extensions": {
+        "assetType": "stock",
         "issuer": "Dinari"
       }
     },
@@ -2268,18 +2280,6 @@
     },
     {
       "chainId": 43114,
-      "address": "0x9201cae04274c282cbea9e0662735515eb29041a",
-      "name": "Exodus Movement (Dinari Tokenized Stock)",
-      "symbol": "EXOD",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175141/large/dinari-logo-green-with-margin.png?1785403349",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0x2a4bd933d140d2df4e134fa3eba91a762297030f",
       "name": "CleanSpark (Dinari Tokenized Stock)",
       "symbol": "CLSK",
@@ -2328,11 +2328,47 @@
     },
     {
       "chainId": 43114,
+      "address": "0x9201cae04274c282cbea9e0662735515eb29041a",
+      "name": "Exodus Movement (Dinari Tokenized Stock)",
+      "symbol": "EXOD",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175141/large/dinari-logo-green-with-margin.png?1785403349",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xe125520f2c36294f1dfc25e98838b2e64f549508",
+      "name": "Valkyrie ETF Trust II Coin Bitcoin Mining ETF (Dinari Tokeni",
+      "symbol": "WGMI",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174925/large/dinari-logo-green-with-margin.png?1785402583",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0x381e8b294e14725ce8792051a3aec68b60f7b678",
       "name": "TJX Companies (Dinari Tokenized Stock)",
       "symbol": "TJX",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174957/large/dinari-logo-green-with-margin.png?1785402696",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x98951bd7f58cf53485b9a882f72d14b7c6bf4dda",
+      "name": "Trump Media & Technology Group (Dinari Tokenized Stock)",
+      "symbol": "DJT",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175128/large/dinari-logo-green-with-margin.png?1785403303",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -2357,6 +2393,18 @@
       "symbol": "ITA",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174982/large/dinari-logo-green-with-margin.png?1785402787",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0x1abf70f54ceddaf54b5ed05ec02c529c1fa72f7e",
+      "name": "T-Rex 2X Inverse MSTR Daily Target ETF (Dinari Tokenized ETF",
+      "symbol": "MSTZ",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175068/large/dinari-logo-green-with-margin.png?1785403091",
       "extensions": {
         "assetType": "etf",
         "issuer": "Dinari"
@@ -2400,30 +2448,6 @@
     },
     {
       "chainId": 43114,
-      "address": "0xe12712ec991dd6beb17c0e540c5634c9254fd81e",
-      "name": "Galaxy Digital (Dinari Tokenized Stock)",
-      "symbol": "GLXY",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175102/large/dinari-logo-green-with-margin.png?1785403211",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x1abf70f54ceddaf54b5ed05ec02c529c1fa72f7e",
-      "name": "T-Rex 2X Inverse MSTR Daily Target ETF (Dinari Tokenized ETF",
-      "symbol": "MSTZ",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175068/large/dinari-logo-green-with-margin.png?1785403091",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0xf371a7aa27d0b6397d586377c4efffdfb7ecc864",
       "name": "Spotify Technology (Dinari Tokenized Stock)",
       "symbol": "SPOT",
@@ -2436,35 +2460,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0x98951bd7f58cf53485b9a882f72d14b7c6bf4dda",
-      "name": "Trump Media & Technology Group (Dinari Tokenized Stock)",
-      "symbol": "DJT",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175128/large/dinari-logo-green-with-margin.png?1785403303",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0x6edc2bfd1a7a91abc520993ca52c98d9821e46d4",
       "name": "Bakkt (Dinari Tokenized Stock)",
       "symbol": "BKKT",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175080/large/dinari-logo-green-with-margin.png?1785403133",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x77932854e78ea4ae4310a8d23a98d53ca182a310",
-      "name": "MidCap Financial Investment (Dinari Tokenized Stock)",
-      "symbol": "MFIC",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175059/large/dinari-logo-green-with-margin.png?1785403058",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -2496,18 +2496,6 @@
     },
     {
       "chainId": 43114,
-      "address": "0xdc9dcd3bf257705a6b414ed4592af7d42ae35201",
-      "name": "Snap (Dinari Tokenized Stock)",
-      "symbol": "SNAP",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175100/large/dinari-logo-green-with-margin.png?1785403204",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
       "address": "0x4c2545c920d75711d8978592916725afcde67da9",
       "name": "Direxion Shares ETF Trust Direxion Daily TSLA Bull 2X ETF (D",
       "symbol": "TSLL",
@@ -2520,23 +2508,35 @@
     },
     {
       "chainId": 43114,
-      "address": "0xddd62cbb590158700eddd11564ed59a42214c529",
-      "name": "VanEck Digital Transformation ETF (Dinari Tokenized ETF)",
-      "symbol": "DAPP",
+      "address": "0x77932854e78ea4ae4310a8d23a98d53ca182a310",
+      "name": "MidCap Financial Investment (Dinari Tokenized Stock)",
+      "symbol": "MFIC",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175060/large/dinari-logo-green-with-margin.png?1785403062",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175059/large/dinari-logo-green-with-margin.png?1785403058",
       "extensions": {
-        "assetType": "etf",
+        "assetType": "stock",
         "issuer": "Dinari"
       }
     },
     {
       "chainId": 43114,
-      "address": "0xfaf72ac0e7cf6fa9f6c85c366f3943ad974472e2",
-      "name": "Coinshares Bitcoin ETF Common of Beneficial Interest (Dinari",
-      "symbol": "BRRR",
+      "address": "0xdc9dcd3bf257705a6b414ed4592af7d42ae35201",
+      "name": "Snap (Dinari Tokenized Stock)",
+      "symbol": "SNAP",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174940/large/dinari-logo-green-with-margin.png?1785402637",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175100/large/dinari-logo-green-with-margin.png?1785403204",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xddd62cbb590158700eddd11564ed59a42214c529",
+      "name": "VanEck Digital Transformation ETF (Dinari Tokenized ETF)",
+      "symbol": "DAPP",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175060/large/dinari-logo-green-with-margin.png?1785403062",
       "extensions": {
         "assetType": "etf",
         "issuer": "Dinari"
@@ -2592,6 +2592,30 @@
     },
     {
       "chainId": 43114,
+      "address": "0xb9ed2ebe38f0daaddf276908d79347525b84fa31",
+      "name": "Tidal Trust II Defiance Oil Enhanced Options Income ETF (Din",
+      "symbol": "USOY",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175075/large/dinari-logo-green-with-margin.png?1785403115",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
+      "address": "0xfaf72ac0e7cf6fa9f6c85c366f3943ad974472e2",
+      "name": "Coinshares Bitcoin ETF Common of Beneficial Interest (Dinari",
+      "symbol": "BRRR",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174940/large/dinari-logo-green-with-margin.png?1785402637",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0xcc0aa2e94b81ee481d26a5424f6051947021e647",
       "name": "Morgan Stanley Direct Lending Fund (Dinari Tokenized Stock)",
       "symbol": "MSDL",
@@ -2599,18 +2623,6 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175057/large/dinari-logo-green-with-margin.png?1785403051",
       "extensions": {
         "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0xe125520f2c36294f1dfc25e98838b2e64f549508",
-      "name": "Valkyrie ETF Trust II Coin Bitcoin Mining ETF (Dinari Tokeni",
-      "symbol": "WGMI",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174925/large/dinari-logo-green-with-margin.png?1785402583",
-      "extensions": {
-        "assetType": "etf",
         "issuer": "Dinari"
       }
     },
@@ -2676,6 +2688,18 @@
     },
     {
       "chainId": 43114,
+      "address": "0x7b009aa94261777347bd4677d2304ce0453f8e00",
+      "name": "Blackstone Secured Lending Fund (Dinari Tokenized Stock)",
+      "symbol": "BXSL",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175043/large/dinari-logo-green-with-margin.png?1785403002",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 43114,
       "address": "0x4d01943119e4cc7db6de0f012d4a171a678f07d2",
       "name": "Equinix (Dinari Tokenized Stock)",
       "symbol": "EQIX",
@@ -2724,11 +2748,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0x56be37ff55b186c9be2dca186519c96425ba3bd6",
-      "name": "iShares Ethereum Trust ETF (Dinari Tokenized ETF)",
-      "symbol": "ETHA",
+      "address": "0xf6a7e06b2ac7cf8a65200f370b277263c36c1dc5",
+      "name": "KraneShares CSI China Internet ETF (Dinari Tokenized ETF)",
+      "symbol": "KWEB",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175112/large/dinari-logo-green-with-margin.png?1785403246",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175147/large/dinari-logo-green-with-margin.png?1785403370",
       "extensions": {
         "assetType": "etf",
         "issuer": "Dinari"
@@ -2736,11 +2760,11 @@
     },
     {
       "chainId": 43114,
-      "address": "0xf6a7e06b2ac7cf8a65200f370b277263c36c1dc5",
-      "name": "KraneShares CSI China Internet ETF (Dinari Tokenized ETF)",
-      "symbol": "KWEB",
+      "address": "0x56be37ff55b186c9be2dca186519c96425ba3bd6",
+      "name": "iShares Ethereum Trust ETF (Dinari Tokenized ETF)",
+      "symbol": "ETHA",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175147/large/dinari-logo-green-with-margin.png?1785403370",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175112/large/dinari-logo-green-with-margin.png?1785403246",
       "extensions": {
         "assetType": "etf",
         "issuer": "Dinari"
@@ -2760,13 +2784,13 @@
     },
     {
       "chainId": 43114,
-      "address": "0x7b009aa94261777347bd4677d2304ce0453f8e00",
-      "name": "Blackstone Secured Lending Fund (Dinari Tokenized Stock)",
-      "symbol": "BXSL",
+      "address": "0x6721472f4ed622d906c80f858320baa46c3337fb",
+      "name": "ProShares Short S&P500 (Dinari Tokenized ETF)",
+      "symbol": "SH",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175043/large/dinari-logo-green-with-margin.png?1785403002",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175023/large/dinari-logo-green-with-margin.png?1785402932",
       "extensions": {
-        "assetType": "stock",
+        "assetType": "etf",
         "issuer": "Dinari"
       }
     },
@@ -2779,18 +2803,6 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175047/large/dinari-logo-green-with-margin.png?1785403016",
       "extensions": {
         "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0x6721472f4ed622d906c80f858320baa46c3337fb",
-      "name": "ProShares Short S&P500 (Dinari Tokenized ETF)",
-      "symbol": "SH",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175023/large/dinari-logo-green-with-margin.png?1785402932",
-      "extensions": {
-        "assetType": "etf",
         "issuer": "Dinari"
       }
     },
@@ -2897,18 +2909,6 @@
       "symbol": "YANG",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175026/large/dinari-logo-green-with-margin.png?1785402942",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 43114,
-      "address": "0xb9ed2ebe38f0daaddf276908d79347525b84fa31",
-      "name": "Tidal Trust II Defiance Oil Enhanced Options Income ETF (Din",
-      "symbol": "USOY",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175075/large/dinari-logo-green-with-margin.png?1785403115",
       "extensions": {
         "assetType": "etf",
         "issuer": "Dinari"
@@ -3533,5 +3533,5 @@
   ],
   "name": "RWA on Avalanche",
   "logoURI": "https://files.cow.fi/token-lists/images/rwa-list-logo.svg",
-  "timestamp": "2026-12-08T00:22:39.924Z"
+  "timestamp": "2026-12-09T00:22:23.109Z"
 }
