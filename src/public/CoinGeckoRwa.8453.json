@@ -6,7 +6,7 @@
   "version": {
     "major": 1,
     "minor": 10,
-    "patch": 4
+    "patch": 5
   },
   "tokens": [
     {
@@ -479,6 +479,17 @@
     },
     {
       "chainId": 8453,
+      "address": "0xb145b8e9c02193d55454f534f917cabe704fa042",
+      "name": "Auxite Reserve",
+      "symbol": "AUXR",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174810/large/AUXR_logo_200_current.png?1785001381",
+      "extensions": {
+        "assetType": "commodity"
+      }
+    },
+    {
+      "chainId": 8453,
       "address": "0xb200000000000000000000fc737aea6196ab5a4c",
       "name": "Broadcom Inc. (Coinbase Tokenized Stock)",
       "symbol": "AVGOC",
@@ -523,17 +534,6 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Coinbase"
-      }
-    },
-    {
-      "chainId": 8453,
-      "address": "0xb145b8e9c02193d55454f534f917cabe704fa042",
-      "name": "Auxite Reserve",
-      "symbol": "AUXR",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174810/large/AUXR_logo_200_current.png?1785001381",
-      "extensions": {
-        "assetType": "commodity"
       }
     },
     {
@@ -753,6 +753,18 @@
     },
     {
       "chainId": 8453,
+      "address": "0x6aed8b1acfb04f4e0e6db580f12ff41438a394e5",
+      "name": "FGI Industries (ST0x Tokenized Stock)",
+      "symbol": "WTFGI",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102178262/large/FGI.png?1789229573",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "ST0x"
+      }
+    },
+    {
+      "chainId": 8453,
       "address": "0x31c2c14134e6e3b7ef9478297f199331133fc2d8",
       "name": "State Street SPDR Portfolio S&P 500 ETF ST0x",
       "symbol": "WTSPYM",
@@ -777,14 +789,14 @@
     },
     {
       "chainId": 8453,
-      "address": "0x6aed8b1acfb04f4e0e6db580f12ff41438a394e5",
-      "name": "FGI Industries (ST0x Tokenized Stock)",
-      "symbol": "WTFGI",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102178262/large/FGI.png?1789229573",
+      "address": "0xb2000000000000000000007790ed6e48e06ed935",
+      "name": "GameStop Corp. (Coinbase Tokenized Stock)",
+      "symbol": "GMEC",
+      "decimals": 8,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102179174/large/GMEc-icon-200.png?1791300346",
       "extensions": {
         "assetType": "stock",
-        "issuer": "ST0x"
+        "issuer": "Coinbase"
       }
     },
     {
@@ -833,18 +845,6 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 8453,
-      "address": "0xb2000000000000000000007790ed6e48e06ed935",
-      "name": "GameStop Corp. (Coinbase Tokenized Stock)",
-      "symbol": "GMEC",
-      "decimals": 8,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102179174/large/GMEc-icon-200.png?1791300346",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Coinbase"
       }
     },
     {
@@ -1040,18 +1040,6 @@
     },
     {
       "chainId": 8453,
-      "address": "0x86820324b526cd5d389c75a6cab31a3406bdd934",
-      "name": "Intel (Dinari Tokenized Stock)",
-      "symbol": "INTC",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175014/large/dinari-logo-green-with-margin.png?1785402899",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 8453,
       "address": "0xb20000000000000000000066242d4067724cb7a1",
       "name": "Reddit, Inc. (Coinbase Tokenized Stock)",
       "symbol": "RDDTC",
@@ -1060,6 +1048,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Coinbase"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x86820324b526cd5d389c75a6cab31a3406bdd934",
+      "name": "Intel (Dinari Tokenized Stock)",
+      "symbol": "INTC",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175014/large/dinari-logo-green-with-margin.png?1785402899",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
       }
     },
     {
@@ -1592,18 +1592,6 @@
     },
     {
       "chainId": 8453,
-      "address": "0x1197e6fa778c4d13e47875bd1761c68c22c928e0",
-      "name": "Grindr (ST0x Tokenized Stock)",
-      "symbol": "WTGRND",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102178255/large/GRND.png?1789227636",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "ST0x"
-      }
-    },
-    {
-      "chainId": 8453,
       "address": "0x89cb2f89117f109a41dda05bfaea2a02f65e542b",
       "name": "Arm Holdings (Dinari Tokenized Stock)",
       "symbol": "ARM",
@@ -1612,6 +1600,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x1197e6fa778c4d13e47875bd1761c68c22c928e0",
+      "name": "Grindr (ST0x Tokenized Stock)",
+      "symbol": "WTGRND",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102178255/large/GRND.png?1789227636",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "ST0x"
       }
     },
     {
@@ -8819,5 +8819,5 @@
   ],
   "name": "RWA on Base",
   "logoURI": "https://files.cow.fi/token-lists/images/rwa-list-logo.svg",
-  "timestamp": "2026-12-13T00:23:16.210Z"
+  "timestamp": "2026-12-14T00:23:13.338Z"
 }

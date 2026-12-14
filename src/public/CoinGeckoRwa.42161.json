@@ -6,7 +6,7 @@
   "version": {
     "major": 3,
     "minor": 2,
-    "patch": 7
+    "patch": 8
   },
   "tokens": [
     {
@@ -543,17 +543,6 @@
     },
     {
       "chainId": 42161,
-      "address": "0xe72fe64840f4ef80e3ec73a1c749491b5c938cb9",
-      "name": "Nest Treasury Vault",
-      "symbol": "NTBILL",
-      "decimals": 6,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55513/large/nTBILL-token.png?1746437745",
-      "extensions": {
-        "assetType": "bond"
-      }
-    },
-    {
-      "chainId": 42161,
       "address": "0xbbcb0356bb9e6b3faa5cbf9e5f36185d53403ac9",
       "name": "Backed Coinbase Global",
       "symbol": "BCOIN",
@@ -573,6 +562,17 @@
       "extensions": {
         "assetType": "etf",
         "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0xe72fe64840f4ef80e3ec73a1c749491b5c938cb9",
+      "name": "Nest Treasury Vault",
+      "symbol": "NTBILL",
+      "decimals": 6,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55513/large/nTBILL-token.png?1746437745",
+      "extensions": {
+        "assetType": "bond"
       }
     },
     {
@@ -745,18 +745,6 @@
     },
     {
       "chainId": 42161,
-      "address": "0x04586dc15d791a9bc918f7183f0f1a3d490773c3",
-      "name": "Strategy PP Variable Tokenized Stock (Reality)",
-      "symbol": "RSTRC",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177543/large/b8aef1f927cc325a7747df795cca61de.png?1789118265",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Reality"
-      }
-    },
-    {
-      "chainId": 42161,
       "address": "0x43680abf18cf54898be84c6ef78237cfbd441883",
       "name": "Wrapped Tesla xStock",
       "symbol": "WTSLAX",
@@ -765,6 +753,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x04586dc15d791a9bc918f7183f0f1a3d490773c3",
+      "name": "Strategy PP Variable Tokenized Stock (Reality)",
+      "symbol": "RSTRC",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177543/large/b8aef1f927cc325a7747df795cca61de.png?1789118265",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Reality"
       }
     },
     {
@@ -1045,11 +1045,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0x7db0fb8a82a05929df12a952ee2fd55714d0f650",
-      "name": "PDD Holdings Tokenized Stock (Reality)",
-      "symbol": "RPDD",
+      "address": "0x7e120a8ae6a6e14c13970adcf6fe8ad1df564900",
+      "name": "BitMine Immersion Technologies Tokenized Stock (Reality)",
+      "symbol": "RBMNR",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177066/large/6c76055b9272818bb7f64cac4c2c3a04.png?1789116721",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177191/large/e825e3b09c96bfdd8fb67e3cc86f9376.png?1789117111",
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
@@ -1057,11 +1057,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0x7e120a8ae6a6e14c13970adcf6fe8ad1df564900",
-      "name": "BitMine Immersion Technologies Tokenized Stock (Reality)",
-      "symbol": "RBMNR",
+      "address": "0x7db0fb8a82a05929df12a952ee2fd55714d0f650",
+      "name": "PDD Holdings Tokenized Stock (Reality)",
+      "symbol": "RPDD",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177191/large/e825e3b09c96bfdd8fb67e3cc86f9376.png?1789117111",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177066/large/6c76055b9272818bb7f64cac4c2c3a04.png?1789116721",
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
@@ -1260,18 +1260,6 @@
     },
     {
       "chainId": 42161,
-      "address": "0xd9fc3e075d45254a1d834fea18af8041207dea0a",
-      "name": "JPMorgan Chase xStock",
-      "symbol": "JPMX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55621/large/Ticker_JPM__Company_Name_JPMorganChase__size_200x200_2x.png?1746861978",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 42161,
       "address": "0xfba9e358f9ad443236155e5c67f2aade032db7a1",
       "name": "Amazon Tokenized Stock (Reality)",
       "symbol": "RAMZN",
@@ -1328,6 +1316,18 @@
       "extensions": {
         "assetType": "etf",
         "issuer": "Reality"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0xd9fc3e075d45254a1d834fea18af8041207dea0a",
+      "name": "JPMorgan Chase xStock",
+      "symbol": "JPMX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55621/large/Ticker_JPM__Company_Name_JPMorganChase__size_200x200_2x.png?1746861978",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
       }
     },
     {
@@ -1499,11 +1499,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0xa90424d5d3e770e8644103ab503ed775dd1318fd",
-      "name": "Procter & Gamble xStock",
-      "symbol": "PGX",
+      "address": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f",
+      "name": "Moderna xStock",
+      "symbol": "MRNAX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55636/large/Ticker_PG__Company_Name_Proctor___Gamble__size_200x200_2x.png?1746863267",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175802/large/MRNA.webp?1787656673",
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
@@ -1511,11 +1511,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f",
-      "name": "Moderna xStock",
-      "symbol": "MRNAX",
+      "address": "0xa90424d5d3e770e8644103ab503ed775dd1318fd",
+      "name": "Procter & Gamble xStock",
+      "symbol": "PGX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175802/large/MRNA.webp?1787656673",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55636/large/Ticker_PG__Company_Name_Proctor___Gamble__size_200x200_2x.png?1746863267",
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
@@ -1667,14 +1667,14 @@
     },
     {
       "chainId": 42161,
-      "address": "0x266e5923f6118f8b340ca5a23ae7f71897361476",
-      "name": "Wrapped MicroStrategy xStock",
-      "symbol": "WMSTRX",
+      "address": "0x09cef543943c8092a59c4191b434cf626c43a324",
+      "name": "Applied Optoelectronics Tokenized Stock (Reality)",
+      "symbol": "RAAOI",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55816/large/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png?1747384309",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177004/large/ed866d5629533fd2fd52f756bfa50656.png?1789116379",
       "extensions": {
         "assetType": "stock",
-        "issuer": "xStocks"
+        "issuer": "Reality"
       }
     },
     {
@@ -1691,14 +1691,14 @@
     },
     {
       "chainId": 42161,
-      "address": "0x09cef543943c8092a59c4191b434cf626c43a324",
-      "name": "Applied Optoelectronics Tokenized Stock (Reality)",
-      "symbol": "RAAOI",
+      "address": "0x266e5923f6118f8b340ca5a23ae7f71897361476",
+      "name": "Wrapped MicroStrategy xStock",
+      "symbol": "WMSTRX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177004/large/ed866d5629533fd2fd52f756bfa50656.png?1789116379",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55816/large/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png?1747384309",
       "extensions": {
         "assetType": "stock",
-        "issuer": "Reality"
+        "issuer": "xStocks"
       }
     },
     {
@@ -1739,6 +1739,18 @@
     },
     {
       "chainId": 42161,
+      "address": "0x2f3842aec3c1e3ee6b505b1d5a7f9b794989b6bd",
+      "name": "Western Digital Tokenized Stock (Reality)",
+      "symbol": "RWDC",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177042/large/9b3a02890817e1c8b679db08b3928f61.png?1789116646",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Reality"
+      }
+    },
+    {
+      "chainId": 42161,
       "address": "0x31c0c2c39d606e2cac9284a5c27a8ffdde31578e",
       "name": "Proshares Ultra CRC Tokenized Stock (Reality)",
       "symbol": "RCRCA",
@@ -1756,18 +1768,6 @@
       "symbol": "RMCD",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102177219/large/70957bb6c4531fcfd1cd752341d8aa9f.png?1789117201",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Reality"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0x2f3842aec3c1e3ee6b505b1d5a7f9b794989b6bd",
-      "name": "Western Digital Tokenized Stock (Reality)",
-      "symbol": "RWDC",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177042/large/9b3a02890817e1c8b679db08b3928f61.png?1789116646",
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
@@ -1799,18 +1799,6 @@
     },
     {
       "chainId": 42161,
-      "address": "0x63ad27614231767c8c489745b9145272de50d09b",
-      "name": "Wrapped Microsoft xStock",
-      "symbol": "WMSFTX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55815/large/Ticker_MSFT__Company_Name_Microsoft_Inc.__size_200x200_2x.png?1747384293",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 42161,
       "address": "0xa81bb1f785d2fa02284bde4d01a057def801cdf8",
       "name": "Super Micro Computer Tokenized Stock (Reality)",
       "symbol": "RSMCI",
@@ -1819,6 +1807,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x63ad27614231767c8c489745b9145272de50d09b",
+      "name": "Wrapped Microsoft xStock",
+      "symbol": "WMSFTX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55815/large/Ticker_MSFT__Company_Name_Microsoft_Inc.__size_200x200_2x.png?1747384293",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
       }
     },
     {
@@ -2111,18 +2111,6 @@
     },
     {
       "chainId": 42161,
-      "address": "0xdba228936f4079daf9aa906fd48a87f2300405f4",
-      "name": "Danaher xStock",
-      "symbol": "DHRX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55648/large/Ticker_DHR__Company_Name_SP500__size_200x200_2x.png?1746864250",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 42161,
       "address": "0x98b41a04a1eaeed0c4bfac33e23777e7dd1df9ce",
       "name": "Arm Holdings plc Tokenized Stock (Reality)",
       "symbol": "RARM",
@@ -2131,6 +2119,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0xdba228936f4079daf9aa906fd48a87f2300405f4",
+      "name": "Danaher xStock",
+      "symbol": "DHRX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55648/large/Ticker_DHR__Company_Name_SP500__size_200x200_2x.png?1746864250",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
       }
     },
     {
@@ -2207,11 +2207,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0x4d0ba049c430a7a80a61e7ebdf50b6daac6c3bd6",
-      "name": "SHEIN xStock",
-      "symbol": "SHEINX",
+      "address": "0x44e49dde02c954cd9b67923af7b1070412e8f34e",
+      "name": "Vida Global xStock",
+      "symbol": "VIDAX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102176611/large/sheinxstock.png?1788327462",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176425/large/VIDAx.png?1787822930",
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
@@ -2219,11 +2219,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0x44e49dde02c954cd9b67923af7b1070412e8f34e",
-      "name": "Vida Global xStock",
-      "symbol": "VIDAX",
+      "address": "0x4d0ba049c430a7a80a61e7ebdf50b6daac6c3bd6",
+      "name": "SHEIN xStock",
+      "symbol": "SHEINX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102176425/large/VIDAx.png?1787822930",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176611/large/sheinxstock.png?1788327462",
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
@@ -2699,11 +2699,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0x5b0baa23c8200266b5777c62a660b4b58e2a30f5",
-      "name": "Target Tokenized Stock (Reality)",
-      "symbol": "RTGT",
+      "address": "0x2a5cef6c3f18c8467f8d27a0ee9fd975c3ce5804",
+      "name": "Applied Digital Tokenized Stock (Reality)",
+      "symbol": "RAPLD",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177481/large/TGT.png?1789118061",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177112/large/d6541185533223abfa03b4969d3889c1.png?1789116866",
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
@@ -2711,11 +2711,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0x2a5cef6c3f18c8467f8d27a0ee9fd975c3ce5804",
-      "name": "Applied Digital Tokenized Stock (Reality)",
-      "symbol": "RAPLD",
+      "address": "0x5b0baa23c8200266b5777c62a660b4b58e2a30f5",
+      "name": "Target Tokenized Stock (Reality)",
+      "symbol": "RTGT",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177112/large/d6541185533223abfa03b4969d3889c1.png?1789116866",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177481/large/TGT.png?1789118061",
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
@@ -2831,14 +2831,14 @@
     },
     {
       "chainId": 42161,
-      "address": "0x9cfca4c22830c4b9a166b688253973969ee43d59",
-      "name": "NetApp Tokenized Stock (Reality)",
-      "symbol": "RNTAP",
+      "address": "0xb3a4e7a03c721bf9839e4fa5fbc12d025091aa04",
+      "name": "Samsung Electronics (Stove Tokenized Stock)",
+      "symbol": "SAMSUNGS",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177013/large/316ab37b9c82e06e56ddfc9e5acfe959.png?1789116407",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102179055/large/samsungs.png?1791047450",
       "extensions": {
         "assetType": "stock",
-        "issuer": "Reality"
+        "issuer": "Stove Finance"
       }
     },
     {
@@ -2848,6 +2848,18 @@
       "symbol": "RSOFI",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102177101/large/83806bf37fbdb204bd7ce97c31eef64b.png?1789116831",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Reality"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x9cfca4c22830c4b9a166b688253973969ee43d59",
+      "name": "NetApp Tokenized Stock (Reality)",
+      "symbol": "RNTAP",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177013/large/316ab37b9c82e06e56ddfc9e5acfe959.png?1789116407",
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
@@ -2887,18 +2899,6 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0xb3a4e7a03c721bf9839e4fa5fbc12d025091aa04",
-      "name": "Samsung Electronics (Stove Tokenized Stock)",
-      "symbol": "SAMSUNGS",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102179055/large/samsungs.png?1791047450",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Stove Finance"
       }
     },
     {
@@ -3191,18 +3191,6 @@
     },
     {
       "chainId": 42161,
-      "address": "0x3eda2d84dd4cee7d4cd226e4dbc9744bfb4114e8",
-      "name": "SK Hynix (Stove Tokenized Stock)",
-      "symbol": "SKHYNIXS",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102179054/large/skhynixs.png?1791047447",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Stove Finance"
-      }
-    },
-    {
-      "chainId": 42161,
       "address": "0x953707d7a1cb30cc5c636bda8eaebe410341eb14",
       "name": "Wrapped Robinhood xStock",
       "symbol": "WHOODX",
@@ -3211,6 +3199,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x3eda2d84dd4cee7d4cd226e4dbc9744bfb4114e8",
+      "name": "SK Hynix (Stove Tokenized Stock)",
+      "symbol": "SKHYNIXS",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102179054/large/skhynixs.png?1791047447",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Stove Finance"
       }
     },
     {
@@ -3707,18 +3707,6 @@
     },
     {
       "chainId": 42161,
-      "address": "0xac85d37acbadca37545e21ab0fb991bce8c1187c",
-      "name": "Wrapped Amazon xStock",
-      "symbol": "WAMZNX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55774/large/Ticker_AMZN__Company_Name_Amazon.com_Inc.__size_200x200_2x.png?1747331302",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 42161,
       "address": "0xa03c3ebd2ee9e1ec9b8f83f5975fad0376492b4a",
       "name": "abrdn Physical Palladium Shares ETF Tokenized Stock (Reality",
       "symbol": "RPALL",
@@ -3775,6 +3763,18 @@
       "extensions": {
         "assetType": "etf",
         "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0xac85d37acbadca37545e21ab0fb991bce8c1187c",
+      "name": "Wrapped Amazon xStock",
+      "symbol": "WAMZNX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55774/large/Ticker_AMZN__Company_Name_Amazon.com_Inc.__size_200x200_2x.png?1747331302",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
       }
     },
     {
@@ -3911,6 +3911,30 @@
     },
     {
       "chainId": 42161,
+      "address": "0x64b17f404a0a67795f5362411c74069a44a49407",
+      "name": "JD.com Tokenized Stock (Reality)",
+      "symbol": "RJD",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177134/large/4217c68f3d655d2aabb79786b38954f6.png?1789116936",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Reality"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0x9a2486fbe7bc17c9100be65c31abe7c9bf84c23c",
+      "name": "Wrapped Coca-Cola xStock",
+      "symbol": "WKOX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55806/large/Ticker_COKE__Company_Name_CokeCola__size_200x200_2x.png?1747384070",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 42161,
       "address": "0x0dab3b3909b6335f218d40fa25e29653727ec4dd",
       "name": "Adobe Tokenized Stock (Reality)",
       "symbol": "RADBE",
@@ -3947,18 +3971,6 @@
     },
     {
       "chainId": 42161,
-      "address": "0x64b17f404a0a67795f5362411c74069a44a49407",
-      "name": "JD.com Tokenized Stock (Reality)",
-      "symbol": "RJD",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177134/large/4217c68f3d655d2aabb79786b38954f6.png?1789116936",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Reality"
-      }
-    },
-    {
-      "chainId": 42161,
       "address": "0x231d2da77e2c7ad62a00eb3b53782f73a5d8438b",
       "name": "Motorola Solutions Tokenized Stock (Reality)",
       "symbol": "RMSI",
@@ -3979,18 +3991,6 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
-      }
-    },
-    {
-      "chainId": 42161,
-      "address": "0x9a2486fbe7bc17c9100be65c31abe7c9bf84c23c",
-      "name": "Wrapped Coca-Cola xStock",
-      "symbol": "WKOX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55806/large/Ticker_COKE__Company_Name_CokeCola__size_200x200_2x.png?1747384070",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
       }
     },
     {
@@ -4439,11 +4439,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0xcfd59e0b86c86e61fafc7fc3a62b72619b82c26c",
-      "name": "Hilton Worldwide Tokenized Stock (Reality)",
-      "symbol": "RHLT",
+      "address": "0xfcffe2634e941690d2d2095be127930ee620bb3e",
+      "name": "Hims & Hers Health Tokenized Stock (Reality)",
+      "symbol": "RHIMS",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177435/large/HLT.png?1789117908",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177363/large/HIMS.png?1789117671",
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
@@ -4451,11 +4451,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0xfcffe2634e941690d2d2095be127930ee620bb3e",
-      "name": "Hims & Hers Health Tokenized Stock (Reality)",
-      "symbol": "RHIMS",
+      "address": "0xcfd59e0b86c86e61fafc7fc3a62b72619b82c26c",
+      "name": "Hilton Worldwide Tokenized Stock (Reality)",
+      "symbol": "RHLT",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177363/large/HIMS.png?1789117671",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177435/large/HLT.png?1789117908",
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
@@ -5099,18 +5099,6 @@
     },
     {
       "chainId": 42161,
-      "address": "0xcb2215ec193f4153317f1b455afd5ac8a3ddeb75",
-      "name": "Berkshire Hathaway Class B (Dinari Tokenized Stock)",
-      "symbol": "BRK.B",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175090/large/dinari-logo-green-with-margin.png?1785403168",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 42161,
       "address": "0x8fdcd0fc31bd583878a49163ad470065f325fc21",
       "name": "Sony Group Tokenized Stock (Reality)",
       "symbol": "RSONY",
@@ -5119,6 +5107,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
+      }
+    },
+    {
+      "chainId": 42161,
+      "address": "0xcb2215ec193f4153317f1b455afd5ac8a3ddeb75",
+      "name": "Berkshire Hathaway Class B (Dinari Tokenized Stock)",
+      "symbol": "BRK.B",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175090/large/dinari-logo-green-with-margin.png?1785403168",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
       }
     },
     {
@@ -5987,11 +5987,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0xbcea9294781b49fec82bd4bd5dcc8a8acc7dffc0",
-      "name": "Carvana Tokenized Stock (Reality)",
-      "symbol": "RCVNA",
+      "address": "0xf6e17746aa392d659eb4d4ffdc5b86f2b02397a7",
+      "name": "Airbnb Tokenized Stock (Reality)",
+      "symbol": "RABNB",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177070/large/12eb3b4e5aa1058987a31547eb727deb.png?1789116734",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177103/large/cd1a1cc4ee9c906e45eb38185ec213b3.png?1789116837",
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
@@ -5999,11 +5999,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0xf6e17746aa392d659eb4d4ffdc5b86f2b02397a7",
-      "name": "Airbnb Tokenized Stock (Reality)",
-      "symbol": "RABNB",
+      "address": "0xbcea9294781b49fec82bd4bd5dcc8a8acc7dffc0",
+      "name": "Carvana Tokenized Stock (Reality)",
+      "symbol": "RCVNA",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177103/large/cd1a1cc4ee9c906e45eb38185ec213b3.png?1789116837",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177070/large/12eb3b4e5aa1058987a31547eb727deb.png?1789116734",
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
@@ -8758,11 +8758,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0x216a795420b6100b5fecfb2b3fc4c93afaef708b",
-      "name": "Datadog Tokenized Stock (Reality)",
-      "symbol": "RDDOG",
+      "address": "0xb8f48aaa76fb43976e6eaafafa4a40c3b6b2b3c2",
+      "name": "Novartis AG Tokenized Stock (Reality)",
+      "symbol": "RNVS",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177080/large/91d6942bda9998d4b14ecf13797a1f91.png?1789116765",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177367/large/NVS.png?1789117684",
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
@@ -8770,11 +8770,11 @@
     },
     {
       "chainId": 42161,
-      "address": "0xb8f48aaa76fb43976e6eaafafa4a40c3b6b2b3c2",
-      "name": "Novartis AG Tokenized Stock (Reality)",
-      "symbol": "RNVS",
+      "address": "0x216a795420b6100b5fecfb2b3fc4c93afaef708b",
+      "name": "Datadog Tokenized Stock (Reality)",
+      "symbol": "RDDOG",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102177367/large/NVS.png?1789117684",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102177080/large/91d6942bda9998d4b14ecf13797a1f91.png?1789116765",
       "extensions": {
         "assetType": "stock",
         "issuer": "Reality"
@@ -38069,5 +38069,5 @@
   ],
   "name": "RWA on Arbitrum one",
   "logoURI": "https://files.cow.fi/token-lists/images/rwa-list-logo.svg",
-  "timestamp": "2026-12-13T00:23:16.231Z"
+  "timestamp": "2026-12-14T00:23:13.360Z"
 }
