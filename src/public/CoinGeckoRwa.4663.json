@@ -6,7 +6,7 @@
   "version": {
     "major": 0,
     "minor": 7,
-    "patch": 0
+    "patch": 1
   },
   "tokens": [
     {
@@ -143,18 +143,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
-      "name": "Invesco QQQ • Robinhood Token",
-      "symbol": "QQQ",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174119/large/0xd5f3879160bc7c32ebb4dc785f8a4f505888de68.png?1782444588",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0x7b5026cfcb4de0cf3d9a39fe2a541514b71437a2",
       "name": "Meta Platforms (Ondo Tokenized Stock)",
       "symbol": "METAON",
@@ -167,13 +155,25 @@
     },
     {
       "chainId": 4663,
-      "address": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
-      "name": "Alphabet Class A • Robinhood Token",
-      "symbol": "GOOGL",
+      "address": "0x9bf86418caf2b7a939603d6c24219a77bf7f9b33",
+      "name": "Apple (Ondo Tokenized Stock)",
+      "symbol": "AAPLON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174124/large/0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3.png?1782444601",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68616/large/aaplon_160x160.png?1756130122",
       "extensions": {
         "assetType": "stock",
+        "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
+      "name": "Invesco QQQ • Robinhood Token",
+      "symbol": "QQQ",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174119/large/0xd5f3879160bc7c32ebb4dc785f8a4f505888de68.png?1782444588",
+      "extensions": {
+        "assetType": "etf",
         "issuer": "Robinhood Assets (Jersey) Limited"
       }
     },
@@ -191,14 +191,14 @@
     },
     {
       "chainId": 4663,
-      "address": "0x9bf86418caf2b7a939603d6c24219a77bf7f9b33",
-      "name": "Apple (Ondo Tokenized Stock)",
-      "symbol": "AAPLON",
+      "address": "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3",
+      "name": "Alphabet Class A • Robinhood Token",
+      "symbol": "GOOGL",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68616/large/aaplon_160x160.png?1756130122",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174124/large/0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3.png?1782444601",
       "extensions": {
         "assetType": "stock",
-        "issuer": "Ondo Finance"
+        "issuer": "Robinhood Assets (Jersey) Limited"
       }
     },
     {
@@ -227,18 +227,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0xc0d6457c16cc70d6790dd43521c899c87ce02f35",
-      "name": "Meta Platforms • Robinhood Token",
-      "symbol": "META",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174122/large/0xc0d6457c16cc70d6790dd43521c899c87ce02f35.png?1782444595",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0xc9a981fee1f9dec688bb123ccdecc63d0debfc4e",
       "name": "SPDR Gold Shares • Robinhood Token",
       "symbol": "GLD",
@@ -246,6 +234,18 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175452/large/GLD.png?1786367509",
       "extensions": {
         "assetType": "etf",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0xc0d6457c16cc70d6790dd43521c899c87ce02f35",
+      "name": "Meta Platforms • Robinhood Token",
+      "symbol": "META",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174122/large/0xc0d6457c16cc70d6790dd43521c899c87ce02f35.png?1782444595",
+      "extensions": {
+        "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
       }
     },
@@ -275,11 +275,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-      "name": "Anthropic, PBC • Robinhood Token",
-      "symbol": "ANT",
+      "address": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
+      "name": "Apple • Robinhood Token",
+      "symbol": "AAPL",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102180312/large/ANT.png?1794954793",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174123/large/0xaf3d76f1834a1d425780943c99ea8a608f8a93f9.png?1782444598",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -287,11 +287,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
-      "name": "Apple • Robinhood Token",
-      "symbol": "AAPL",
+      "address": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
+      "name": "Anthropic, PBC • Robinhood Token",
+      "symbol": "ANT",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174123/large/0xaf3d76f1834a1d425780943c99ea8a608f8a93f9.png?1782444598",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102180312/large/ANT.png?1794954793",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -395,18 +395,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
-      "name": "United States Oil Fund • Robinhood Token",
-      "symbol": "USO",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174125/large/0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344.png?1782444603",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0xccee82fe024c36fa15e1005ede3e9e4787e23d09",
       "name": "Hims & Hers Health, Inc. • Robinhood Token",
       "symbol": "HIMS",
@@ -414,6 +402,18 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175360/large/HIMS.png?1786131590",
       "extensions": {
         "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344",
+      "name": "United States Oil Fund • Robinhood Token",
+      "symbol": "USO",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174125/large/0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344.png?1782444603",
+      "extensions": {
+        "assetType": "etf",
         "issuer": "Robinhood Assets (Jersey) Limited"
       }
     },
@@ -455,11 +455,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x58ffe4a942d3885baa22d7520691f611ef09e7aa",
-      "name": "Taiwan Semiconductor Manufacturing • Robinhood Token",
-      "symbol": "TSM",
+      "address": "0x05b37fb53a299a1b874a619e1c4c404d52c36f4c",
+      "name": "Reddit • Robinhood Token",
+      "symbol": "RDDT",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174148/large/0x58ffe4a942d3885baa22d7520691f611ef09e7aa.png?1782444664",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174197/large/0x05b37fb53a299a1b874a619e1c4c404d52c36f4c.png?1782444795",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -467,11 +467,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x05b37fb53a299a1b874a619e1c4c404d52c36f4c",
-      "name": "Reddit • Robinhood Token",
-      "symbol": "RDDT",
+      "address": "0x58ffe4a942d3885baa22d7520691f611ef09e7aa",
+      "name": "Taiwan Semiconductor Manufacturing • Robinhood Token",
+      "symbol": "TSM",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174197/large/0x05b37fb53a299a1b874a619e1c4c404d52c36f4c.png?1782444795",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174148/large/0x58ffe4a942d3885baa22d7520691f611ef09e7aa.png?1782444664",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -539,11 +539,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x84cab63bc87912e71ad199ff14a0ba45de68fef8",
-      "name": "SK Hynix • Robinhood Token",
-      "symbol": "SKYHY",
+      "address": "0x1d11f0496982706c5e14a514d4e79f2e6bde4516",
+      "name": "Trump Media & Technology Group Corp. • Robinhood Token",
+      "symbol": "DJT",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175527/large/SKYHY.png?1786610155",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175474/large/DJT.png?1786375153",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -551,11 +551,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x1d11f0496982706c5e14a514d4e79f2e6bde4516",
-      "name": "Trump Media & Technology Group Corp. • Robinhood Token",
-      "symbol": "DJT",
+      "address": "0x84cab63bc87912e71ad199ff14a0ba45de68fef8",
+      "name": "SK Hynix • Robinhood Token",
+      "symbol": "SKYHY",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175474/large/DJT.png?1786375153",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175527/large/SKYHY.png?1786610155",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -611,11 +611,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0xb0992820e760d836549ba69bc7598b4af75dee03",
-      "name": "Oracle • Robinhood Token",
-      "symbol": "ORCL",
+      "address": "0x5f10a1c971b69e47e059e1dc91901b59b3fb49c3",
+      "name": "CoreWeave • Robinhood Token",
+      "symbol": "CRWV",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174128/large/0xb0992820e760d836549ba69bc7598b4af75dee03.png?1782444611",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174127/large/0x5f10a1c971b69e47e059e1dc91901b59b3fb49c3.png?1782444608",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -623,11 +623,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x5f10a1c971b69e47e059e1dc91901b59b3fb49c3",
-      "name": "CoreWeave • Robinhood Token",
-      "symbol": "CRWV",
+      "address": "0xb0992820e760d836549ba69bc7598b4af75dee03",
+      "name": "Oracle • Robinhood Token",
+      "symbol": "ORCL",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174127/large/0x5f10a1c971b69e47e059e1dc91901b59b3fb49c3.png?1782444608",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174128/large/0xb0992820e760d836549ba69bc7598b4af75dee03.png?1782444611",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -683,18 +683,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0xb094d0d3221d7f7a9f14b0f78c34cd38d7acf6f2",
-      "name": "GameStop (Ondo Tokenized Stock)",
-      "symbol": "GMEON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68575/large/gmeon_160x160.png?1756864181",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0x9d9c6684f596f66a64c030b93a886d51fd4d7931",
       "name": "Nebius Group • Robinhood Token",
       "symbol": "NBIS",
@@ -719,23 +707,23 @@
     },
     {
       "chainId": 4663,
+      "address": "0xb094d0d3221d7f7a9f14b0f78c34cd38d7acf6f2",
+      "name": "GameStop (Ondo Tokenized Stock)",
+      "symbol": "GMEON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68575/large/gmeon_160x160.png?1756864181",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0xb1bf26c1d20ff267a4f93550d1e0d06ac40a114b",
       "name": "Rivian Automotive • Robinhood Token",
       "symbol": "RIVN",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174195/large/0xb1bf26c1d20ff267a4f93550d1e0d06ac40a114b.png?1782444790",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x4e62068525ab11fe768e29dfd00ef909b9803016",
-      "name": "Lululemon • Robinhood Token",
-      "symbol": "LULU",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174187/large/0x4e62068525ab11fe768e29dfd00ef909b9803016.png?1782444768",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -755,29 +743,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0x94e1c8e6009f4e4717388c02bed4c08f1fce7407",
-      "name": "Spotify Technology S.A. • Robinhood Token",
-      "symbol": "SPOT",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102176596/large/SPOT.png?1788283015",
-      "extensions": {
-        "assetType": "stock"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0xd938e7a9dfc827151815f0caa2da82dca01de137",
-      "name": "Coca-Cola • Robinhood Token",
-      "symbol": "KO",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102180630/large/KO.png?1796844739",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0x48e39e56acdba37b09020c0b734a613c9a2f100a",
       "name": "BlackBerry Limited • Robinhood Token",
       "symbol": "BB",
@@ -790,11 +755,23 @@
     },
     {
       "chainId": 4663,
-      "address": "0x9b9c7ef9f0831dd4af6de6c525a04a792d577cc4",
-      "name": "PepsiCo • Robinhood Token",
-      "symbol": "PEP",
+      "address": "0x4e62068525ab11fe768e29dfd00ef909b9803016",
+      "name": "Lululemon • Robinhood Token",
+      "symbol": "LULU",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102180629/large/PEP.png?1796844675",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174187/large/0x4e62068525ab11fe768e29dfd00ef909b9803016.png?1782444768",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0xd917b029c761d264c6a312bbbcda868658ef86a6",
+      "name": "USA Rare Earth • Robinhood Token",
+      "symbol": "USAR",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174132/large/0xd917b029c761d264c6a312bbbcda868658ef86a6.png?1782444621",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -814,46 +791,22 @@
     },
     {
       "chainId": 4663,
-      "address": "0x0ef754390ff70ee1f2326b3be86f3e51bd0e425c",
-      "name": "DraftKings Inc. • Robinhood Token",
-      "symbol": "DKNG",
+      "address": "0x94e1c8e6009f4e4717388c02bed4c08f1fce7407",
+      "name": "Spotify Technology S.A. • Robinhood Token",
+      "symbol": "SPOT",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102176572/large/DKNG.png?1788214197",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176596/large/SPOT.png?1788283015",
       "extensions": {
         "assetType": "stock"
       }
     },
     {
       "chainId": 4663,
-      "address": "0xd917b029c761d264c6a312bbbcda868658ef86a6",
-      "name": "USA Rare Earth • Robinhood Token",
-      "symbol": "USAR",
+      "address": "0x677406e6d47a78dd9416cad79d93f8551282e5f6",
+      "name": "Chipotle Mexican Grill, Inc. • Robinhood Token",
+      "symbol": "CMG",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174132/large/0xd917b029c761d264c6a312bbbcda868658ef86a6.png?1782444621",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x8b8daa9d27741528f567221ed724abb963d9ab26",
-      "name": "Sony Group • Robinhood Token",
-      "symbol": "SONY",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102180634/large/SONY.png?1796844825",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2",
-      "name": "Starbucks • Robinhood Token",
-      "symbol": "SBUX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102180631/large/SBUX.png?1796844767",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102179659/large/CMG.png?1792507758",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -873,13 +826,13 @@
     },
     {
       "chainId": 4663,
-      "address": "0x677406e6d47a78dd9416cad79d93f8551282e5f6",
-      "name": "Chipotle Mexican Grill, Inc. • Robinhood Token",
-      "symbol": "CMG",
+      "address": "0x80e10255a83b257f5a8674d363f547842aa53b8e",
+      "name": "T Rowe Price Technology ETF • Robinhood Token",
+      "symbol": "TTEQ",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102179659/large/CMG.png?1792507758",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102180341/large/TTEQ.png?1795157177",
       "extensions": {
-        "assetType": "stock",
+        "assetType": "etf",
         "issuer": "Robinhood Assets (Jersey) Limited"
       }
     },
@@ -897,18 +850,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0x80e10255a83b257f5a8674d363f547842aa53b8e",
-      "name": "T Rowe Price Technology ETF • Robinhood Token",
-      "symbol": "TTEQ",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102180341/large/TTEQ.png?1795157177",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0x03dfbbe0ac4e7bcdafd08ed41a400326b77d8c80",
       "name": "Johnson & Johnson • Robinhood Token",
       "symbol": "JNJ",
@@ -917,6 +858,41 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2",
+      "name": "Starbucks • Robinhood Token",
+      "symbol": "SBUX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102180631/large/SBUX.png?1796844767",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0xd938e7a9dfc827151815f0caa2da82dca01de137",
+      "name": "Coca-Cola • Robinhood Token",
+      "symbol": "KO",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102180630/large/KO.png?1796844739",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0ef754390ff70ee1f2326b3be86f3e51bd0e425c",
+      "name": "DraftKings Inc. • Robinhood Token",
+      "symbol": "DKNG",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176572/large/DKNG.png?1788214197",
+      "extensions": {
+        "assetType": "stock"
       }
     },
     {
@@ -950,6 +926,30 @@
       "symbol": "SNAP",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175399/large/SNAP.png?1786287522",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x8b8daa9d27741528f567221ed724abb963d9ab26",
+      "name": "Sony Group • Robinhood Token",
+      "symbol": "SONY",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102180634/large/SONY.png?1796844825",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x9b9c7ef9f0831dd4af6de6c525a04a792d577cc4",
+      "name": "PepsiCo • Robinhood Token",
+      "symbol": "PEP",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102180629/large/PEP.png?1796844675",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -993,11 +993,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0xf23250dac154d05bb671cb0d0ebef3c635c79ce2",
-      "name": "UPS • Robinhood Token",
-      "symbol": "UPS",
+      "address": "0xbef75684c43c4ea7bd18dd532a2244674ee8b926",
+      "name": "Nano Nuclear Energy • Robinhood Token",
+      "symbol": "NNE",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174201/large/0xf23250dac154d05bb671cb0d0ebef3c635c79ce2.png?1782444806",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174203/large/0xbef75684c43c4ea7bd18dd532a2244674ee8b926.png?1782444811",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1005,11 +1005,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0xbef75684c43c4ea7bd18dd532a2244674ee8b926",
-      "name": "Nano Nuclear Energy • Robinhood Token",
-      "symbol": "NNE",
+      "address": "0xf23250dac154d05bb671cb0d0ebef3c635c79ce2",
+      "name": "UPS • Robinhood Token",
+      "symbol": "UPS",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174203/large/0xbef75684c43c4ea7bd18dd532a2244674ee8b926.png?1782444811",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174201/large/0xf23250dac154d05bb671cb0d0ebef3c635c79ce2.png?1782444806",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1029,11 +1029,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0xf52597345a8edf418bc4071b4a35112472277d3e",
-      "name": "Western Digital Corporation • Robinhood Token",
-      "symbol": "WDC",
+      "address": "0x59818904ab4ce163b3ce4ffb64f2d6ca02c434b4",
+      "name": "Quantum Computing • Robinhood Token",
+      "symbol": "QUBT",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175283/large/WDC.png?1786069944",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174141/large/0x59818904ab4ce163b3ce4ffb64f2d6ca02c434b4.png?1782444645",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1053,35 +1053,23 @@
     },
     {
       "chainId": 4663,
+      "address": "0xf52597345a8edf418bc4071b4a35112472277d3e",
+      "name": "Western Digital Corporation • Robinhood Token",
+      "symbol": "WDC",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175283/large/WDC.png?1786069944",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0x408c14038a04f7bd235329e26d2bf569ee20e250",
       "name": "Nu • Robinhood Token",
       "symbol": "NU",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174171/large/0x408c14038a04f7bd235329e26d2bf569ee20e250.png?1782444726",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x59818904ab4ce163b3ce4ffb64f2d6ca02c434b4",
-      "name": "Quantum Computing • Robinhood Token",
-      "symbol": "QUBT",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174141/large/0x59818904ab4ce163b3ce4ffb64f2d6ca02c434b4.png?1782444645",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x25c288e6d899b9bc30160965ad9644c67e73be0c",
-      "name": "Ford Motor • Robinhood Token",
-      "symbol": "F",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174185/large/0x25c288e6d899b9bc30160965ad9644c67e73be0c.png?1782444763",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1113,6 +1101,18 @@
     },
     {
       "chainId": 4663,
+      "address": "0x25c288e6d899b9bc30160965ad9644c67e73be0c",
+      "name": "Ford Motor • Robinhood Token",
+      "symbol": "F",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174185/large/0x25c288e6d899b9bc30160965ad9644c67e73be0c.png?1782444763",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0x2fdaa4604f10f4ae7f66fa48a174bcd25b1ece20",
       "name": "McDonald's Corporation • Robinhood Token",
       "symbol": "MCD",
@@ -1137,11 +1137,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x501b1b3b79750313ad2c4cccd08586c4c17d7283",
-      "name": "The Walt Disney Company • Robinhood Token",
-      "symbol": "DIS",
+      "address": "0x27c99fbde9d0d2aa4f4bfb4943f237843ddf6958",
+      "name": "Datadog • Robinhood Token",
+      "symbol": "DDOG",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102176573/large/DIS.png?1788214215",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174188/large/0x27c99fbde9d0d2aa4f4bfb4943f237843ddf6958.png?1782444771",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1149,23 +1149,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x072f979c2cac8e1391b0162a87fee094bf8744a0",
-      "name": "VanEck Semiconductor ETF • Robinhood Token",
-      "symbol": "SMH",
+      "address": "0x501b1b3b79750313ad2c4cccd08586c4c17d7283",
+      "name": "The Walt Disney Company • Robinhood Token",
+      "symbol": "DIS",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175454/large/SMH.png?1786367544",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0xa45abdc77918f7b9199b022eee400c0bc5712bd2",
-      "name": "PayPal Holdings, Inc. • Robinhood Token",
-      "symbol": "PYPL",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102176593/large/PYPL.png?1788282849",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176573/large/DIS.png?1788214215",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1185,11 +1173,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x27c99fbde9d0d2aa4f4bfb4943f237843ddf6958",
-      "name": "Datadog • Robinhood Token",
-      "symbol": "DDOG",
+      "address": "0xa45abdc77918f7b9199b022eee400c0bc5712bd2",
+      "name": "PayPal Holdings, Inc. • Robinhood Token",
+      "symbol": "PYPL",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174188/large/0x27c99fbde9d0d2aa4f4bfb4943f237843ddf6958.png?1782444771",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176593/large/PYPL.png?1788282849",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1197,13 +1185,13 @@
     },
     {
       "chainId": 4663,
-      "address": "0x9b23573b156b52565012f5ce02cdf60afbaa70be",
-      "name": "Penguin Solutions • Robinhood Token",
-      "symbol": "PENG",
+      "address": "0x072f979c2cac8e1391b0162a87fee094bf8744a0",
+      "name": "VanEck Semiconductor ETF • Robinhood Token",
+      "symbol": "SMH",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174204/large/0x9b23573b156b52565012f5ce02cdf60afbaa70be.png?1782444814",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175454/large/SMH.png?1786367544",
       "extensions": {
-        "assetType": "stock",
+        "assetType": "etf",
         "issuer": "Robinhood Assets (Jersey) Limited"
       }
     },
@@ -1221,6 +1209,18 @@
     },
     {
       "chainId": 4663,
+      "address": "0x9b23573b156b52565012f5ce02cdf60afbaa70be",
+      "name": "Penguin Solutions • Robinhood Token",
+      "symbol": "PENG",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174204/large/0x9b23573b156b52565012f5ce02cdf60afbaa70be.png?1782444814",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0x329fcaceb9ad6f9580dd5f643fed0646900d043c",
       "name": "Lockheed Martin Corp. • Robinhood Token",
       "symbol": "LMT",
@@ -1233,11 +1233,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0xf53f66751b1eff985311b693531e3290f600c410",
-      "name": "Shopify • Robinhood Token",
-      "symbol": "SHOP",
+      "address": "0x9e7abd3c9139d14e4c86dce0e455aab7a0c2fb3e",
+      "name": "WhiteFiber, Inc. • Robinhood Token",
+      "symbol": "WYFI",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174182/large/0xf53f66751b1eff985311b693531e3290f600c410.png?1782444755",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175349/large/WYFI.png?1786124263",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1245,11 +1245,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x9e7abd3c9139d14e4c86dce0e455aab7a0c2fb3e",
-      "name": "WhiteFiber, Inc. • Robinhood Token",
-      "symbol": "WYFI",
+      "address": "0xf53f66751b1eff985311b693531e3290f600c410",
+      "name": "Shopify • Robinhood Token",
+      "symbol": "SHOP",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175349/large/WYFI.png?1786124263",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174182/large/0xf53f66751b1eff985311b693531e3290f600c410.png?1782444755",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1341,30 +1341,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0xa8f72952653864f7457e0c307fdb415e03c2ece1",
-      "name": "US Copper Index Fund (Ondo Tokenized)",
-      "symbol": "CPERON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102173898/large/cperon_160x160.png?1781494458",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0xae517a2903e68bd929dfd15be875f8369d53e94a",
-      "name": "Constellation Energy Corporation • Robinhood Token",
-      "symbol": "CEG",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175413/large/CEG.png?1786295468",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0xfde6b5d9bb419b10c23268c74e369abff39c0460",
       "name": "Red Cat Holdings, Inc. • Robinhood Token",
       "symbol": "RCAT",
@@ -1377,11 +1353,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x0f17206447090e464c277571124dd2688e48aea9",
-      "name": "Qualcomm • Robinhood Token",
-      "symbol": "QCOM",
+      "address": "0xae517a2903e68bd929dfd15be875f8369d53e94a",
+      "name": "Constellation Energy Corporation • Robinhood Token",
+      "symbol": "CEG",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174137/large/0x0f17206447090e464c277571124dd2688e48aea9.png?1782444635",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175413/large/CEG.png?1786295468",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1401,11 +1377,23 @@
     },
     {
       "chainId": 4663,
-      "address": "0x44c4f142009036cf477ed2d09932051843137cf1",
-      "name": "Zoom • Robinhood Token",
-      "symbol": "ZM",
+      "address": "0xa8f72952653864f7457e0c307fdb415e03c2ece1",
+      "name": "US Copper Index Fund (Ondo Tokenized)",
+      "symbol": "CPERON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174191/large/0x44c4f142009036cf477ed2d09932051843137cf1.png?1782444779",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102173898/large/cperon_160x160.png?1781494458",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x0f17206447090e464c277571124dd2688e48aea9",
+      "name": "Qualcomm • Robinhood Token",
+      "symbol": "QCOM",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174137/large/0x0f17206447090e464c277571124dd2688e48aea9.png?1782444635",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1418,6 +1406,18 @@
       "symbol": "IREN",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174151/large/0xf0ab0c93be6f41369d302e55db1a96b3c430212d.png?1782444672",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x44c4f142009036cf477ed2d09932051843137cf1",
+      "name": "Zoom • Robinhood Token",
+      "symbol": "ZM",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174191/large/0x44c4f142009036cf477ed2d09932051843137cf1.png?1782444779",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1485,6 +1485,18 @@
     },
     {
       "chainId": 4663,
+      "address": "0x9651342cea770ae9a2969ba2a52611523146aef9",
+      "name": "Carnival Corporation • Robinhood Token",
+      "symbol": "CCL",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174200/large/0x9651342cea770ae9a2969ba2a52611523146aef9.png?1782444803",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0x0594134df3f171a354d9c85ebd65b7a6148f6d09",
       "name": "Vanguard Morningstar Total Stock Market ETF • Robinhood Toke",
       "symbol": "VTI",
@@ -1502,18 +1514,6 @@
       "symbol": "XOM",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174170/large/0xf9b46d3d1b22199d4d1025a9cedb540a33f1a2d5.png?1782444723",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x9651342cea770ae9a2969ba2a52611523146aef9",
-      "name": "Carnival Corporation • Robinhood Token",
-      "symbol": "CCL",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174200/large/0x9651342cea770ae9a2969ba2a52611523146aef9.png?1782444803",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1605,18 +1605,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0x232b8ed6377be97813853b0ac104c4cda8378d1b",
-      "name": "Adobe Inc. • Robinhood Token",
-      "symbol": "ADBE",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175287/large/ADBE.png?1786070056",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0xc01aa1fecec0605b13bc84874ff7256c0f5f562a",
       "name": "Super Micro Computer • Robinhood Token",
       "symbol": "SMCI",
@@ -1641,6 +1629,18 @@
     },
     {
       "chainId": 4663,
+      "address": "0x232b8ed6377be97813853b0ac104c4cda8378d1b",
+      "name": "Adobe Inc. • Robinhood Token",
+      "symbol": "ADBE",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175287/large/ADBE.png?1786070056",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0x561e2a49212b7ccf47f2744ccb83e200722fadbc",
       "name": "Vistra Corp. • Robinhood Token",
       "symbol": "VST",
@@ -1649,6 +1649,30 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x558378e000d634a36593e338ebacdd6207640efe",
+      "name": "IonQ • Robinhood Token",
+      "symbol": "IONQ",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174166/large/0x558378e000d634a36593e338ebacdd6207640efe.png?1782444713",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x73e9eb2c7a4b4e8c68232b31ea0f1246963d0375",
+      "name": "Microsoft aStock",
+      "symbol": "AMSFT",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175702/large/MSFT.png?1787292323",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Anchored Capital Ltd (BVI)"
       }
     },
     {
@@ -1665,26 +1689,14 @@
     },
     {
       "chainId": 4663,
-      "address": "0xb8dbf92f9741c9ac1c32115e78581f23509916fd",
-      "name": "Applied Digital • Robinhood Token",
-      "symbol": "APLD",
+      "address": "0x1cdad396db64bda184d5182a97dd9b3c62100b7d",
+      "name": "Everpure • Robinhood Token",
+      "symbol": "P",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174167/large/0xb8dbf92f9741c9ac1c32115e78581f23509916fd.png?1782444716",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174199/large/0x1cdad396db64bda184d5182a97dd9b3c62100b7d.png?1782444800",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x73e9eb2c7a4b4e8c68232b31ea0f1246963d0375",
-      "name": "Microsoft aStock",
-      "symbol": "AMSFT",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175702/large/MSFT.png?1787292323",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Anchored Capital Ltd (BVI)"
       }
     },
     {
@@ -1713,30 +1725,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0x1cdad396db64bda184d5182a97dd9b3c62100b7d",
-      "name": "Everpure • Robinhood Token",
-      "symbol": "P",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174199/large/0x1cdad396db64bda184d5182a97dd9b3c62100b7d.png?1782444800",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x558378e000d634a36593e338ebacdd6207640efe",
-      "name": "IonQ • Robinhood Token",
-      "symbol": "IONQ",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174166/large/0x558378e000d634a36593e338ebacdd6207640efe.png?1782444713",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0x10fad4a60adb421f8f5ca6f9f2eaf2dbc110e146",
       "name": "Tesla aStock",
       "symbol": "ATSLA",
@@ -1749,14 +1737,14 @@
     },
     {
       "chainId": 4663,
-      "address": "0xbdcd7e902861094164d4b4048ac62d3897a32721",
-      "name": "Walmart aStock",
-      "symbol": "AWMT",
+      "address": "0xb8dbf92f9741c9ac1c32115e78581f23509916fd",
+      "name": "Applied Digital • Robinhood Token",
+      "symbol": "APLD",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175741/large/WMT.png?1787292453",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174167/large/0xb8dbf92f9741c9ac1c32115e78581f23509916fd.png?1782444716",
       "extensions": {
         "assetType": "stock",
-        "issuer": "Anchored Capital Ltd (BVI)"
+        "issuer": "Robinhood Assets (Jersey) Limited"
       }
     },
     {
@@ -1778,6 +1766,18 @@
       "symbol": "AASML",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175673/large/ASML.png?1787292226",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Anchored Capital Ltd (BVI)"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0xbdcd7e902861094164d4b4048ac62d3897a32721",
+      "name": "Walmart aStock",
+      "symbol": "AWMT",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175741/large/WMT.png?1787292453",
       "extensions": {
         "assetType": "stock",
         "issuer": "Anchored Capital Ltd (BVI)"
@@ -1809,6 +1809,30 @@
     },
     {
       "chainId": 4663,
+      "address": "0x348be1a8663f15edde5cdf8a96bb69078f7ab6fd",
+      "name": "TeraWulf Inc. • Robinhood Token",
+      "symbol": "WULF",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175288/large/WULF.png?1786070062",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0xb334c5ce741b80b5b671f47f5c269cb193fe8e24",
+      "name": "Joby Aviation, Inc. • Robinhood Token",
+      "symbol": "JOBY",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175341/large/JOBY.png?1786119882",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0x6458d4844ccaad06dbf566d1df93d8815f89d9b0",
       "name": "Waterdrop Inc aStock",
       "symbol": "AWDH",
@@ -1828,42 +1852,6 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174172/large/0x36046893810a7e7fce501229d57dc3fc8c8716d0.png?1782444729",
       "extensions": {
         "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x348be1a8663f15edde5cdf8a96bb69078f7ab6fd",
-      "name": "TeraWulf Inc. • Robinhood Token",
-      "symbol": "WULF",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175288/large/WULF.png?1786070062",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x62200915e7deab1ec7f79fb246dadbb80eacddd0",
-      "name": "Clover Health Investments, Corp. • Robinhood Token",
-      "symbol": "CLOV",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175472/large/CLOV.png?1786375116",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0xbe274710bf3d9567e1b290ef6a5f9f90ca016fd8",
-      "name": "iShares 1-3 Year Treasury Bond ETF • Robinhood Token",
-      "symbol": "SHY",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175480/large/SHY.png?1786401178",
-      "extensions": {
-        "assetType": "etf",
         "issuer": "Robinhood Assets (Jersey) Limited"
       }
     },
@@ -1893,11 +1881,35 @@
     },
     {
       "chainId": 4663,
+      "address": "0xbe274710bf3d9567e1b290ef6a5f9f90ca016fd8",
+      "name": "iShares 1-3 Year Treasury Bond ETF • Robinhood Token",
+      "symbol": "SHY",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175480/large/SHY.png?1786401178",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0x03bc731ffb162cdd7b98d3c6542bfc291126075d",
       "name": "Firefly Aerospace Inc. • Robinhood Token",
       "symbol": "FLY",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175350/large/FLY.png?1786124271",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x62200915e7deab1ec7f79fb246dadbb80eacddd0",
+      "name": "Clover Health Investments, Corp. • Robinhood Token",
+      "symbol": "CLOV",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175472/large/CLOV.png?1786375116",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1917,59 +1929,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x15cd20759ce7f3285c29a319de2d1a2e098c6f43",
-      "name": "State Street Technology Select Sector SPDR ETF • Robinhood T",
-      "symbol": "XLK",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174157/large/0x15cd20759ce7f3285c29a319de2d1a2e098c6f43.png?1782444689",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0xa4f319104089fe321dc8093c6e707d4fe190a988",
-      "name": "Carvana Co. • Robinhood Token",
-      "symbol": "CVNA",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175475/large/CVNA.png?1786375169",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x12e3c047bf9aecaf9ddc98c05c31bfd1dd043993",
-      "name": "Kohl's Corporation • Robinhood Token",
-      "symbol": "KSS",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175473/large/KSS.png?1786375136",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0xcf6b2d875361be807eafa57458c80f28521f9333",
       "name": "POET Technologies • Robinhood Token",
       "symbol": "POET",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174142/large/0xcf6b2d875361be807eafa57458c80f28521f9333.png?1782444648",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x92ef19e82bd8ff36661de838d5eae7e5cef0effe",
-      "name": "Redwire • Robinhood Token",
-      "symbol": "RDW",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174174/large/0x92ef19e82bd8ff36661de838d5eae7e5cef0effe.png?1782444734",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -1989,11 +1953,35 @@
     },
     {
       "chainId": 4663,
-      "address": "0xfa78c12e6488814a0262e4e802749a4a737d5fb7",
-      "name": "Vertiv Holdings Co • Robinhood Token",
-      "symbol": "VRT",
+      "address": "0x15cd20759ce7f3285c29a319de2d1a2e098c6f43",
+      "name": "State Street Technology Select Sector SPDR ETF • Robinhood T",
+      "symbol": "XLK",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175405/large/VRT.png?1786287621",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174157/large/0x15cd20759ce7f3285c29a319de2d1a2e098c6f43.png?1782444689",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x12e3c047bf9aecaf9ddc98c05c31bfd1dd043993",
+      "name": "Kohl's Corporation • Robinhood Token",
+      "symbol": "KSS",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175473/large/KSS.png?1786375136",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0xa4f319104089fe321dc8093c6e707d4fe190a988",
+      "name": "Carvana Co. • Robinhood Token",
+      "symbol": "CVNA",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175475/large/CVNA.png?1786375169",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -2006,6 +1994,30 @@
       "symbol": "PANW",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175428/large/PANW.png?1786299348",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x92ef19e82bd8ff36661de838d5eae7e5cef0effe",
+      "name": "Redwire • Robinhood Token",
+      "symbol": "RDW",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174174/large/0x92ef19e82bd8ff36661de838d5eae7e5cef0effe.png?1782444734",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0xfa78c12e6488814a0262e4e802749a4a737d5fb7",
+      "name": "Vertiv Holdings Co • Robinhood Token",
+      "symbol": "VRT",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175405/large/VRT.png?1786287621",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -2037,6 +2049,30 @@
     },
     {
       "chainId": 4663,
+      "address": "0xc583c60aef9dc401da72cec1b404743a93cea1cc",
+      "name": "D-Wave Quantum • Robinhood Token",
+      "symbol": "QBTS",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174145/large/0xc583c60aef9dc401da72cec1b404743a93cea1cc.png?1782444656",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x52d50d0280ad1054b43f052bd70a49a212a1b128",
+      "name": "Monolithic Power Systems, Inc. • Robinhood Token",
+      "symbol": "MPWR",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175404/large/MPWR.png?1786287606",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0xddf2266b79abf0b48898959b0ed6e6adf512be74",
       "name": "MongoDB • Robinhood Token",
       "symbol": "MDB",
@@ -2061,47 +2097,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0xc583c60aef9dc401da72cec1b404743a93cea1cc",
-      "name": "D-Wave Quantum • Robinhood Token",
-      "symbol": "QBTS",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174145/large/0xc583c60aef9dc401da72cec1b404743a93cea1cc.png?1782444656",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0xb1cc0ec7db69cf43539119814df40071b9d61793",
       "name": "Tempus AI, Inc. • Robinhood Token",
       "symbol": "TEM",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175342/large/TEM.png?1786119908",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0xb334c5ce741b80b5b671f47f5c269cb193fe8e24",
-      "name": "Joby Aviation, Inc. • Robinhood Token",
-      "symbol": "JOBY",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175341/large/JOBY.png?1786119882",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x39ec44bee4f6a116c6f9b8de566848a985c53c60",
-      "name": "e.l.f. Beauty • Robinhood Token",
-      "symbol": "ELF",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174196/large/0x39ec44bee4f6a116c6f9b8de566848a985c53c60.png?1782444793",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -2133,11 +2133,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x28babd556b60e53663b8615036479a29c2cdd1bf",
-      "name": "Arista Networks • Robinhood Token",
-      "symbol": "ANET",
+      "address": "0x39ec44bee4f6a116c6f9b8de566848a985c53c60",
+      "name": "e.l.f. Beauty • Robinhood Token",
+      "symbol": "ELF",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175430/large/ANET.png?1786299408",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174196/large/0x39ec44bee4f6a116c6f9b8de566848a985c53c60.png?1782444793",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -2145,11 +2145,23 @@
     },
     {
       "chainId": 4663,
-      "address": "0x52d50d0280ad1054b43f052bd70a49a212a1b128",
-      "name": "Monolithic Power Systems, Inc. • Robinhood Token",
-      "symbol": "MPWR",
+      "address": "0x8cf07c5a878945185d327aaa6e33faa95f95e7bf",
+      "name": "Celsius • Robinhood Token",
+      "symbol": "CELH",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175404/large/MPWR.png?1786287606",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174173/large/0x8cf07c5a878945185d327aaa6e33faa95f95e7bf.png?1782444732",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x1eebee7f74517e0279dfb09d25b0407beec3fdd6",
+      "name": "NuScale Power Corporation • Robinhood Token",
+      "symbol": "SMR",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175290/large/SMR.png?1786070080",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -2181,11 +2193,23 @@
     },
     {
       "chainId": 4663,
-      "address": "0x8cf07c5a878945185d327aaa6e33faa95f95e7bf",
-      "name": "Celsius • Robinhood Token",
-      "symbol": "CELH",
+      "address": "0xa249baf1063af884807c1e1400aef7784836917e",
+      "name": "Applovin Corporation • Robinhood Token",
+      "symbol": "APP",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174173/large/0x8cf07c5a878945185d327aaa6e33faa95f95e7bf.png?1782444732",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175411/large/APP.png?1786295429",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x28babd556b60e53663b8615036479a29c2cdd1bf",
+      "name": "Arista Networks • Robinhood Token",
+      "symbol": "ANET",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175430/large/ANET.png?1786299408",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -2217,18 +2241,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0xa249baf1063af884807c1e1400aef7784836917e",
-      "name": "Applovin Corporation • Robinhood Token",
-      "symbol": "APP",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175411/large/APP.png?1786295429",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0x6006ed4b2f94110851ff7509d97d034f0eed9226",
       "name": "Vicor Corporation • Robinhood Token",
       "symbol": "VICR",
@@ -2246,6 +2258,18 @@
       "symbol": "LHX",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175426/large/LHX.png?1786299267",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7dc013eb55e436f30d7ed1afe4e36d6e45e3c3f7",
+      "name": "Zscaler • Robinhood Token",
+      "symbol": "ZS",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174154/large/0x7dc013eb55e436f30d7ed1afe4e36d6e45e3c3f7.png?1782444680",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -2301,11 +2325,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x1eebee7f74517e0279dfb09d25b0407beec3fdd6",
-      "name": "NuScale Power Corporation • Robinhood Token",
-      "symbol": "SMR",
+      "address": "0x0c3260af4b8f13a69c4c2dfb84fd667890cdfa14",
+      "name": "ServiceNow • Robinhood Token",
+      "symbol": "NOW",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175290/large/SMR.png?1786070080",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174161/large/0x0c3260af4b8f13a69c4c2dfb84fd667890cdfa14.png?1782444700",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -2313,11 +2337,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x0c3260af4b8f13a69c4c2dfb84fd667890cdfa14",
-      "name": "ServiceNow • Robinhood Token",
-      "symbol": "NOW",
+      "address": "0x748c32c3ca24edf31ea597db1f3d330a7a6da3dc",
+      "name": "Astera Labs, Inc. • Robinhood Token",
+      "symbol": "ALAB",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174161/large/0x0c3260af4b8f13a69c4c2dfb84fd667890cdfa14.png?1782444700",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175284/large/ALAB.png?1786069983",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -2349,18 +2373,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0x748c32c3ca24edf31ea597db1f3d330a7a6da3dc",
-      "name": "Astera Labs, Inc. • Robinhood Token",
-      "symbol": "ALAB",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175284/large/ALAB.png?1786069983",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0x4644fd1eab16a21969b4c16be8a2d5c986033f2a",
       "name": "Wendy's aStock",
       "symbol": "AWEN",
@@ -2378,18 +2390,6 @@
       "symbol": "COHR",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175344/large/COHR.png?1786119981",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x7dc013eb55e436f30d7ed1afe4e36d6e45e3c3f7",
-      "name": "Zscaler • Robinhood Token",
-      "symbol": "ZS",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174154/large/0x7dc013eb55e436f30d7ed1afe4e36d6e45e3c3f7.png?1782444680",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -2493,6 +2493,30 @@
     },
     {
       "chainId": 4663,
+      "address": "0xf6290b5e7c26502e2da514c31509849718ea76a5",
+      "name": "AeroVironment, Inc. • Robinhood Token",
+      "symbol": "AVAV",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175286/large/AVAV.png?1786070011",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x40e7a279850e443f582059ae5dc1c3b6563e6395",
+      "name": "Ouster, Inc. • Robinhood Token",
+      "symbol": "OUST",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175354/large/OUST.png?1786124438",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0xc93f4d80e268ab922e871bd169156c3cc41894e6",
       "name": "MACOM Technology Solutions Holdings, Inc. • Robinhood Token",
       "symbol": "MTSI",
@@ -2541,35 +2565,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0xf7181b63fdb858558a74ba96bc42732684cd7965",
-      "name": "Navan, Inc. • Robinhood Token",
-      "symbol": "NAVN",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175423/large/NAVN.png?1786299132",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0xf1953dab6fad537488d5a022361ffaa8b4c95ec6",
       "name": "Innodata • Robinhood Token",
       "symbol": "INOD",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102174189/large/0xf1953dab6fad537488d5a022361ffaa8b4c95ec6.png?1782444774",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x40e7a279850e443f582059ae5dc1c3b6563e6395",
-      "name": "Ouster, Inc. • Robinhood Token",
-      "symbol": "OUST",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175354/large/OUST.png?1786124438",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -2625,6 +2625,18 @@
     },
     {
       "chainId": 4663,
+      "address": "0xcbb95bbf36099d34da091dc6fa6f49efa257cee3",
+      "name": "CleanSpark • Robinhood Token",
+      "symbol": "CLSK",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174156/large/0xcbb95bbf36099d34da091dc6fa6f49efa257cee3.png?1782444686",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0xdd356aa38f40a7b7076755ac854b6fbb1f0d305b",
       "name": "Amkor Technology, Inc. • Robinhood Token",
       "symbol": "AMKR",
@@ -2661,47 +2673,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0xf6290b5e7c26502e2da514c31509849718ea76a5",
-      "name": "AeroVironment, Inc. • Robinhood Token",
-      "symbol": "AVAV",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175286/large/AVAV.png?1786070011",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0xcbb95bbf36099d34da091dc6fa6f49efa257cee3",
-      "name": "CleanSpark • Robinhood Token",
-      "symbol": "CLSK",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174156/large/0xcbb95bbf36099d34da091dc6fa6f49efa257cee3.png?1782444686",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0x285b231728c7e4333799183df1094d775246a535",
       "name": "SELLAS Life Sciences Group, Inc. • Robinhood Token",
       "symbol": "SLS",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175409/large/SLS.png?1786295383",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Robinhood Assets (Jersey) Limited"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0xb1969f6604ca1ae7a2cd3f1827876e914594ca2d",
-      "name": "T1 Energy Inc. • Robinhood Token",
-      "symbol": "TE",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175339/large/TE.png?1786119787",
       "extensions": {
         "assetType": "stock",
         "issuer": "Robinhood Assets (Jersey) Limited"
@@ -2805,6 +2781,18 @@
     },
     {
       "chainId": 4663,
+      "address": "0xb1969f6604ca1ae7a2cd3f1827876e914594ca2d",
+      "name": "T1 Energy Inc. • Robinhood Token",
+      "symbol": "TE",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175339/large/TE.png?1786119787",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0x89776d4cd68193597a2fc132cfac1fde36ccea8a",
       "name": "Tower Semiconductor • Robinhood Token",
       "symbol": "TSEM",
@@ -2865,14 +2853,14 @@
     },
     {
       "chainId": 4663,
-      "address": "0x7b17054c9621930f3cdd38177217c2b73956856a",
-      "name": "VanEck Gold Miners ETF aStock",
-      "symbol": "AGDX",
+      "address": "0xf7181b63fdb858558a74ba96bc42732684cd7965",
+      "name": "Navan, Inc. • Robinhood Token",
+      "symbol": "NAVN",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175690/large/GDX.png?1787292281",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175423/large/NAVN.png?1786299132",
       "extensions": {
-        "assetType": "etf",
-        "issuer": "Anchored Capital Ltd (BVI)"
+        "assetType": "stock",
+        "issuer": "Robinhood Assets (Jersey) Limited"
       }
     },
     {
@@ -2882,6 +2870,18 @@
       "symbol": "AQQQ",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175713/large/QQQ.png?1787292360",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Anchored Capital Ltd (BVI)"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x7b17054c9621930f3cdd38177217c2b73956856a",
+      "name": "VanEck Gold Miners ETF aStock",
+      "symbol": "AGDX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175690/large/GDX.png?1787292281",
       "extensions": {
         "assetType": "etf",
         "issuer": "Anchored Capital Ltd (BVI)"
@@ -2949,18 +2949,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0x4ebaf539fb82f35d09f24c709b4c7b9a56777c03",
-      "name": "ARK Autonomous Technology aStock",
-      "symbol": "AARKQ",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175671/large/ARKQ.png?1787292219",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Anchored Capital Ltd (BVI)"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0xb8e03ad48dddc2e415715f6dbefb51839e756c25",
       "name": "Arista Networks aStock",
       "symbol": "AANET",
@@ -2968,6 +2956,18 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175670/large/ANET.png?1787292216",
       "extensions": {
         "assetType": "stock",
+        "issuer": "Anchored Capital Ltd (BVI)"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x4ebaf539fb82f35d09f24c709b4c7b9a56777c03",
+      "name": "ARK Autonomous Technology aStock",
+      "symbol": "AARKQ",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175671/large/ARKQ.png?1787292219",
+      "extensions": {
+        "assetType": "etf",
         "issuer": "Anchored Capital Ltd (BVI)"
       }
     },
@@ -3045,11 +3045,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x4f9b7d336b1972dd4c93ca250121aacaa6b083aa",
-      "name": "Franklin FTSE South Korea aStock",
-      "symbol": "AFLKR",
+      "address": "0x6910acdc21a86dad4fde233764fdac4f4ce187e8",
+      "name": "Direxion Daily Semiconductor Bull 3x aStock",
+      "symbol": "ASOXL",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175688/large/FLKR.png?1787292275",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175725/large/SOXL.png?1787292400",
       "extensions": {
         "assetType": "etf",
         "issuer": "Anchored Capital Ltd (BVI)"
@@ -3057,11 +3057,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x6910acdc21a86dad4fde233764fdac4f4ce187e8",
-      "name": "Direxion Daily Semiconductor Bull 3x aStock",
-      "symbol": "ASOXL",
+      "address": "0x4f9b7d336b1972dd4c93ca250121aacaa6b083aa",
+      "name": "Franklin FTSE South Korea aStock",
+      "symbol": "AFLKR",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175725/large/SOXL.png?1787292400",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175688/large/FLKR.png?1787292275",
       "extensions": {
         "assetType": "etf",
         "issuer": "Anchored Capital Ltd (BVI)"
@@ -3081,18 +3081,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0x057a4712d82d83909b149f6e4390e5298ffdeb3c",
-      "name": "SPDR Bridgewater All Weather aStock",
-      "symbol": "AALLW",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175667/large/ALLW.png?1787292206",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Anchored Capital Ltd (BVI)"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0x1d236e2ef49bf8b425a5d81332230fdfdaa20aee",
       "name": "Global X AI & Technology aStock",
       "symbol": "AAIQ",
@@ -3105,13 +3093,13 @@
     },
     {
       "chainId": 4663,
-      "address": "0xc54ce75193a68602bc01ffd2b112da3948eb14a7",
-      "name": "Micron Technology aStock",
-      "symbol": "AMU",
+      "address": "0x057a4712d82d83909b149f6e4390e5298ffdeb3c",
+      "name": "SPDR Bridgewater All Weather aStock",
+      "symbol": "AALLW",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175704/large/MU.png?1787292329",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175667/large/ALLW.png?1787292206",
       "extensions": {
-        "assetType": "stock",
+        "assetType": "etf",
         "issuer": "Anchored Capital Ltd (BVI)"
       }
     },
@@ -3129,13 +3117,13 @@
     },
     {
       "chainId": 4663,
-      "address": "0x3e4a2f26fc4f92d92d7cd1e49ddade32869d00a4",
-      "name": "SPDR Gold Shares aStock",
-      "symbol": "AGLD",
+      "address": "0xc54ce75193a68602bc01ffd2b112da3948eb14a7",
+      "name": "Micron Technology aStock",
+      "symbol": "AMU",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175692/large/GLD.png?1787292288",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175704/large/MU.png?1787292329",
       "extensions": {
-        "assetType": "etf",
+        "assetType": "stock",
         "issuer": "Anchored Capital Ltd (BVI)"
       }
     },
@@ -3146,6 +3134,18 @@
       "symbol": "AHOOD",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175695/large/HOOD.png?1787292298",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Anchored Capital Ltd (BVI)"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x72e4f625b68f8d7a08dfb5a88065d6bb90052098",
+      "name": "Circle aStock",
+      "symbol": "ACRCL",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175681/large/CRCL.png?1787292252",
       "extensions": {
         "assetType": "stock",
         "issuer": "Anchored Capital Ltd (BVI)"
@@ -3165,11 +3165,23 @@
     },
     {
       "chainId": 4663,
-      "address": "0x72e4f625b68f8d7a08dfb5a88065d6bb90052098",
-      "name": "Circle aStock",
-      "symbol": "ACRCL",
+      "address": "0x3e4a2f26fc4f92d92d7cd1e49ddade32869d00a4",
+      "name": "SPDR Gold Shares aStock",
+      "symbol": "AGLD",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175681/large/CRCL.png?1787292252",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175692/large/GLD.png?1787292288",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "Anchored Capital Ltd (BVI)"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0xc8c3bbd0af3f10293d75dd468c51f3f81fc22fee",
+      "name": "IONQ aStock",
+      "symbol": "AIONQ",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175697/large/IONQ.png?1787292305",
       "extensions": {
         "assetType": "stock",
         "issuer": "Anchored Capital Ltd (BVI)"
@@ -3201,30 +3213,6 @@
     },
     {
       "chainId": 4663,
-      "address": "0xa6d6d48d778539103d379a66697acc22dd7b1d3c",
-      "name": "iShares Silver Trust aStock",
-      "symbol": "ASLV",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175721/large/SLV.png?1787292387",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Anchored Capital Ltd (BVI)"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0xc8c3bbd0af3f10293d75dd468c51f3f81fc22fee",
-      "name": "IONQ aStock",
-      "symbol": "AIONQ",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175697/large/IONQ.png?1787292305",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Anchored Capital Ltd (BVI)"
-      }
-    },
-    {
-      "chainId": 4663,
       "address": "0xf63ad58f1d4d1276ea0de2490689942303d2d446",
       "name": "Technology Select Sector SPDR aStock",
       "symbol": "AXLK",
@@ -3249,13 +3237,13 @@
     },
     {
       "chainId": 4663,
-      "address": "0x8339d77b003589cf90f17729595afe05ad951ac5",
-      "name": "Salesforce aStock",
-      "symbol": "ACRM",
+      "address": "0xa6d6d48d778539103d379a66697acc22dd7b1d3c",
+      "name": "iShares Silver Trust aStock",
+      "symbol": "ASLV",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175682/large/CRM.png?1787292255",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175721/large/SLV.png?1787292387",
       "extensions": {
-        "assetType": "stock",
+        "assetType": "etf",
         "issuer": "Anchored Capital Ltd (BVI)"
       }
     },
@@ -3266,18 +3254,6 @@
       "symbol": "ARKLB",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175717/large/RKLB.png?1787292374",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Anchored Capital Ltd (BVI)"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x6b97a52c6877faf6f3836377b37e4a0a27edde01",
-      "name": "ServiceNow aStock",
-      "symbol": "ANOW",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175706/large/NOW.png?1787292336",
       "extensions": {
         "assetType": "stock",
         "issuer": "Anchored Capital Ltd (BVI)"
@@ -3309,11 +3285,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x49e30f2d4a1b9a1766f0675adaf04f70681fbb63",
-      "name": "Western Digital aStock",
-      "symbol": "AWDC",
+      "address": "0xdfa678fa8d208ed3125e84a184fb39f2a22817a4",
+      "name": "D-Wave Quantum aStock",
+      "symbol": "AQBTS",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175739/large/WDC.png?1787292446",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175712/large/QBTS.png?1787292356",
       "extensions": {
         "assetType": "stock",
         "issuer": "Anchored Capital Ltd (BVI)"
@@ -3321,11 +3297,35 @@
     },
     {
       "chainId": 4663,
-      "address": "0xdfa678fa8d208ed3125e84a184fb39f2a22817a4",
-      "name": "D-Wave Quantum aStock",
-      "symbol": "AQBTS",
+      "address": "0x6b97a52c6877faf6f3836377b37e4a0a27edde01",
+      "name": "ServiceNow aStock",
+      "symbol": "ANOW",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175712/large/QBTS.png?1787292356",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175706/large/NOW.png?1787292336",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Anchored Capital Ltd (BVI)"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x8339d77b003589cf90f17729595afe05ad951ac5",
+      "name": "Salesforce aStock",
+      "symbol": "ACRM",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175682/large/CRM.png?1787292255",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Anchored Capital Ltd (BVI)"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x49e30f2d4a1b9a1766f0675adaf04f70681fbb63",
+      "name": "Western Digital aStock",
+      "symbol": "AWDC",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175739/large/WDC.png?1787292446",
       "extensions": {
         "assetType": "stock",
         "issuer": "Anchored Capital Ltd (BVI)"
@@ -3345,13 +3345,13 @@
     },
     {
       "chainId": 4663,
-      "address": "0xfd8ae3a6e660efdfce2ae9bdcdcb81c9a959a846",
-      "name": "Global X Robotics & AI aStock",
-      "symbol": "ABOTZ",
+      "address": "0xd8c1dae1c55b2fa349f78ce34553e075aad6b8a2",
+      "name": "Coinbase Global aStock",
+      "symbol": "ACOIN",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175676/large/BOTZ.png?1787292235",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175679/large/COIN.png?1787292245",
       "extensions": {
-        "assetType": "etf",
+        "assetType": "stock",
         "issuer": "Anchored Capital Ltd (BVI)"
       }
     },
@@ -3369,13 +3369,13 @@
     },
     {
       "chainId": 4663,
-      "address": "0xd8c1dae1c55b2fa349f78ce34553e075aad6b8a2",
-      "name": "Coinbase Global aStock",
-      "symbol": "ACOIN",
+      "address": "0xfd8ae3a6e660efdfce2ae9bdcdcb81c9a959a846",
+      "name": "Global X Robotics & AI aStock",
+      "symbol": "ABOTZ",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175679/large/COIN.png?1787292245",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175676/large/BOTZ.png?1787292235",
       "extensions": {
-        "assetType": "stock",
+        "assetType": "etf",
         "issuer": "Anchored Capital Ltd (BVI)"
       }
     },
@@ -3393,6 +3393,18 @@
     },
     {
       "chainId": 4663,
+      "address": "0x37bb22af99a6c2b23cfc2ea0ccb7151752a0fd5a",
+      "name": "Arm Holdings aStock",
+      "symbol": "AARM",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175672/large/ARM.png?1787292222",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Anchored Capital Ltd (BVI)"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0xc060d393df9ca0e96fb5434ff3223c085c4b2e2a",
       "name": "Seagate Technology aStock",
       "symbol": "ASTX",
@@ -3405,11 +3417,23 @@
     },
     {
       "chainId": 4663,
-      "address": "0x37bb22af99a6c2b23cfc2ea0ccb7151752a0fd5a",
-      "name": "Arm Holdings aStock",
-      "symbol": "AARM",
+      "address": "0xc3b236fb3cd15e3d996f3b49c0ee034bc18accf9",
+      "name": "Rigetti Computing aStock",
+      "symbol": "ARGTI",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175672/large/ARM.png?1787292222",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175716/large/RGTI.png?1787292370",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Anchored Capital Ltd (BVI)"
+      }
+    },
+    {
+      "chainId": 4663,
+      "address": "0x822594e4bc4c8237e77e5620744d3f383e77d4fe",
+      "name": "Nebius Group aStock",
+      "symbol": "ANBIS",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175705/large/NBIS.png?1787292333",
       "extensions": {
         "assetType": "stock",
         "issuer": "Anchored Capital Ltd (BVI)"
@@ -3434,30 +3458,6 @@
       "symbol": "ASNDK",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175724/large/SNDK.png?1787292397",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Anchored Capital Ltd (BVI)"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0x822594e4bc4c8237e77e5620744d3f383e77d4fe",
-      "name": "Nebius Group aStock",
-      "symbol": "ANBIS",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175705/large/NBIS.png?1787292333",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Anchored Capital Ltd (BVI)"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0xc3b236fb3cd15e3d996f3b49c0ee034bc18accf9",
-      "name": "Rigetti Computing aStock",
-      "symbol": "ARGTI",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175716/large/RGTI.png?1787292370",
       "extensions": {
         "assetType": "stock",
         "issuer": "Anchored Capital Ltd (BVI)"
@@ -3561,6 +3561,18 @@
     },
     {
       "chainId": 4663,
+      "address": "0xda230a7ec7aff66e62ff3e225c3d9c42093c23ae",
+      "name": "Moderna Inc aStock",
+      "symbol": "AMRNA",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175699/large/MRNA.png?1787292312",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Anchored Capital Ltd (BVI)"
+      }
+    },
+    {
+      "chainId": 4663,
       "address": "0x3d054231ed348b1c52684e2477f935fe06dafd85",
       "name": "ProShares UltraPro Short QQQ aStock",
       "symbol": "ASQQQ",
@@ -3573,23 +3585,11 @@
     },
     {
       "chainId": 4663,
-      "address": "0x215cce3e783fc7fafbed758d55ef5b654fd69a34",
-      "name": "GraniteShares 2x Short SK Hynix Daily ETF aStock",
-      "symbol": "ASKDD",
+      "address": "0xb66340a2bc5f95b127534ba5f24827802b9bc7ee",
+      "name": "Palo Alto Networks Inc aStock",
+      "symbol": "APANW",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175720/large/SKDD.png?1787292384",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "Anchored Capital Ltd (BVI)"
-      }
-    },
-    {
-      "chainId": 4663,
-      "address": "0xda230a7ec7aff66e62ff3e225c3d9c42093c23ae",
-      "name": "Moderna Inc aStock",
-      "symbol": "AMRNA",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175699/large/MRNA.png?1787292312",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175710/large/PANW.png?1787292349",
       "extensions": {
         "assetType": "stock",
         "issuer": "Anchored Capital Ltd (BVI)"
@@ -3609,13 +3609,13 @@
     },
     {
       "chainId": 4663,
-      "address": "0xb66340a2bc5f95b127534ba5f24827802b9bc7ee",
-      "name": "Palo Alto Networks Inc aStock",
-      "symbol": "APANW",
+      "address": "0x215cce3e783fc7fafbed758d55ef5b654fd69a34",
+      "name": "GraniteShares 2x Short SK Hynix Daily ETF aStock",
+      "symbol": "ASKDD",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175710/large/PANW.png?1787292349",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175720/large/SKDD.png?1787292384",
       "extensions": {
-        "assetType": "stock",
+        "assetType": "etf",
         "issuer": "Anchored Capital Ltd (BVI)"
       }
     },
@@ -4102,5 +4102,5 @@
   ],
   "name": "RWA on Robinhood Chain",
   "logoURI": "https://files.cow.fi/token-lists/images/rwa-list-logo.svg",
-  "timestamp": "2026-12-18T00:22:33.542Z"
+  "timestamp": "2026-12-19T00:22:03.767Z"
 }
