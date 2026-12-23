@@ -6,7 +6,7 @@
   "version": {
     "major": 2,
     "minor": 3,
-    "patch": 11
+    "patch": 12
   },
   "tokens": [
     {
@@ -94,6 +94,41 @@
     },
     {
       "chainId": 57073,
+      "address": "0xfbfc1fd14eec970276c8a3bf5e6131cd751cc0b9",
+      "name": "IREN xStock",
+      "symbol": "IRENX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176163/large/IRENx.png?1787821909",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 57073,
+      "address": "0xffae0b911cb2cb7b49fd75011d99d137c040a9ef",
+      "name": "Vanguard S&P 500 xStock",
+      "symbol": "VOOX",
+      "decimals": 18,
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 57073,
+      "address": "0x5fb4184f8b515b1c54d1bac839dcf81276d6b73e",
+      "name": "GE Vernova Inc. xStock",
+      "symbol": "GEVX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176114/large/GEVx.png?1787821710",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 57073,
       "address": "0x6f75ac3b1b6fbe8bb5f948e25af03620f26ae838",
       "name": "Energy Select Sector SPDR Fund xStock",
       "symbol": "XLEX",
@@ -101,6 +136,17 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102172852/large/xlex.png?1776234964",
       "extensions": {
         "assetType": "etf",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 57073,
+      "address": "0x0a62db029ab8dc0b49b3e8159431728dbd23c7bf",
+      "name": "Vertiv Holdings Co xStock",
+      "symbol": "VRTX",
+      "decimals": 18,
+      "extensions": {
+        "assetType": "stock",
         "issuer": "xStocks"
       }
     },
@@ -154,11 +200,11 @@
     },
     {
       "chainId": 57073,
-      "address": "0x0e6607ab45d2ca779068cd6d9426c409773969fd",
-      "name": "Global X Uranium ETF xStock",
-      "symbol": "URAX",
+      "address": "0x91ea54a8a5426c0a0bea55968dd71abce7b92751",
+      "name": "Vanguard Total International Stock ETF xStock",
+      "symbol": "VXUSX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102176414/large/URAx.png?1787822889",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176438/large/VXUSx.png?1787822966",
       "extensions": {
         "assetType": "etf",
         "issuer": "xStocks"
@@ -166,13 +212,13 @@
     },
     {
       "chainId": 57073,
-      "address": "0x44e49dde02c954cd9b67923af7b1070412e8f34e",
-      "name": "Vida Global xStock",
-      "symbol": "VIDAX",
+      "address": "0x0e6607ab45d2ca779068cd6d9426c409773969fd",
+      "name": "Global X Uranium ETF xStock",
+      "symbol": "URAX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102176425/large/VIDAx.png?1787822930",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176414/large/URAx.png?1787822889",
       "extensions": {
-        "assetType": "stock",
+        "assetType": "etf",
         "issuer": "xStocks"
       }
     },
@@ -190,11 +236,11 @@
     },
     {
       "chainId": 57073,
-      "address": "0x22e1991e5f82736a2a990322a46aac0e95826c5b",
-      "name": "Bit Digital xStock",
-      "symbol": "BTBTX",
+      "address": "0x44e49dde02c954cd9b67923af7b1070412e8f34e",
+      "name": "Vida Global xStock",
+      "symbol": "VIDAX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/69657/large/Ticker_BTBTx__Company_Name_Bit_Digital__size_200x200.png?1759233843",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176425/large/VIDAx.png?1787822930",
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
@@ -207,6 +253,18 @@
       "symbol": "WULFX",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/69625/large/Ticker_WULFx__Company_Name_TeraWulf__size_200x200.png?1759233242",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 57073,
+      "address": "0x22e1991e5f82736a2a990322a46aac0e95826c5b",
+      "name": "Bit Digital xStock",
+      "symbol": "BTBTX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/69657/large/Ticker_BTBTx__Company_Name_Bit_Digital__size_200x200.png?1759233843",
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
@@ -563,17 +621,6 @@
       "symbol": "ANTASX",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175901/large/ANTASx.png?1787820824",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 57073,
-      "address": "0x0a62db029ab8dc0b49b3e8159431728dbd23c7bf",
-      "name": "Vertiv Holdings Co xStock",
-      "symbol": "VRTX",
-      "decimals": 18,
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
@@ -3359,18 +3406,6 @@
     },
     {
       "chainId": 57073,
-      "address": "0x5fb4184f8b515b1c54d1bac839dcf81276d6b73e",
-      "name": "GE Vernova Inc. xStock",
-      "symbol": "GEVX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102176114/large/GEVx.png?1787821710",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 57073,
       "address": "0x5fe45d4b2cad6eb5ef6bda8626764817fdb4e940",
       "name": "Boston Scientific xStock",
       "symbol": "BSXX",
@@ -5106,18 +5141,6 @@
       "symbol": "SPYx",
       "decimals": 18,
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SPYx.png"
-    },
-    {
-      "chainId": 57073,
-      "address": "0x91ea54a8a5426c0a0bea55968dd71abce7b92751",
-      "name": "Vanguard Total International Stock ETF xStock",
-      "symbol": "VXUSX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102176438/large/VXUSx.png?1787822966",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "xStocks"
-      }
     },
     {
       "chainId": 57073,
@@ -9341,18 +9364,6 @@
     },
     {
       "chainId": 57073,
-      "address": "0xfbfc1fd14eec970276c8a3bf5e6131cd751cc0b9",
-      "name": "IREN xStock",
-      "symbol": "IRENX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102176163/large/IRENx.png?1787821909",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 57073,
       "address": "0xfcbd9b46e71b627798b5d175047f0c46d30006cf",
       "name": "Host Hotels & Resorts xStock",
       "symbol": "HSTX",
@@ -9458,20 +9469,9 @@
         "assetType": "stock",
         "issuer": "xStocks"
       }
-    },
-    {
-      "chainId": 57073,
-      "address": "0xffae0b911cb2cb7b49fd75011d99d137c040a9ef",
-      "name": "Vanguard S&P 500 xStock",
-      "symbol": "VOOX",
-      "decimals": 18,
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "xStocks"
-      }
     }
   ],
   "name": "RWA on Ink",
   "logoURI": "https://files.cow.fi/token-lists/images/rwa-list-logo.svg",
-  "timestamp": "2026-12-22T00:22:40.790Z"
+  "timestamp": "2026-12-23T00:22:17.993Z"
 }
