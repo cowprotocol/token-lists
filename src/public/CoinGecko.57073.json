@@ -3,7 +3,7 @@
     "defi"
   ],
   "version": {
-    "major": 61,
+    "major": 62,
     "minor": 0,
     "patch": 0
   },
@@ -50,6 +50,14 @@
     },
     {
       "chainId": 57073,
+      "address": "0x142cdc44890978b506e745bb3bd11607b7f7faef",
+      "name": "PayPal USD",
+      "symbol": "PYUSD",
+      "decimals": 6,
+      "logoURI": "https://assets.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788"
+    },
+    {
+      "chainId": 57073,
       "address": "0x7956db5b0e49d12cf9f1216bbb8f60e2d719a63f",
       "name": "EURC",
       "symbol": "EURC",
@@ -58,11 +66,11 @@
     },
     {
       "chainId": 57073,
-      "address": "0x142cdc44890978b506e745bb3bd11607b7f7faef",
-      "name": "PayPal USD",
-      "symbol": "PYUSD",
-      "decimals": 6,
-      "logoURI": "https://assets.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788"
+      "address": "0x4200000000000000000000000000000000000006",
+      "name": "Ink Bridged WETH (Ink)",
+      "symbol": "WETH",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/52918/large/weth_2.jpg?1734684690"
     },
     {
       "chainId": 57073,
@@ -82,11 +90,11 @@
     },
     {
       "chainId": 57073,
-      "address": "0x4200000000000000000000000000000000000006",
-      "name": "Ink Bridged WETH (Ink)",
-      "symbol": "WETH",
+      "address": "0x909369940f22dc1c143ac78753a33f41597138b1",
+      "name": "Anthropic xStock",
+      "symbol": "ANTX",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/52918/large/weth_2.jpg?1734684690"
+      "logoURI": "https://assets.coingecko.com/coins/images/102180104/large/ANTx.png?1793861573"
     },
     {
       "chainId": 57073,
@@ -106,11 +114,19 @@
     },
     {
       "chainId": 57073,
-      "address": "0x909369940f22dc1c143ac78753a33f41597138b1",
-      "name": "Anthropic xStock",
-      "symbol": "ANTX",
+      "address": "0xa3d68b74bf0528fdd07263c60d6488749044914b",
+      "name": "Wrapped eETH",
+      "symbol": "WEETH",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/102180104/large/ANTx.png?1793861573"
+      "logoURI": "https://assets.coingecko.com/coins/images/33033/large/weETH.png?1701438396"
+    },
+    {
+      "chainId": 57073,
+      "address": "0xfc421ad3c883bf9e7c4f42de845c4e4405799e73",
+      "name": "GHO",
+      "symbol": "GHO",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/30663/large/gho-token-logo.png?1720517092"
     },
     {
       "chainId": 57073,
@@ -122,35 +138,11 @@
     },
     {
       "chainId": 57073,
-      "address": "0xa3d68b74bf0528fdd07263c60d6488749044914b",
-      "name": "Wrapped eETH",
-      "symbol": "WEETH",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/33033/large/weETH.png?1701438396"
-    },
-    {
-      "chainId": 57073,
-      "address": "0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
-      "name": "Inku the Cat",
-      "symbol": "INKU",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/102180759/large/logo1.png?1797940501"
-    },
-    {
-      "chainId": 57073,
       "address": "0x5bcf6b008bf80b9296238546bace1797657b05d6",
       "name": "Re Protocol reUSD",
       "symbol": "REUSD",
       "decimals": 18,
       "logoURI": "https://assets.coingecko.com/coins/images/66291/large/Points_Program_Group_91.png?1749676055"
-    },
-    {
-      "chainId": 57073,
-      "address": "0xe7e553cd128f0011777323a0b44a7b96ea1cb540",
-      "name": "Wrapped SP500 xStock",
-      "symbol": "WSPYX",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/102179483/large/wspyx.png?1791952080"
     },
     {
       "chainId": 57073,
@@ -170,27 +162,11 @@
     },
     {
       "chainId": 57073,
-      "address": "0xfc421ad3c883bf9e7c4f42de845c4e4405799e73",
-      "name": "GHO",
-      "symbol": "GHO",
+      "address": "0xe7e553cd128f0011777323a0b44a7b96ea1cb540",
+      "name": "Wrapped SP500 xStock",
+      "symbol": "WSPYX",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/30663/large/gho-token-logo.png?1720517092"
-    },
-    {
-      "chainId": 57073,
-      "address": "0xf1815bd50389c46847f0bda824ec8da914045d14",
-      "name": "Stargate Bridged USDC",
-      "symbol": "USDC.E",
-      "decimals": 6,
-      "logoURI": "https://assets.coingecko.com/coins/images/69316/large/usdc.jpg?1758186473"
-    },
-    {
-      "chainId": 57073,
-      "address": "0xed58fd2cd2c5081c59da3b179512f3b2137c04c6",
-      "name": "Hastra AUTO",
-      "symbol": "AUTO",
-      "decimals": 6,
-      "logoURI": "https://assets.coingecko.com/coins/images/102174221/large/AUTO_200x200_%281%29.png?1782569824"
+      "logoURI": "https://assets.coingecko.com/coins/images/102179483/large/wspyx.png?1791952080"
     },
     {
       "chainId": 57073,
@@ -202,19 +178,19 @@
     },
     {
       "chainId": 57073,
-      "address": "0xebadb0ec09651afc67db9038393fc7d3fcba9668",
-      "name": "Krakt",
-      "symbol": "KRAKT",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/102180739/large/krakt-avatar.png?1797760695"
+      "address": "0xf1815bd50389c46847f0bda824ec8da914045d14",
+      "name": "Stargate Bridged USDC",
+      "symbol": "USDC.E",
+      "decimals": 6,
+      "logoURI": "https://assets.coingecko.com/coins/images/69316/large/usdc.jpg?1758186473"
     },
     {
       "chainId": 57073,
-      "address": "0x62c99fac20b33b5423fdf9226179e973a8353e36",
-      "name": "Bert",
-      "symbol": "BERT",
+      "address": "0x48041f42f403dbb5def3da39f03f444fdf89c3b2",
+      "name": "Inku the Cat",
+      "symbol": "INKU",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/68104/large/BERT_LOGO_4.jpg?1754802668"
+      "logoURI": "https://assets.coingecko.com/coins/images/102180759/large/logo1.png?1797940501"
     },
     {
       "chainId": 57073,
@@ -223,6 +199,22 @@
       "symbol": "KHYPE",
       "decimals": 18,
       "logoURI": "https://assets.coingecko.com/coins/images/102176672/large/kHYPE.png?1788459787"
+    },
+    {
+      "chainId": 57073,
+      "address": "0xebadb0ec09651afc67db9038393fc7d3fcba9668",
+      "name": "Krakt",
+      "symbol": "KRAKT",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/102180739/large/krakt-avatar.png?1797760695"
+    },
+    {
+      "chainId": 57073,
+      "address": "0xed58fd2cd2c5081c59da3b179512f3b2137c04c6",
+      "name": "Hastra AUTO",
+      "symbol": "AUTO",
+      "decimals": 6,
+      "logoURI": "https://assets.coingecko.com/coins/images/102174221/large/AUTO_200x200_%281%29.png?1782569824"
     },
     {
       "chainId": 57073,
@@ -242,19 +234,19 @@
     },
     {
       "chainId": 57073,
+      "address": "0x62c99fac20b33b5423fdf9226179e973a8353e36",
+      "name": "Bert",
+      "symbol": "BERT",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/68104/large/BERT_LOGO_4.jpg?1754802668"
+    },
+    {
+      "chainId": 57073,
       "address": "0xb63efbc28860c8097e341de1fcf59456161e9d98",
       "name": "Sandisk Corporation xStock",
       "symbol": "SNDKX",
       "decimals": 18,
       "logoURI": "https://assets.coingecko.com/coins/images/102172849/large/sndkx.png?1776231942"
-    },
-    {
-      "chainId": 57073,
-      "address": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f",
-      "name": "Moderna xStock",
-      "symbol": "MRNAX",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/102175802/large/MRNA.webp?1787656673"
     },
     {
       "chainId": 57073,
@@ -266,14 +258,6 @@
     },
     {
       "chainId": 57073,
-      "address": "0xe8245188db1efc91aef32e7aa4cf346b9a5830cf",
-      "name": "CF Large Cap Index",
-      "symbol": "LCAP",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/69331/large/LCAP_1024.png?1758220127"
-    },
-    {
-      "chainId": 57073,
       "address": "0xd642b49d10cc6e1bc1c6945725667c35e0875f22",
       "name": "Purple",
       "symbol": "PURPLE",
@@ -282,11 +266,11 @@
     },
     {
       "chainId": 57073,
-      "address": "0x44e49dde02c954cd9b67923af7b1070412e8f34e",
-      "name": "Vida Global xStock",
-      "symbol": "VIDAX",
+      "address": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f",
+      "name": "Moderna xStock",
+      "symbol": "MRNAX",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/102176425/large/VIDAx.png?1787822930"
+      "logoURI": "https://assets.coingecko.com/coins/images/102175802/large/MRNA.webp?1787656673"
     },
     {
       "chainId": 57073,
@@ -306,18 +290,35 @@
     },
     {
       "chainId": 57073,
-      "address": "0xffae0b911cb2cb7b49fd75011d99d137c040a9ef",
-      "name": "Vanguard S&P 500 xStock",
-      "symbol": "VOOX",
-      "decimals": 18
+      "address": "0xe8245188db1efc91aef32e7aa4cf346b9a5830cf",
+      "name": "CF Large Cap Index",
+      "symbol": "LCAP",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/69331/large/LCAP_1024.png?1758220127"
     },
     {
       "chainId": 57073,
-      "address": "0xae4efbc7736f963982aacb17efa37fcbab924cb3",
-      "name": "Solv Protocol BTC",
-      "symbol": "SOLVBTC",
+      "address": "0xc3eacf0612346366db554c991d7858716db09f58",
+      "name": "Kelp DAO Restaked ETH",
+      "symbol": "RSETH",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/36800/large/solvBTC.png?1719810684"
+      "logoURI": "https://assets.coingecko.com/coins/images/33800/large/Icon___Dark.png?1702991855"
+    },
+    {
+      "chainId": 57073,
+      "address": "0x44e49dde02c954cd9b67923af7b1070412e8f34e",
+      "name": "Vida Global xStock",
+      "symbol": "VIDAX",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/102176425/large/VIDAx.png?1787822930"
+    },
+    {
+      "chainId": 57073,
+      "address": "0xef172ee53fbbe945ae2bd6ccff93384acf9cf19d",
+      "name": "Ink Cat",
+      "symbol": "ICAT",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/102178462/large/photo_2026-08-24_23-39-19.jpg?1789630768"
     },
     {
       "chainId": 57073,
@@ -337,29 +338,6 @@
     },
     {
       "chainId": 57073,
-      "address": "0xef172ee53fbbe945ae2bd6ccff93384acf9cf19d",
-      "name": "Ink Cat",
-      "symbol": "ICAT",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/102178462/large/photo_2026-08-24_23-39-19.jpg?1789630768"
-    },
-    {
-      "chainId": 57073,
-      "address": "0x6f75ac3b1b6fbe8bb5f948e25af03620f26ae838",
-      "name": "Energy Select Sector SPDR Fund xStock",
-      "symbol": "XLEX",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/102172852/large/xlex.png?1776234964"
-    },
-    {
-      "chainId": 57073,
-      "address": "0x0a62db029ab8dc0b49b3e8159431728dbd23c7bf",
-      "name": "Vertiv Holdings Co xStock",
-      "symbol": "VRTX",
-      "decimals": 18
-    },
-    {
-      "chainId": 57073,
       "address": "0xd3c8da379d71a33bfee8875f87ac2748beb1d58d",
       "name": "Universal BTC",
       "symbol": "UNIBTC",
@@ -368,35 +346,19 @@
     },
     {
       "chainId": 57073,
-      "address": "0xc3eacf0612346366db554c991d7858716db09f58",
-      "name": "Kelp DAO Restaked ETH",
-      "symbol": "RSETH",
+      "address": "0xae4efbc7736f963982aacb17efa37fcbab924cb3",
+      "name": "Solv Protocol BTC",
+      "symbol": "SOLVBTC",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/33800/large/Icon___Dark.png?1702991855"
+      "logoURI": "https://assets.coingecko.com/coins/images/36800/large/solvBTC.png?1719810684"
     },
     {
       "chainId": 57073,
-      "address": "0xc0c2150cf0870e2d7abc7cde17c20a542fafbb9b",
-      "name": "TeraWulf xStock",
-      "symbol": "WULFX",
+      "address": "0x6f75ac3b1b6fbe8bb5f948e25af03620f26ae838",
+      "name": "Energy Select Sector SPDR Fund xStock",
+      "symbol": "XLEX",
       "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/69625/large/Ticker_WULFx__Company_Name_TeraWulf__size_200x200.png?1759233242"
-    },
-    {
-      "chainId": 57073,
-      "address": "0x53eb0098d09b8d1008f382bbd2a5d4f649111710",
-      "name": "WATCHDOGS",
-      "symbol": "WATCH",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/67089/large/GkveKRgXcAESEPj_%281%29.png?1751702681"
-    },
-    {
-      "chainId": 57073,
-      "address": "0x22e1991e5f82736a2a990322a46aac0e95826c5b",
-      "name": "Bit Digital xStock",
-      "symbol": "BTBTX",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/69657/large/Ticker_BTBTx__Company_Name_Bit_Digital__size_200x200.png?1759233843"
+      "logoURI": "https://assets.coingecko.com/coins/images/102172852/large/xlex.png?1776234964"
     },
     {
       "chainId": 57073,
@@ -416,11 +378,74 @@
     },
     {
       "chainId": 57073,
+      "address": "0x22e1991e5f82736a2a990322a46aac0e95826c5b",
+      "name": "Bit Digital xStock",
+      "symbol": "BTBTX",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/69657/large/Ticker_BTBTx__Company_Name_Bit_Digital__size_200x200.png?1759233843"
+    },
+    {
+      "chainId": 57073,
+      "address": "0x7636244bab612264e1b2dfd4ba6e26d0311b1eb7",
+      "name": "Constellation Energy Corporation xStock",
+      "symbol": "CEGX",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/102172728/large/CEGx-logo.png?1775052068"
+    },
+    {
+      "chainId": 57073,
+      "address": "0x53eb0098d09b8d1008f382bbd2a5d4f649111710",
+      "name": "WATCHDOGS",
+      "symbol": "WATCH",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/67089/large/GkveKRgXcAESEPj_%281%29.png?1751702681"
+    },
+    {
+      "chainId": 57073,
+      "address": "0xed579847e45b0c48cfd608da829073b2f7e65cf0",
+      "name": "Energy Fuels Inc. xStock",
+      "symbol": "UUUUX",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/102176421/large/UUUUx.png?1787822917"
+    },
+    {
+      "chainId": 57073,
       "address": "0x0c5e2d1c98cd265c751e02f8f3293bc5764f9111",
       "name": "Shroomy",
       "symbol": "SHROOMY",
       "decimals": 18,
       "logoURI": "https://assets.coingecko.com/coins/images/54002/large/1000000182.jpg?1737942213"
+    },
+    {
+      "chainId": 57073,
+      "address": "0xffae0b911cb2cb7b49fd75011d99d137c040a9ef",
+      "name": "Vanguard S&P 500 xStock",
+      "symbol": "VOOX",
+      "decimals": 18
+    },
+    {
+      "chainId": 57073,
+      "address": "0x4b0ee7c047d43ca403239f28f42115bedb7c0076",
+      "name": "Oklo xStock",
+      "symbol": "OKLOX",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/69622/large/Ticker_OKLOx__Company_Name_Oklo__size_200x200.png?1759233239"
+    },
+    {
+      "chainId": 57073,
+      "address": "0xc99f5c922dae05b6e2ff83463ce705ef7c91f077",
+      "name": "Solv Protocol Staked BTC",
+      "symbol": "XSOLVBTC",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/39384/large/xSolvBTC.png?1744170824"
+    },
+    {
+      "chainId": 57073,
+      "address": "0x5fb4184f8b515b1c54d1bac839dcf81276d6b73e",
+      "name": "GE Vernova Inc. xStock",
+      "symbol": "GEVX",
+      "decimals": 18,
+      "logoURI": "https://assets.coingecko.com/coins/images/102176114/large/GEVx.png?1787821710"
     },
     {
       "chainId": 57073,
@@ -440,38 +465,21 @@
     },
     {
       "chainId": 57073,
-      "address": "0x4b0ee7c047d43ca403239f28f42115bedb7c0076",
-      "name": "Oklo xStock",
-      "symbol": "OKLOX",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/69622/large/Ticker_OKLOx__Company_Name_Oklo__size_200x200.png?1759233239"
-    },
-    {
-      "chainId": 57073,
-      "address": "0x5fb4184f8b515b1c54d1bac839dcf81276d6b73e",
-      "name": "GE Vernova Inc. xStock",
-      "symbol": "GEVX",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/102176114/large/GEVx.png?1787821710"
-    },
-    {
-      "chainId": 57073,
-      "address": "0xc99f5c922dae05b6e2ff83463ce705ef7c91f077",
-      "name": "Solv Protocol Staked BTC",
-      "symbol": "XSOLVBTC",
-      "decimals": 18,
-      "logoURI": "https://assets.coingecko.com/coins/images/39384/large/xSolvBTC.png?1744170824"
-    },
-    {
-      "chainId": 57073,
       "address": "0xca5f2ccbd9c40b32657df57c716de44237f80f05",
       "name": "Kraken",
       "symbol": "KRAKEN",
       "decimals": 18,
       "logoURI": "https://assets.coingecko.com/coins/images/52919/large/kraken.jpg?1734685461"
+    },
+    {
+      "chainId": 57073,
+      "address": "0x0a62db029ab8dc0b49b3e8159431728dbd23c7bf",
+      "name": "Vertiv Holdings Co xStock",
+      "symbol": "VRTX",
+      "decimals": 18
     }
   ],
   "name": "CoinGecko on Ink",
   "logoURI": "https://support.coingecko.com/hc/article_attachments/4499575478169/CoinGecko_logo.png",
-  "timestamp": "2026-12-23T00:03:00.373Z"
+  "timestamp": "2026-12-24T00:03:15.395Z"
 }
