@@ -6,7 +6,7 @@
   "version": {
     "major": 7,
     "minor": 0,
-    "patch": 1
+    "patch": 2
   },
   "tokens": [
     {
@@ -135,18 +135,6 @@
     },
     {
       "chainId": 1,
-      "address": "0x56ba8b58b7d1f6d384a1c4dd553f39ebc8741b8e",
-      "name": "Kinesis Silver",
-      "symbol": "KAG",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/29789/large/kag-currency-ticker.png?1696528719",
-      "extensions": {
-        "assetType": "commodity",
-        "issuer": "Kinesis Money"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
       "name": "NVIDIA xStock",
       "symbol": "NVDAX",
@@ -155,6 +143,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x56ba8b58b7d1f6d384a1c4dd553f39ebc8741b8e",
+      "name": "Kinesis Silver",
+      "symbol": "KAG",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/29789/large/kag-currency-ticker.png?1696528719",
+      "extensions": {
+        "assetType": "commodity",
+        "issuer": "Kinesis Money"
       }
     },
     {
@@ -958,18 +958,6 @@
     },
     {
       "chainId": 1,
-      "address": "0x58100046a4afcd4ee4fadbd4244f3f895a341c56",
-      "name": "SK Hynix xStock",
-      "symbol": "SKHYX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174327/large/SKHYx.png?1783238310",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x8d05432c2786e3f93f1a9a62b9572dbf54f3ea06",
       "name": "iShares Russell 1000 Growth ETF (Ondo Tokenized ETF)",
       "symbol": "IWFON",
@@ -978,6 +966,18 @@
       "extensions": {
         "assetType": "etf",
         "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x58100046a4afcd4ee4fadbd4244f3f895a341c56",
+      "name": "SK Hynix xStock",
+      "symbol": "SKHYX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174327/large/SKHYx.png?1783238310",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
       }
     },
     {
@@ -1006,18 +1006,6 @@
     },
     {
       "chainId": 1,
-      "address": "0xbb8774fb97436d23d74c1b882e8e9a69322cfd31",
-      "name": "Amazon (Ondo Tokenized Stock)",
-      "symbol": "AMZNON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68604/large/amznon_160x160.png?1756129958",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0xa45cd7ac9865b9539166ebaf2abc362df4736580",
       "name": "ProShares UltraPro QQQ (Ondo Tokenized)",
       "symbol": "TQQQON",
@@ -1025,6 +1013,18 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/71460/large/tqqqon_160x160.png?1767890499",
       "extensions": {
         "assetType": "etf",
+        "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0xbb8774fb97436d23d74c1b882e8e9a69322cfd31",
+      "name": "Amazon (Ondo Tokenized Stock)",
+      "symbol": "AMZNON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68604/large/amznon_160x160.png?1756129958",
+      "extensions": {
+        "assetType": "stock",
         "issuer": "Ondo Finance"
       }
     },
@@ -1209,25 +1209,13 @@
     },
     {
       "chainId": 1,
-      "address": "0x6f38e0f1a73c96cb3f42598613ea3474f09cb200",
-      "name": "Draggable Aktionariat AG",
-      "symbol": "DAKS",
-      "decimals": 0,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/28988/large/AKS.png?1696527961",
+      "address": "0xe72fe64840f4ef80e3ec73a1c749491b5c938cb9",
+      "name": "Nest Treasury Vault",
+      "symbol": "NTBILL",
+      "decimals": 6,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55513/large/nTBILL-token.png?1746437745",
       "extensions": {
-        "assetType": "stock"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0x9e3bf4ecfc44eedd624f26656b6736a3f093b073",
-      "name": "TSMC xStock",
-      "symbol": "TSMX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/69641/large/Ticker_TSMx__Company_Name_TSMC__size_200x200.png?1759233773",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
+        "assetType": "bond"
       }
     },
     {
@@ -1244,6 +1232,18 @@
     },
     {
       "chainId": 1,
+      "address": "0x9e3bf4ecfc44eedd624f26656b6736a3f093b073",
+      "name": "TSMC xStock",
+      "symbol": "TSMX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/69641/large/Ticker_TSMx__Company_Name_TSMC__size_200x200.png?1759233773",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0x36b90adcdc99be31bf39a3c031288baa0b457e10",
       "name": "Alphabet Class C (Ondo Tokenized Stock)",
       "symbol": "GOOGON",
@@ -1252,17 +1252,6 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0xe72fe64840f4ef80e3ec73a1c749491b5c938cb9",
-      "name": "Nest Treasury Vault",
-      "symbol": "NTBILL",
-      "decimals": 6,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55513/large/nTBILL-token.png?1746437745",
-      "extensions": {
-        "assetType": "bond"
       }
     },
     {
@@ -1303,17 +1292,6 @@
     },
     {
       "chainId": 1,
-      "address": "0xfc209eeba3d744aa741cc5c2a73ebf9c977b5f82",
-      "name": "Brickken",
-      "symbol": "BKN",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/18474/large/brickken-coin.png?1696517960",
-      "extensions": {
-        "assetType": "commodity"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0xbbcb0356bb9e6b3faa5cbf9e5f36185d53403ac9",
       "name": "Backed Coinbase Global",
       "symbol": "BCOIN",
@@ -1336,6 +1314,18 @@
     },
     {
       "chainId": 1,
+      "address": "0x69af64f409c08e9076bf7f3ed9db3a7409717161",
+      "name": "GoldZip Gold",
+      "symbol": "XGZ",
+      "decimals": 8,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102173928/large/GZ_icon.png?1781334698",
+      "extensions": {
+        "assetType": "commodity",
+        "issuer": "Midas Labs"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0x548308e91ec9f285c7bff05295badbd56a6e4971",
       "name": "Oracle xStock",
       "symbol": "ORCLX",
@@ -1348,14 +1338,13 @@
     },
     {
       "chainId": 1,
-      "address": "0x69af64f409c08e9076bf7f3ed9db3a7409717161",
-      "name": "GoldZip Gold",
-      "symbol": "XGZ",
-      "decimals": 8,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102173928/large/GZ_icon.png?1781334698",
+      "address": "0xfc209eeba3d744aa741cc5c2a73ebf9c977b5f82",
+      "name": "Brickken",
+      "symbol": "BKN",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/18474/large/brickken-coin.png?1696517960",
       "extensions": {
-        "assetType": "commodity",
-        "issuer": "Midas Labs"
+        "assetType": "commodity"
       }
     },
     {
@@ -1442,6 +1431,18 @@
     },
     {
       "chainId": 1,
+      "address": "0x123ffe0a3c62878dcbee2742227dc8990058d9e1",
+      "name": "Matrixdock Silver",
+      "symbol": "XAGM",
+      "decimals": 9,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102172552/large/XAGM_icon.png?1773848751",
+      "extensions": {
+        "assetType": "commodity",
+        "issuer": "Matrixdock"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0xe51ba774ebf6392c45bf1d9e6b334d07992460d3",
       "name": "ASML Holding NV (Ondo Tokenized Stock)",
       "symbol": "ASMLON",
@@ -1462,18 +1463,6 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0x123ffe0a3c62878dcbee2742227dc8990058d9e1",
-      "name": "Matrixdock Silver",
-      "symbol": "XAGM",
-      "decimals": 9,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102172552/large/XAGM_icon.png?1773848751",
-      "extensions": {
-        "assetType": "commodity",
-        "issuer": "Matrixdock"
       }
     },
     {
@@ -1669,11 +1658,11 @@
     },
     {
       "chainId": 1,
-      "address": "0x0c666485b02f7a87d21add7aeb9f5e64975aa490",
-      "name": "Palantir Technologies (Ondo Tokenized Stock)",
-      "symbol": "PLTRON",
+      "address": "0x2ca12a3f9635fd69c21580def14f25c210ca9612",
+      "name": "Super Micro Computer (Ondo Tokenized Stock)",
+      "symbol": "SMCION",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68594/large/pltron_160x160.png?1756129883",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68559/large/smcion_160x160.png?1756105887",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -1681,11 +1670,11 @@
     },
     {
       "chainId": 1,
-      "address": "0x2ca12a3f9635fd69c21580def14f25c210ca9612",
-      "name": "Super Micro Computer (Ondo Tokenized Stock)",
-      "symbol": "SMCION",
+      "address": "0x0c666485b02f7a87d21add7aeb9f5e64975aa490",
+      "name": "Palantir Technologies (Ondo Tokenized Stock)",
+      "symbol": "PLTRON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68559/large/smcion_160x160.png?1756105887",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68594/large/pltron_160x160.png?1756129883",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -1728,6 +1717,18 @@
     },
     {
       "chainId": 1,
+      "address": "0x4833e7f4f0460f4b72a3a5879a6c9841bcc5b58b",
+      "name": "iShares Silver Trust xStock",
+      "symbol": "SLVX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102171956/large/Ticker_SLVx__Company_Name_iShares_Silver_Trust__Size_64x64.png?1770653635",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0xd08ddb436e731f32455fe302723ee0fd2e9e8706",
       "name": "Petrobras (Ondo Tokenized Stock)",
       "symbol": "PBRON",
@@ -1764,14 +1765,14 @@
     },
     {
       "chainId": 1,
-      "address": "0x4833e7f4f0460f4b72a3a5879a6c9841bcc5b58b",
-      "name": "iShares Silver Trust xStock",
-      "symbol": "SLVX",
+      "address": "0x28151f5888833d3d767c4d6945a0ee50d1b193e3",
+      "name": "Novo Nordisk (Ondo Tokenized Stock)",
+      "symbol": "NVOON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102171956/large/Ticker_SLVx__Company_Name_iShares_Silver_Trust__Size_64x64.png?1770653635",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68554/large/nvoon_160x160.png?1756105715",
       "extensions": {
-        "assetType": "etf",
-        "issuer": "xStocks"
+        "assetType": "stock",
+        "issuer": "Ondo Finance"
       }
     },
     {
@@ -1788,14 +1789,14 @@
     },
     {
       "chainId": 1,
-      "address": "0x28151f5888833d3d767c4d6945a0ee50d1b193e3",
-      "name": "Novo Nordisk (Ondo Tokenized Stock)",
-      "symbol": "NVOON",
+      "address": "0xe5f6d3b2405abdfe6f660e63202b25d23763160d",
+      "name": "Gamestop xStock",
+      "symbol": "GMEX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68554/large/nvoon_160x160.png?1756105715",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55607/large/Ticker_GME__Company_Name_gamestop__size_200x200_2x.png?1746858467",
       "extensions": {
         "assetType": "stock",
-        "issuer": "Ondo Finance"
+        "issuer": "xStocks"
       }
     },
     {
@@ -1808,18 +1809,6 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0xe5f6d3b2405abdfe6f660e63202b25d23763160d",
-      "name": "Gamestop xStock",
-      "symbol": "GMEX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55607/large/Ticker_GME__Company_Name_gamestop__size_200x200_2x.png?1746858467",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
       }
     },
     {
@@ -1883,18 +1872,6 @@
     },
     {
       "chainId": 1,
-      "address": "0xd904bcf89b7cedf5c89f9df7e829191d695f847e",
-      "name": "General Electric (Ondo Tokenized Stock)",
-      "symbol": "GEON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68614/large/geon_160x160.png?1756130103",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0xc445d35f74f8cd24a596d4db8228840d0a938f6d",
       "name": "Strive Series A Preferred (Dinari Tokenized Stock)",
       "symbol": "SATA",
@@ -1907,14 +1884,14 @@
     },
     {
       "chainId": 1,
-      "address": "0xbd730e618bcd88c82ddee52e10275cf2f88a4777",
-      "name": "Vanguard xStock",
-      "symbol": "VTIX",
+      "address": "0xd904bcf89b7cedf5c89f9df7e829191d695f847e",
+      "name": "General Electric (Ondo Tokenized Stock)",
+      "symbol": "GEON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/66697/large/Ticker_VTI__Company_Name_Vanguard__size_200x200_2x.png?1750266977",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68614/large/geon_160x160.png?1756130103",
       "extensions": {
-        "assetType": "etf",
-        "issuer": "xStocks"
+        "assetType": "stock",
+        "issuer": "Ondo Finance"
       }
     },
     {
@@ -1931,6 +1908,18 @@
     },
     {
       "chainId": 1,
+      "address": "0xbd730e618bcd88c82ddee52e10275cf2f88a4777",
+      "name": "Vanguard xStock",
+      "symbol": "VTIX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/66697/large/Ticker_VTI__Company_Name_Vanguard__size_200x200_2x.png?1750266977",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0x01b19c68f8a9ee3a480da788ba401cfabdf19b93",
       "name": "Linde plc (Ondo Tokenized Stock)",
       "symbol": "LINON",
@@ -1939,6 +1928,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x9b4db2271eb1fa0aee1aba7ed55e51c38ce514a3",
+      "name": "Space Exploration Technologies (Dinari Tokenized Stock)",
+      "symbol": "SPCX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102175178/large/dinari-logo-green-with-margin.png?1785403479",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
       }
     },
     {
@@ -1991,18 +1992,6 @@
     },
     {
       "chainId": 1,
-      "address": "0x9b4db2271eb1fa0aee1aba7ed55e51c38ce514a3",
-      "name": "Space Exploration Technologies (Dinari Tokenized Stock)",
-      "symbol": "SPCX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102175178/large/dinari-logo-green-with-margin.png?1785403479",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0xe3419710c1f77d44b4dab02316d3f048818c4e59",
       "name": "Qualcomm (Ondo Tokenized Stock)",
       "symbol": "QCOMON",
@@ -2051,6 +2040,29 @@
     },
     {
       "chainId": 1,
+      "address": "0x6f38e0f1a73c96cb3f42598613ea3474f09cb200",
+      "name": "Draggable Aktionariat AG",
+      "symbol": "DAKS",
+      "decimals": 0,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/28988/large/AKS.png?1696527961",
+      "extensions": {
+        "assetType": "stock"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x3859385363f7bb4dfe42811ccf3f294fcd41dd1d",
+      "name": "Abbott (Ondo Tokenized Stock)",
+      "symbol": "ABTON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68552/large/abton_160x160.png?1756105660",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0xed3618bb8778f8ebbe2f241da532227591771d04",
       "name": "iBoxx $ High Yield Corporate Bond ETF (Ondo Tokenized ETF)",
       "symbol": "HYGON",
@@ -2087,35 +2099,11 @@
     },
     {
       "chainId": 1,
-      "address": "0x3859385363f7bb4dfe42811ccf3f294fcd41dd1d",
-      "name": "Abbott (Ondo Tokenized Stock)",
-      "symbol": "ABTON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68552/large/abton_160x160.png?1756105660",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x36e3b8d9aad0e51ac08e56a75a8f6005bf68535b",
       "name": "Rocket Lab (Ondo Tokenized)",
       "symbol": "RKLBON",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102172439/large/rklbon_160x160.png?1773419655",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0x2b7727076b9c9b1834a2f95b81f12eedd30db9f1",
-      "name": "Coherent (Ondo Tokenized)",
-      "symbol": "COHRON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102172481/large/cohron_160x160.png?1773506851",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -2135,6 +2123,18 @@
     },
     {
       "chainId": 1,
+      "address": "0x2b7727076b9c9b1834a2f95b81f12eedd30db9f1",
+      "name": "Coherent (Ondo Tokenized)",
+      "symbol": "COHRON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102172481/large/cohron_160x160.png?1773506851",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0x9f13a262ac5be07a8e6eac09d01daf00be5e0fce",
       "name": "SilverTimes Token",
       "symbol": "STT",
@@ -2146,11 +2146,11 @@
     },
     {
       "chainId": 1,
-      "address": "0x8bcf9012f4b0c1c3d359edb7133c294f82f80790",
-      "name": "ServiceNow (Ondo Tokenized Stock)",
-      "symbol": "NOWON",
+      "address": "0xe45575b8895664dedf7beffee98b078f2cf1a192",
+      "name": "Corning (Ondo Tokenized)",
+      "symbol": "GLWON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68644/large/nowon_160x160.png?1756156127",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102173732/large/glwon_160x160.png?1781494196",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -2158,11 +2158,11 @@
     },
     {
       "chainId": 1,
-      "address": "0xe45575b8895664dedf7beffee98b078f2cf1a192",
-      "name": "Corning (Ondo Tokenized)",
-      "symbol": "GLWON",
+      "address": "0x8bcf9012f4b0c1c3d359edb7133c294f82f80790",
+      "name": "ServiceNow (Ondo Tokenized Stock)",
+      "symbol": "NOWON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102173732/large/glwon_160x160.png?1781494196",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68644/large/nowon_160x160.png?1756156127",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -2206,17 +2206,6 @@
     },
     {
       "chainId": 1,
-      "address": "0xa045c4477fb0a0630a50e7915a7fb4d82ede362b",
-      "name": "Ondo 8 Targeted Income TR Portfolio",
-      "symbol": "YLD8ON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102178493/large/brainon_160x160.png?1789709953",
-      "extensions": {
-        "assetType": "other"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x0c8276e4fec072cf7854be69c70f7773d1610857",
       "name": "Costco (Ondo Tokenized Stock)",
       "symbol": "COSTON",
@@ -2237,6 +2226,17 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0xa045c4477fb0a0630a50e7915a7fb4d82ede362b",
+      "name": "Ondo 8 Targeted Income TR Portfolio",
+      "symbol": "YLD8ON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102178493/large/brainon_160x160.png?1789709953",
+      "extensions": {
+        "assetType": "other"
       }
     },
     {
@@ -2313,11 +2313,11 @@
     },
     {
       "chainId": 1,
-      "address": "0xdcc1a2699441079da889b1f49e12b69cc791129b",
-      "name": "Coca-Cola xStock",
-      "symbol": "KOX",
+      "address": "0x19c41ea77b34bbdee61c3a87a75d1abda2ed0be4",
+      "name": "Eli Lilly xStock",
+      "symbol": "LLYX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55622/large/Ticker_KO__Company_Name_CokeCola__size_200x200_2x.png?1746861996",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55623/large/Ticker_LLY__Company_Name_Lilly__size_200x200_2x.png?1746862036",
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
@@ -2325,11 +2325,11 @@
     },
     {
       "chainId": 1,
-      "address": "0x19c41ea77b34bbdee61c3a87a75d1abda2ed0be4",
-      "name": "Eli Lilly xStock",
-      "symbol": "LLYX",
+      "address": "0xdcc1a2699441079da889b1f49e12b69cc791129b",
+      "name": "Coca-Cola xStock",
+      "symbol": "KOX",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55623/large/Ticker_LLY__Company_Name_Lilly__size_200x200_2x.png?1746862036",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55622/large/Ticker_KO__Company_Name_CokeCola__size_200x200_2x.png?1746861996",
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
@@ -2408,11 +2408,11 @@
     },
     {
       "chainId": 1,
-      "address": "0x075756f3b6381a79633438faa8964946bf40163d",
-      "name": "UnitedHealth (Ondo Tokenized Stock)",
-      "symbol": "UNHON",
+      "address": "0x25018520138bbab60684ad7983d4432e8b8e926b",
+      "name": "Chipotle (Ondo Tokenized Stock)",
+      "symbol": "CMGON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68624/large/unhon_160x160.png?1756130276",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68567/large/cmgon_160x160.png?1756106157",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -2420,11 +2420,11 @@
     },
     {
       "chainId": 1,
-      "address": "0x25018520138bbab60684ad7983d4432e8b8e926b",
-      "name": "Chipotle (Ondo Tokenized Stock)",
-      "symbol": "CMGON",
+      "address": "0x075756f3b6381a79633438faa8964946bf40163d",
+      "name": "UnitedHealth (Ondo Tokenized Stock)",
+      "symbol": "UNHON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68567/large/cmgon_160x160.png?1756106157",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68624/large/unhon_160x160.png?1756130276",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -2658,18 +2658,6 @@
     },
     {
       "chainId": 1,
-      "address": "0x93a96721a624822a6ab6461a7891a5c6b154102f",
-      "name": "Fabrinet (Ondo Tokenized)",
-      "symbol": "FNON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102173794/large/fnon_160x160.png?1781494322",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x4fc5b9f8933597d3ecf84d0611687e1dc8dd576f",
       "name": "SPDR Bloomberg 1-3 Month T-Bill ETF (Anchored Tokenized ETF)",
       "symbol": "ABIL",
@@ -2678,6 +2666,18 @@
       "extensions": {
         "assetType": "etf",
         "issuer": "Anchored Capital Ltd (BVI)"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x93a96721a624822a6ab6461a7891a5c6b154102f",
+      "name": "Fabrinet (Ondo Tokenized)",
+      "symbol": "FNON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102173794/large/fnon_160x160.png?1781494322",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Ondo Finance"
       }
     },
     {
@@ -2898,6 +2898,17 @@
     },
     {
       "chainId": 1,
+      "address": "0x86856814e74456893cfc8946bedcbb472b5fa856",
+      "name": "Gold Token",
+      "symbol": "GLDT",
+      "decimals": 8,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/53968/large/gldt_200x200.png?1737793227",
+      "extensions": {
+        "assetType": "commodity"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0x55720ef5b023fd043ae5f8d2e526030207978950",
       "name": "Salesforce (Ondo Tokenized Stock)",
       "symbol": "CRMON",
@@ -2906,17 +2917,6 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0x86856814e74456893cfc8946bedcbb472b5fa856",
-      "name": "Gold Token",
-      "symbol": "GLDT",
-      "decimals": 8,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/53968/large/gldt_200x200.png?1737793227",
-      "extensions": {
-        "assetType": "commodity"
       }
     },
     {
@@ -3041,11 +3041,11 @@
     },
     {
       "chainId": 1,
-      "address": "0x510dd21055188eda378714de3bb5591ffa0cc468",
-      "name": "BitGo Holdings (Ondo Tokenized Stock)",
-      "symbol": "BTGOON",
+      "address": "0xf192957ae52db3eb088654403cc2eded014ae556",
+      "name": "Eli Lilly (Ondo Tokenized Stock)",
+      "symbol": "LLYON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/71702/large/btgoon_160x160.png?1769009385",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68643/large/llyon_160x160.png?1756156107",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -3053,11 +3053,11 @@
     },
     {
       "chainId": 1,
-      "address": "0xf192957ae52db3eb088654403cc2eded014ae556",
-      "name": "Eli Lilly (Ondo Tokenized Stock)",
-      "symbol": "LLYON",
+      "address": "0x510dd21055188eda378714de3bb5591ffa0cc468",
+      "name": "BitGo Holdings (Ondo Tokenized Stock)",
+      "symbol": "BTGOON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68643/large/llyon_160x160.png?1756156107",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/71702/large/btgoon_160x160.png?1769009385",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -3266,18 +3266,6 @@
     },
     {
       "chainId": 1,
-      "address": "0xd9fc3e075d45254a1d834fea18af8041207dea0a",
-      "name": "JPMorgan Chase xStock",
-      "symbol": "JPMX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55621/large/Ticker_JPM__Company_Name_JPMorganChase__size_200x200_2x.png?1746861978",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x24e5bc45d5b6cef6f38989ac33df587a3fc850cf",
       "name": "Cipher Mining (Ondo Tokenized Stock)",
       "symbol": "CIFRON",
@@ -3286,6 +3274,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x521860bb5df5468358875266b89bfe90d990c6e7",
+      "name": "DFDV xStock",
+      "symbol": "DFDVX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/66919/large/DFDVx.png?1751053171",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
       }
     },
     {
@@ -3314,11 +3314,35 @@
     },
     {
       "chainId": 1,
+      "address": "0x2363fd1235c1b6d3a5088ddf8df3a0b3a30c5293",
+      "name": "Visa xStock",
+      "symbol": "VX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55642/large/Ticker_V__Company_Name_Visa__size_200x200_2x.png?1746863879",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0xefd30445a4ec1f4b3e0a6f4d9bdbd215f805047f",
       "name": "Moderna xStock",
       "symbol": "MRNAX",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/102175802/large/MRNA.webp?1787656673",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0xd9fc3e075d45254a1d834fea18af8041207dea0a",
+      "name": "JPMorgan Chase xStock",
+      "symbol": "JPMX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55621/large/Ticker_JPM__Company_Name_JPMorganChase__size_200x200_2x.png?1746861978",
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
@@ -3349,18 +3373,6 @@
     },
     {
       "chainId": 1,
-      "address": "0x521860bb5df5468358875266b89bfe90d990c6e7",
-      "name": "DFDV xStock",
-      "symbol": "DFDVX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/66919/large/DFDVx.png?1751053171",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x0e05ba0756c504b69aaa642f7379cd1af7c63969",
       "name": "RoboStrategy (Ondo Tokenized)",
       "symbol": "BOTON",
@@ -3369,18 +3381,6 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0x2363fd1235c1b6d3a5088ddf8df3a0b3a30c5293",
-      "name": "Visa xStock",
-      "symbol": "VX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55642/large/Ticker_V__Company_Name_Visa__size_200x200_2x.png?1746863879",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
       }
     },
     {
@@ -3457,6 +3457,17 @@
     },
     {
       "chainId": 1,
+      "address": "0xc95506540268b0447663efbfffd71b51fe92ea7f",
+      "name": "Aktionariat wemakeit AG Tokenized Shares",
+      "symbol": "WMKT",
+      "decimals": 0,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102172881/large/WMKT.png?1776404030",
+      "extensions": {
+        "assetType": "stock"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0x2f2e4b09b99fbf018f600e031aafd9da6347cc75",
       "name": "IonQ (Ondo Tokenized)",
       "symbol": "IONQON",
@@ -3465,17 +3476,6 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0xc95506540268b0447663efbfffd71b51fe92ea7f",
-      "name": "Aktionariat wemakeit AG Tokenized Shares",
-      "symbol": "WMKT",
-      "decimals": 0,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102172881/large/WMKT.png?1776404030",
-      "extensions": {
-        "assetType": "stock"
       }
     },
     {
@@ -3528,18 +3528,6 @@
     },
     {
       "chainId": 1,
-      "address": "0x61882bb63af8e6a39531175cdfde1fcd98346503",
-      "name": "Cerebras Systems (Ondo Tokenized)",
-      "symbol": "CBRSON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102173790/large/cbrson_160x160.png?1781494311",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x5c424b9b60383fce7fe7069d2a2b1047bcd04a73",
       "name": "iShares 1-3 Year Treasury Bond ETF (Ondo Tokenized)",
       "symbol": "SHYON",
@@ -3547,6 +3535,18 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102172418/large/shyon_160x160.png?1773394465",
       "extensions": {
         "assetType": "etf",
+        "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x61882bb63af8e6a39531175cdfde1fcd98346503",
+      "name": "Cerebras Systems (Ondo Tokenized)",
+      "symbol": "CBRSON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102173790/large/cbrson_160x160.png?1781494311",
+      "extensions": {
+        "assetType": "stock",
         "issuer": "Ondo Finance"
       }
     },
@@ -3732,18 +3732,6 @@
     },
     {
       "chainId": 1,
-      "address": "0x980a1001ee94e54142b231f44c7ca7c9df71fbe1",
-      "name": "Cisco Systems (Ondo Tokenized Stock)",
-      "symbol": "CSCOON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68566/large/cscoon_160x160.png?1756106113",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x6a668332825450acd2e449372057d31b3de16a1e",
       "name": "Core MSCI Emerging Markets xStock",
       "symbol": "IEMGX",
@@ -3752,6 +3740,18 @@
       "extensions": {
         "assetType": "etf",
         "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x980a1001ee94e54142b231f44c7ca7c9df71fbe1",
+      "name": "Cisco Systems (Ondo Tokenized Stock)",
+      "symbol": "CSCOON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68566/large/cscoon_160x160.png?1756106113",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Ondo Finance"
       }
     },
     {
@@ -4188,18 +4188,6 @@
     },
     {
       "chainId": 1,
-      "address": "0x69bb721889fa2714ab0fd769e9c5d5ba3eca0494",
-      "name": "Microsoft (Dinari Tokenized Stock)",
-      "symbol": "MSFT",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174912/large/dinari-logo-green-with-margin.png?1785402537",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x53aff1d59ea64f7f836670e33e99a0443f0ef25c",
       "name": "Broadcom (Dinari Tokenized Stock)",
       "symbol": "AVGO",
@@ -4220,6 +4208,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x69bb721889fa2714ab0fd769e9c5d5ba3eca0494",
+      "name": "Microsoft (Dinari Tokenized Stock)",
+      "symbol": "MSFT",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174912/large/dinari-logo-green-with-margin.png?1785402537",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
       }
     },
     {
@@ -4260,6 +4260,18 @@
     },
     {
       "chainId": 1,
+      "address": "0xdba228936f4079daf9aa906fd48a87f2300405f4",
+      "name": "Danaher xStock",
+      "symbol": "DHRX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55648/large/Ticker_DHR__Company_Name_SP500__size_200x200_2x.png?1746864250",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0xe12bb32d77be4db10ddc82088b230d35d097e9c5",
       "name": "Palo Alto Networks xStock",
       "symbol": "PANWX",
@@ -4277,18 +4289,6 @@
       "symbol": "TONXX",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/69617/large/Ticker_TONx__Company_Name_TON__size_200x200.png?1759233179",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0xdba228936f4079daf9aa906fd48a87f2300405f4",
-      "name": "Danaher xStock",
-      "symbol": "DHRX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55648/large/Ticker_DHR__Company_Name_SP500__size_200x200_2x.png?1746864250",
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
@@ -4320,18 +4320,6 @@
     },
     {
       "chainId": 1,
-      "address": "0x0b955628acf18834a7bf81fbe303c36221f2fd26",
-      "name": "Advanced Micro Devices (Dinari Tokenized Stock)",
-      "symbol": "AMD",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174922/large/dinari-logo-green-with-margin.png?1785402573",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x89233399708c18ac6887f90a2b4cd8ba5fedd06e",
       "name": "Abbott xStock",
       "symbol": "ABTX",
@@ -4340,6 +4328,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x0b955628acf18834a7bf81fbe303c36221f2fd26",
+      "name": "Advanced Micro Devices (Dinari Tokenized Stock)",
+      "symbol": "AMD",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174922/large/dinari-logo-green-with-margin.png?1785402573",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Dinari"
       }
     },
     {
@@ -4380,18 +4380,6 @@
     },
     {
       "chainId": 1,
-      "address": "0xb365cd2588065f522d379ad19e903304f6b622c6",
-      "name": "Mastercard xStock",
-      "symbol": "MAX",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/55624/large/Ticker_MA__Company_Name_Mastercard__size_200x200_2x.png?1746862053",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x211d1d372e6a782e9786b045004382834bdb224e",
       "name": "Hyperliquid Strategies (Ondo Tokenized)",
       "symbol": "PURRON",
@@ -4400,6 +4388,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0xb365cd2588065f522d379ad19e903304f6b622c6",
+      "name": "Mastercard xStock",
+      "symbol": "MAX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/55624/large/Ticker_MA__Company_Name_Mastercard__size_200x200_2x.png?1746862053",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
       }
     },
     {
@@ -4428,14 +4428,14 @@
     },
     {
       "chainId": 1,
-      "address": "0x44e49dde02c954cd9b67923af7b1070412e8f34e",
-      "name": "Vida Global xStock",
-      "symbol": "VIDAX",
+      "address": "0x4c82c8cd9a218612dce60b156b73a36705645e3b",
+      "name": "McDonald's (Ondo Tokenized Stock)",
+      "symbol": "MCDON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102176425/large/VIDAx.png?1787822930",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68620/large/mcdon_160x160.png?1756130244",
       "extensions": {
         "assetType": "stock",
-        "issuer": "xStocks"
+        "issuer": "Ondo Finance"
       }
     },
     {
@@ -4452,6 +4452,18 @@
     },
     {
       "chainId": 1,
+      "address": "0x44e49dde02c954cd9b67923af7b1070412e8f34e",
+      "name": "Vida Global xStock",
+      "symbol": "VIDAX",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102176425/large/VIDAx.png?1787822930",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "xStocks"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0x2f9a35ab5ddfbc49927bfdeab98a86c53dc6e763",
       "name": "Amber xStock",
       "symbol": "AMBRX",
@@ -4460,18 +4472,6 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "xStocks"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0x4c82c8cd9a218612dce60b156b73a36705645e3b",
-      "name": "McDonald's (Ondo Tokenized Stock)",
-      "symbol": "MCDON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68620/large/mcdon_160x160.png?1756130244",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
       }
     },
     {
@@ -4620,11 +4620,11 @@
     },
     {
       "chainId": 1,
-      "address": "0xebe0d1b1d50bc68458fcdc45c3c276d57cdc422b",
-      "name": "Tower Semiconductor (Ondo Tokenized)",
-      "symbol": "TSEMON",
+      "address": "0x03c1ec4ca9dbb168e6db0def827c085999cbffaf",
+      "name": "JPMorgan Chase (Ondo Tokenized Stock)",
+      "symbol": "JPMON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102173792/large/tsemon_160x160.png?1781494316",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/68602/large/jpmon_160x160.png?1756129944",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -4632,11 +4632,11 @@
     },
     {
       "chainId": 1,
-      "address": "0x03c1ec4ca9dbb168e6db0def827c085999cbffaf",
-      "name": "JPMorgan Chase (Ondo Tokenized Stock)",
-      "symbol": "JPMON",
+      "address": "0xebe0d1b1d50bc68458fcdc45c3c276d57cdc422b",
+      "name": "Tower Semiconductor (Ondo Tokenized)",
+      "symbol": "TSEMON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/68602/large/jpmon_160x160.png?1756129944",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102173792/large/tsemon_160x160.png?1781494316",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -5147,6 +5147,18 @@
     },
     {
       "chainId": 1,
+      "address": "0xe2c149fa719d43912bfe584c71c9a6a018a5e916",
+      "name": "USA Rare Earth (Ondo Tokenized)",
+      "symbol": "USARON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102173768/large/usaron_160x160.png?1781494247",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 1,
       "address": "0x592643a667633bca51cb2387c98b6de6ce549a45",
       "name": "AMC Entertainment (Ondo Tokenized Stock)",
       "symbol": "AMCON",
@@ -5164,18 +5176,6 @@
       "symbol": "RIOTON",
       "decimals": 18,
       "logoURI": "https://coin-images.coingecko.com/coins/images/68547/large/rioton_160x160.png?1756105446",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
-      "address": "0xe2c149fa719d43912bfe584c71c9a6a018a5e916",
-      "name": "USA Rare Earth (Ondo Tokenized)",
-      "symbol": "USARON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102173768/large/usaron_160x160.png?1781494247",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -6071,18 +6071,6 @@
     },
     {
       "chainId": 1,
-      "address": "0x8e6a5338eac4b6fe8d51a7653fad3b9da755eea6",
-      "name": "ConocoPhillips (Ondo Tokenized Stock)",
-      "symbol": "COPON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/71416/large/copon_160x160.png?1767880759",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0xf89983560d466efa2c38f3308886e5a3127ab1c1",
       "name": "Uber Technologies (Dinari Tokenized Stock)",
       "symbol": "UBER",
@@ -6091,6 +6079,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x8e6a5338eac4b6fe8d51a7653fad3b9da755eea6",
+      "name": "ConocoPhillips (Ondo Tokenized Stock)",
+      "symbol": "COPON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/71416/large/copon_160x160.png?1767880759",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Ondo Finance"
       }
     },
     {
@@ -6191,17 +6191,6 @@
     },
     {
       "chainId": 1,
-      "address": "0xdec933e2392ad908263e70a386fbf34e703ffe8f",
-      "name": "Wrapped Backed Coinbase Global",
-      "symbol": "WBCOIN",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/54429/large/bCOIN_200p.png?1740041341",
-      "extensions": {
-        "assetType": "stock"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0xf0e9e98ef4b78ddfbbfafba519345d877eb7a81e",
       "name": "iShares MSCI Emerging Markets ETF (Dinari Tokenized ETF)",
       "symbol": "EEM",
@@ -6298,14 +6287,13 @@
     },
     {
       "chainId": 1,
-      "address": "0x966db065199a3edea2228c6e5eb6ac49ff251acc",
-      "name": "SoundHound AI (Ondo Tokenized)",
-      "symbol": "SOUNON",
+      "address": "0xdec933e2392ad908263e70a386fbf34e703ffe8f",
+      "name": "Wrapped Backed Coinbase Global",
+      "symbol": "WBCOIN",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/71466/large/sounon_160x160.png?1767891383",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/54429/large/bCOIN_200p.png?1740041341",
       "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
+        "assetType": "stock"
       }
     },
     {
@@ -6317,6 +6305,18 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/71478/large/usfron_160x160.png?1767892375",
       "extensions": {
         "assetType": "etf",
+        "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x966db065199a3edea2228c6e5eb6ac49ff251acc",
+      "name": "SoundHound AI (Ondo Tokenized)",
+      "symbol": "SOUNON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/71466/large/sounon_160x160.png?1767891383",
+      "extensions": {
+        "assetType": "stock",
         "issuer": "Ondo Finance"
       }
     },
@@ -6622,18 +6622,6 @@
     },
     {
       "chainId": 1,
-      "address": "0xfa9f0bf8baa9a3d5e0a8e5c0aeaf186acabef63d",
-      "name": "Coupang (Ondo Tokenized Stock)",
-      "symbol": "CPNGON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/71417/large/cpngon_160x160.png?1767880918",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x1b71d09c0238a52cb5c9ef036fe85895931cb359",
       "name": "CME Group (Dinari Tokenized Stock)",
       "symbol": "CME",
@@ -6654,6 +6642,18 @@
       "extensions": {
         "assetType": "etf",
         "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0xfa9f0bf8baa9a3d5e0a8e5c0aeaf186acabef63d",
+      "name": "Coupang (Ondo Tokenized Stock)",
+      "symbol": "CPNGON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/71417/large/cpngon_160x160.png?1767880918",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Ondo Finance"
       }
     },
     {
@@ -7066,11 +7066,11 @@
     },
     {
       "chainId": 1,
-      "address": "0x1c5fa55eade69ae98571059332520f73733c2d82",
-      "name": "Amgen (Ondo Tokenized Stock)",
-      "symbol": "AMGNON",
+      "address": "0x8e82a0d7347329703fb6c6a745b1c2b3abb1658c",
+      "name": "SolarEdge Technologies (Ondo Tokenized)",
+      "symbol": "SEDGON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/71402/large/amgnon_160x160.png?1767875106",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102172442/large/sedgon_160x160.png?1773419776",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -7078,11 +7078,11 @@
     },
     {
       "chainId": 1,
-      "address": "0x8e82a0d7347329703fb6c6a745b1c2b3abb1658c",
-      "name": "SolarEdge Technologies (Ondo Tokenized)",
-      "symbol": "SEDGON",
+      "address": "0x1c5fa55eade69ae98571059332520f73733c2d82",
+      "name": "Amgen (Ondo Tokenized Stock)",
+      "symbol": "AMGNON",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102172442/large/sedgon_160x160.png?1773419776",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/71402/large/amgnon_160x160.png?1767875106",
       "extensions": {
         "assetType": "stock",
         "issuer": "Ondo Finance"
@@ -7510,18 +7510,6 @@
     },
     {
       "chainId": 1,
-      "address": "0xb326821b68313082f00a1a4d6fa3f924d3e826dc",
-      "name": "GlobalFoundries (Ondo Tokenized)",
-      "symbol": "GFSON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102173868/large/gfson_160x160.png?1781494374",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x9ebd34d99cc3a45b39cafc14ad7994263fa2be56",
       "name": "ProShares Short QQQ (Ondo Tokenized)",
       "symbol": "PSQON",
@@ -7529,6 +7517,18 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/71459/large/psqon_160x160.png?1767890433",
       "extensions": {
         "assetType": "etf",
+        "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0xb326821b68313082f00a1a4d6fa3f924d3e826dc",
+      "name": "GlobalFoundries (Ondo Tokenized)",
+      "symbol": "GFSON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102173868/large/gfson_160x160.png?1781494374",
+      "extensions": {
+        "assetType": "stock",
         "issuer": "Ondo Finance"
       }
     },
@@ -7690,18 +7690,6 @@
     },
     {
       "chainId": 1,
-      "address": "0x2ddc2391cc89e3e716a938f089ae755174cfdf1f",
-      "name": "Analog Devices (Ondo Tokenized Stock)",
-      "symbol": "ADION",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/71403/large/adion_160x160.png?1767875295",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0xc5668c968f2fd3b56c190cb3abbbc7a6ad52ce06",
       "name": "Amplify CWP Enhanced Dividend Income ETF (Dinari Tokenized E",
       "symbol": "DIVO",
@@ -7722,6 +7710,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Anchored Capital Ltd (BVI)"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0x2ddc2391cc89e3e716a938f089ae755174cfdf1f",
+      "name": "Analog Devices (Ondo Tokenized Stock)",
+      "symbol": "ADION",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/71403/large/adion_160x160.png?1767875295",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Ondo Finance"
       }
     },
     {
@@ -8554,18 +8554,6 @@
     },
     {
       "chainId": 1,
-      "address": "0xd1c3bf5dde6ee17ae2a472a8c4f0258e0b350cb4",
-      "name": "MaxLinear (Ondo Tokenized)",
-      "symbol": "MXLON",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102173770/large/mxlon_160x160.png?1781494253",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Ondo Finance"
-      }
-    },
-    {
-      "chainId": 1,
       "address": "0x5f3b897deea4ea0cb6aefe50bd2ae556cf6f4b63",
       "name": "RoboStrategy Inc aStock",
       "symbol": "ABOT",
@@ -8585,6 +8573,18 @@
       "logoURI": "https://coin-images.coingecko.com/coins/images/102173853/large/orbxon_160x160.png?1781494646",
       "extensions": {
         "assetType": "etf",
+        "issuer": "Ondo Finance"
+      }
+    },
+    {
+      "chainId": 1,
+      "address": "0xd1c3bf5dde6ee17ae2a472a8c4f0258e0b350cb4",
+      "name": "MaxLinear (Ondo Tokenized)",
+      "symbol": "MXLON",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102173770/large/mxlon_160x160.png?1781494253",
+      "extensions": {
+        "assetType": "stock",
         "issuer": "Ondo Finance"
       }
     },
@@ -21460,5 +21460,5 @@
   ],
   "name": "RWA on Ethereum",
   "logoURI": "https://files.cow.fi/token-lists/images/rwa-list-logo.svg",
-  "timestamp": "2026-12-26T00:22:07.617Z"
+  "timestamp": "2026-12-27T00:22:33.266Z"
 }

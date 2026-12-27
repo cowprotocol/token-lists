@@ -6,7 +6,7 @@
   "version": {
     "major": 2,
     "minor": 4,
-    "patch": 1
+    "patch": 2
   },
   "tokens": [
     {
@@ -422,17 +422,6 @@
     },
     {
       "chainId": 8453,
-      "address": "0x834df4c1d8f51be24322e39e4766697be015512f",
-      "name": "Etherfuse CETES",
-      "symbol": "CETES",
-      "decimals": 6,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/37855/large/cetes.png?1715788161",
-      "extensions": {
-        "assetType": "bond"
-      }
-    },
-    {
-      "chainId": 8453,
       "address": "0x86856814e74456893cfc8946bedcbb472b5fa856",
       "name": "Gold Token",
       "symbol": "GLDT",
@@ -452,6 +441,17 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Coinbase"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x834df4c1d8f51be24322e39e4766697be015512f",
+      "name": "Etherfuse CETES",
+      "symbol": "CETES",
+      "decimals": 6,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/37855/large/cetes.png?1715788161",
+      "extensions": {
+        "assetType": "bond"
       }
     },
     {
@@ -704,11 +704,11 @@
     },
     {
       "chainId": 8453,
-      "address": "0xf9011e88d8f1b5bb9b1f0b3bd604d250cf114afb",
-      "name": "Microsoft (Dinari Tokenized Stock)",
-      "symbol": "MSFT",
+      "address": "0x0f6c508ef7257c4b99bd1bc8aef750da64840813",
+      "name": "Broadcom (Dinari Tokenized Stock)",
+      "symbol": "AVGO",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174912/large/dinari-logo-green-with-margin.png?1785402537",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174952/large/dinari-logo-green-with-margin.png?1785402678",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -716,11 +716,11 @@
     },
     {
       "chainId": 8453,
-      "address": "0x0f6c508ef7257c4b99bd1bc8aef750da64840813",
-      "name": "Broadcom (Dinari Tokenized Stock)",
-      "symbol": "AVGO",
+      "address": "0xf9011e88d8f1b5bb9b1f0b3bd604d250cf114afb",
+      "name": "Microsoft (Dinari Tokenized Stock)",
+      "symbol": "MSFT",
       "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102174952/large/dinari-logo-green-with-margin.png?1785402678",
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102174912/large/dinari-logo-green-with-margin.png?1785402537",
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
@@ -764,18 +764,6 @@
     },
     {
       "chainId": 8453,
-      "address": "0x6aed8b1acfb04f4e0e6db580f12ff41438a394e5",
-      "name": "FGI Industries (ST0x Tokenized Stock)",
-      "symbol": "WTFGI",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102178262/large/FGI.png?1789229573",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "ST0x"
-      }
-    },
-    {
-      "chainId": 8453,
       "address": "0xb200000000000000000000d2f4cf2f7debb244bb",
       "name": "McDonald's Corporation (Coinbase Tokenized Stock)",
       "symbol": "MCDC",
@@ -784,6 +772,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Coinbase"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x6aed8b1acfb04f4e0e6db580f12ff41438a394e5",
+      "name": "FGI Industries (ST0x Tokenized Stock)",
+      "symbol": "WTFGI",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102178262/large/FGI.png?1789229573",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "ST0x"
       }
     },
     {
@@ -1099,6 +1099,18 @@
     },
     {
       "chainId": 8453,
+      "address": "0xb2000000000000000000005ac674f707e357409c",
+      "name": "Nokia Corporation (Coinbase Tokenized Stock)",
+      "symbol": "NOKC",
+      "decimals": 8,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102179462/large/NOKc-icon-200.png?1791884719",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "Coinbase"
+      }
+    },
+    {
+      "chainId": 8453,
       "address": "0x1bc7cd640fba3d157f152665b7bf5cbe4a50d26a",
       "name": "SP Funds S&P World (ex-US) ETF (Dinari Tokenized ETF)",
       "symbol": "SPWO",
@@ -1167,18 +1179,6 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
-      }
-    },
-    {
-      "chainId": 8453,
-      "address": "0xb2000000000000000000005ac674f707e357409c",
-      "name": "Nokia Corporation (Coinbase Tokenized Stock)",
-      "symbol": "NOKC",
-      "decimals": 8,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102179462/large/NOKc-icon-200.png?1791884719",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "Coinbase"
       }
     },
     {
@@ -1710,17 +1710,6 @@
     },
     {
       "chainId": 8453,
-      "address": "0xdec933e2392ad908263e70a386fbf34e703ffe8f",
-      "name": "Wrapped Backed Coinbase Global",
-      "symbol": "WBCOIN",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/54429/large/bCOIN_200p.png?1740041341",
-      "extensions": {
-        "assetType": "stock"
-      }
-    },
-    {
-      "chainId": 8453,
       "address": "0x0709f6caceefd70b867ed3ea278b911238eb7f6f",
       "name": "iShares MSCI Emerging Markets ETF (Dinari Tokenized ETF)",
       "symbol": "EEM",
@@ -1765,6 +1754,17 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0xdec933e2392ad908263e70a386fbf34e703ffe8f",
+      "name": "Wrapped Backed Coinbase Global",
+      "symbol": "WBCOIN",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/54429/large/bCOIN_200p.png?1740041341",
+      "extensions": {
+        "assetType": "stock"
       }
     },
     {
@@ -2105,18 +2105,6 @@
     },
     {
       "chainId": 8453,
-      "address": "0xff05e1bd696900dc6a52ca35ca61bb1024eda8e2",
-      "name": "MicroStrategy Incorporated ST0x",
-      "symbol": "WTMSTR",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102172667/large/MSTR.png?1774599522",
-      "extensions": {
-        "assetType": "stock",
-        "issuer": "ST0x"
-      }
-    },
-    {
-      "chainId": 8453,
       "address": "0xe819553d3c5fd4898e755997e36040a16c35b392",
       "name": "Eli Lilly (Dinari Tokenized Stock)",
       "symbol": "LLY",
@@ -2125,6 +2113,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0xff05e1bd696900dc6a52ca35ca61bb1024eda8e2",
+      "name": "MicroStrategy Incorporated ST0x",
+      "symbol": "WTMSTR",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102172667/large/MSTR.png?1774599522",
+      "extensions": {
+        "assetType": "stock",
+        "issuer": "ST0x"
       }
     },
     {
@@ -2609,18 +2609,6 @@
     },
     {
       "chainId": 8453,
-      "address": "0x1e46d7efef64a833afb1cd49299a7ad5b439f4d8",
-      "name": "iShares Gold Trust (ST0x Tokenized ETF)",
-      "symbol": "WTIAU",
-      "decimals": 18,
-      "logoURI": "https://coin-images.coingecko.com/coins/images/102178290/large/ishares.png?1789234934",
-      "extensions": {
-        "assetType": "etf",
-        "issuer": "ST0x"
-      }
-    },
-    {
-      "chainId": 8453,
       "address": "0x1a91df4a970ebab1bb4af32eb6d10509028ee4b8",
       "name": "Roundhill Memory ETF (ST0x Tokenized ETF)",
       "symbol": "WTDRAM",
@@ -2713,6 +2701,18 @@
       "extensions": {
         "assetType": "stock",
         "issuer": "Dinari"
+      }
+    },
+    {
+      "chainId": 8453,
+      "address": "0x1e46d7efef64a833afb1cd49299a7ad5b439f4d8",
+      "name": "iShares Gold Trust (ST0x Tokenized ETF)",
+      "symbol": "WTIAU",
+      "decimals": 18,
+      "logoURI": "https://coin-images.coingecko.com/coins/images/102178290/large/ishares.png?1789234934",
+      "extensions": {
+        "assetType": "etf",
+        "issuer": "ST0x"
       }
     },
     {
@@ -8769,5 +8769,5 @@
   ],
   "name": "RWA on Base",
   "logoURI": "https://files.cow.fi/token-lists/images/rwa-list-logo.svg",
-  "timestamp": "2026-12-26T00:22:07.643Z"
+  "timestamp": "2026-12-27T00:22:33.286Z"
 }
