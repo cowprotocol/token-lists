@@ -53,15 +53,13 @@ jobs:
           path: ${{ runner.temp }}
           run-id: ${{ inputs.receipt_run_id }}
           github-token: ${{ github.token }}
-      - name: Generate ranking proposal
-        id: generate
+      - name: Generate the ranks
         env:
           DUNE_API_KEY: ${{ secrets.DUNE_API_KEY }}
           SOLANA_EXECUTION_RECEIPT: ${{ runner.temp }}/solana-execution.json
           EXECUTION_ID: ${{ inputs.execution_id }}
         run: |
           yarn solana --refresh-rankings ${EXECUTION_ID:+--execution-id "$EXECUTION_ID"}
-          echo "execution_id=$(jq -r .executionId "$SOLANA_EXECUTION_RECEIPT")" >> "$GITHUB_OUTPUT"
       # Keep the execution ID and settings so a failed run can resume without paying again.
       # Dune results older than 7 days are rejected, so a longer retention would not help.
       - name: Retain execution receipt
@@ -72,35 +70,53 @@ jobs:
           path: ${{ runner.temp }}/solana-execution.json
           if-no-files-found: warn
           retention-days: 7
-      # Use the bot token so the PR triggers CI.
+      # Lets a failed run be resumed without paying for a new execution.
+      - name: Report the execution
+        if: always()
+        env:
+          RECEIPT: ${{ runner.temp }}/solana-execution.json
+        run: |
+          [ -f "$RECEIPT" ] || exit 0
+          {
+            echo "To resume this run, start **Refresh Solana Rankings** manually with"
+            echo "- \`execution_id\`: \`$(jq -r .executionId "$RECEIPT")\`"
+            echo "- \`receipt_run_id\`: \`$GITHUB_RUN_ID\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+      # Nothing else checks the new ranks: the commit below goes straight to main.
+      - name: Validate the new ranks
+        run: RANKING_BASE_REF=HEAD yarn validate:solana
+      # Use the bot token so the push to main triggers the list generation.
       - id: app-token
         uses: actions/create-github-app-token@f8d387b68d61c58ab83c6c016672934102569859 # v3.0.0
         with:
           app-id: ${{ secrets.COW_FE_TOKEN_LIST_UPDATER_APP_ID }}
           private-key: ${{ secrets.COW_FE_TOKEN_LIST_UPDATER_APP_PRIVATE_KEY }}
           permission-contents: write
-          permission-pull-requests: write
-      # Reuse one PR. Review is required before merging the proposed ranks.
-      - name: Open or update the ranking PR
-        uses: peter-evans/create-pull-request@271a8d0340265f705b14b6d32b9829c1cb33d45e # v7.0.8
-        with:
-          token: ${{ steps.app-token.outputs.token }}
-          sign-commits: true
-          base: main
-          branch: automation/solana-rankings
-          commit-message: 'chore: refresh Solana volume rankings'
-          title: 'chore: refresh Solana volume rankings'
-          body: |
-            Refresh ranks using https://dune.com/queries/9087267. Daily lists and Jupiter Shield warnings update separately.
-
-            Review the ranking diff before merging.
-
-            If CI reports that membership changed on main, re-rank against current main without a new paid execution: run **Refresh Solana Rankings** manually with
-            - `execution_id`: `${{ steps.generate.outputs.execution_id }}`
-            - `receipt_run_id`: `${{ github.run_id }}`
-
-            This works for 7 days after the execution; after that, wait for the next weekly run.
-          add-paths: src/public/TokenRanking.1000000001.json
+      - name: Commit the ranks through the API
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          RANKING: src/public/TokenRanking.1000000001.json
+          MEMBERSHIP: src/public/CowSwap.1000000001.json
+          MESSAGE: 'chore: refresh Solana volume rankings'
+        run: |
+          if git diff --quiet -- "$RANKING"; then
+            echo "Ranks did not change"
+            exit 0
+          fi
+          repo="repos/$GITHUB_REPOSITORY"
+          head=$(gh api "$repo/git/ref/heads/main" --jq .object.sha)
+          # The ranks were computed from this checkout. main can move while Dune runs.
+          current=$(gh api "$repo/contents/$MEMBERSHIP?ref=$head" --jq .sha)
+          if [ "$current" != "$(git rev-parse "HEAD:$MEMBERSHIP")" ]; then
+            echo "::error::Membership changed on main while the query ran. Resume this run with the IDs from its summary."
+            exit 1
+          fi
+          base_tree=$(gh api "$repo/git/commits/$head" --jq .tree.sha)
+          tree=$(jq -n --arg base "$base_tree" --arg path "$RANKING" --rawfile content "$RANKING" \
+            '{base_tree: $base, tree: [{path: $path, mode: "100644", type: "blob", content: $content}]}' \
+            | gh api "$repo/git/trees" --input - --jq .sha)
+          commit=$(gh api "$repo/git/commits" -f message="$MESSAGE" -f tree="$tree" -f "parents[]=$head" --jq .sha)
+          gh api -X PATCH "$repo/git/refs/heads/main" -f sha="$commit" -F force=false
 
   report-failure:
     name: Report failure

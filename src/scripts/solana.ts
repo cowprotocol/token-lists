@@ -29,7 +29,7 @@ import { serializeWarningsFile, type TokenWarningsFile } from './solanaWarnings/
  * CoinGecko confirms pricing support and supplies missing logos.
  *
  * Daily runs copy saved ranks by mint. Only --refresh-rankings calls Dune,
- * and that mode changes the separate ranking file for review.
+ * and that mode changes only the separate ranking file.
  */
 
 interface ListConfig {
@@ -296,9 +296,9 @@ function writeSolanaBundle(files: Record<string, string>): void {
 
 const readJson = (name: string) => JSON.parse(fs.readFileSync(path.join(SRC_DIR, name), 'utf8'))
 
-/** PRs validate the candidate against current main; deploys validate the approved public bundle. */
+/** PRs and the weekly job validate the candidate against a base ref; deploys validate the approved public bundle. */
 function validateSolana(): void {
-  // A proposal must use current main's membership, while published lists keep the old ranks.
+  // A candidate must use the base's membership, while published lists keep the old ranks.
   const baseRef = process.env.RANKING_BASE_REF
   if (baseRef && !/^[A-Za-z0-9_./-]+$/.test(baseRef)) throw new Error('Invalid ranking base ref')
   const readBase = (path: string) =>

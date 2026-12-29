@@ -426,7 +426,8 @@ test('explicit ranking mode starts one paid query and changes only review inputs
   })
   const dailyFetch = globalThis.fetch
   let duneFailure = false
-  let duneRows = rows.map((row) => ({ mint: row.mint, volume_90d: row.volume_90d_usd, volume_30d: row.volume_30d_usd }))
+  const toDuneRow = (row) => ({ mint: row.mint, volume_90d: row.volume_90d_usd, volume_30d: row.volume_30d_usd })
+  let duneRows = rows.map(toDuneRow)
   t.mock.method(globalThis, 'fetch', async (input, options = {}) => {
     const url = new URL(input)
     if (url.host !== 'api.dune.com') return dailyFetch(input, options)
@@ -473,8 +474,18 @@ test('explicit ranking mode starts one paid query and changes only review inputs
     assert.deepEqual(f.preserved(), before)
     assert.equal(readFileSync(join(f.root, 'src/public/TokenRanking.1000000001.json'), 'utf8'), approved)
   }
+  // The weekly job commits unreviewed, so a partial Dune result must not replace the ranks.
+  const partialRows = eligibleRows.slice(0, Math.ceil(eligibleRows.length / 2))
+  duneRows = partialRows.map(toDuneRow)
+  await assert.rejects(() => f.refresh(), /Refusing to write TokenRanking\.1000000001\.json: ranked mints dropped/)
+  assert.equal(readFileSync(join(f.root, 'src/public/TokenRanking.1000000001.json'), 'utf8'), approved)
   // A ranking outage does not affect the independent daily path.
   await f.run([], { DUNE_API_KEY: '' })
+  const base = validationBase(f)
+  await f.refresh([], { ALLOW_RANKING_SHRINK: '1' })
+  assert.equal(Object.keys(f.read('TokenRanking.1000000001.json').ranks).length, partialRows.length)
+  // The weekly job validates the refreshed file against the commit it was computed from.
+  await f.run(['--validate'], { RANKING_BASE_REF: base })
 })
 
 for (const expired of [false, true])
