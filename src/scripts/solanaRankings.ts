@@ -6,6 +6,8 @@ import { setTimeout } from 'node:timers/promises'
 import pRetry, { AbortError } from 'p-retry'
 import type { TokenInfo, TokenList } from '@uniswap/token-lists'
 
+import { assertNoMassiveShrink } from './utils/shrinkGuard.js'
+
 export const DUNE_QUERY = {
   id: 9087267,
   version: 1,
@@ -458,7 +460,7 @@ export function prepareSolanaRankings(
   return tokens.map((token) => withTokenRank(token, ranks.get(token.address)))
 }
 
-// A weekly PR changes this one file; daily generation only reads its approved ranks.
+// The weekly refresh changes this one file; daily generation only reads its approved ranks.
 export const SNAPSHOT_PATH = 'src/public/TokenRanking.1000000001.json'
 
 export interface RankingSnapshot {
@@ -538,7 +540,7 @@ export function checkRankingFreshness(): void {
   if (status === 'expired')
     throw new Error(
       `${summary}. The weekly refresh has not landed, so published ranks no longer reflect recent volumes. ` +
-        `Run the Refresh Solana Rankings workflow and merge its proposal.`,
+        `Run the Refresh Solana Rankings workflow.`,
     )
   console.log(summary)
 }
@@ -549,9 +551,7 @@ export function validateRankingCandidate(next: RankingSnapshot, list: TokenList,
   if (rankingFreshness(next) !== 'fresh') throw new Error('Ranking candidate source is stale')
   validateTokens([...list.tokens, ...rwa])
   if (next.eligibleMintsSha256 !== membershipHash(list.tokens)) {
-    throw new Error(
-      'Eligible membership changed on the current base. Regenerate from the existing execution and renew review.',
-    )
+    throw new Error('Eligible membership changed on the current base. Regenerate from the existing execution.')
   }
   const eligible = new Set(list.tokens.map((t) => t.address))
   if (Object.entries(next.ranks).some(([mint, rank]) => !eligible.has(mint) || rank > eligible.size))
@@ -611,7 +611,14 @@ export async function refreshSolanaRankings(executionId?: string): Promise<void>
     ? await pollDuneVolumeSnapshot(executionId, key, loadReceipt(executionId), mints)
     : await executeDuneVolumeSnapshot(key, mints, saveReceipt)
   const candidate = createRankingCandidate(list, rwa.tokens, volume)
-  // Replace the proposal only after the complete result has passed validation.
+  assertNoMassiveShrink({
+    file: 'TokenRanking.1000000001.json',
+    unit: 'ranked mints',
+    previousCount: fs.existsSync(SNAPSHOT_PATH) ? Object.keys(loadApprovedRanking().ranks).length : 0,
+    nextCount: Object.keys(candidate.ranks).length,
+    override: 'ALLOW_RANKING_SHRINK',
+  })
+  // Replace the ranks only after the complete result has passed validation.
   const staged = SNAPSHOT_PATH + '.tmp'
   try {
     fs.writeFileSync(staged, JSON.stringify(candidate, null, 2) + '\n')

@@ -115,11 +115,11 @@ The script generates token list files in `src/public/` for the following network
 
 ### Solana lists
 
-Each week, `yarn solana --refresh-rankings` runs one paid [Dune query](https://dune.com/queries/9087267) and generates `TokenRanking.1000000001.json` from 90-day and 30-day trading volumes. The weekly workflow opens a PR with this file for review.
+Each week, `yarn solana --refresh-rankings` runs one paid [Dune query](https://dune.com/queries/9087267) and generates `TokenRanking.1000000001.json` from 90-day and 30-day trading volumes. The weekly workflow validates this file and commits it straight to `main`, like the daily lists.
 
-The paid execution is saved as a receipt artifact. If the run fails after starting the query, or main's membership changes before the proposal is merged, run **Refresh Solana Rankings** manually with `execution_id` and `receipt_run_id` (the ranking PR body lists both; for a failed run, use its run ID and the `Dune execution:` line from its log). It re-reads the same execution against current main without paying again. Dune results older than 7 days are rejected, so this only works until the next weekly run.
+The paid execution is saved as a receipt artifact. If the run fails after starting the query, or main's membership changes while the query runs, run **Refresh Solana Rankings** manually with `execution_id` and `receipt_run_id` (the failed run's summary lists both). It re-reads the same execution against current main without paying again. Dune results older than 7 days are rejected, so this only works until the next weekly run.
 
-Each day, the workflow runs `yarn solana` on `main` to rebuild `CowSwap.1000000001.json` using the last merged ranks from `TokenRanking.1000000001.json`. It adds and removes tokens using Jupiter safety checks and CoinGecko pricing support, updates token metadata, and refreshes the separate RWA list and Jupiter Shield warnings. Tokens without ranks remain listed. Daily runs do not call Dune. Failed runs are not published.
+Each day, the workflow runs `yarn solana` on `main` to rebuild `CowSwap.1000000001.json` using the last committed ranks from `TokenRanking.1000000001.json`. It adds and removes tokens using Jupiter safety checks and CoinGecko pricing support, updates token metadata, and refreshes the separate RWA list and Jupiter Shield warnings. Tokens without ranks remain listed. Daily runs do not call Dune. Failed runs are not published.
 
 Run either command locally. `yarn solana` uses the ranking file in your checkout, including any unmerged changes.
 
@@ -130,7 +130,7 @@ a base with no snapshot yet, a candidate may only import ranks the published lis
 The first weekly refresh replaces it with a real execution of query 9087267.
 
 ```bash
-# Generate a weekly ranking proposal
+# Generate the weekly ranking file
 DUNE_API_KEY='<key>' yarn solana --refresh-rankings
 # Rebuild the lists and warnings using the current ranking file
 yarn solana
@@ -141,6 +141,9 @@ one go, since that reads as a provider outage rather than hundreds of tokens goi
 override with `ALLOW_LIST_SHRINK=1` and `ALLOW_WARNINGS_SHRINK=1` respectively for a deliberate
 purge. Shield is asked for 30 mints at a time and the run aborts if a response covers fewer mints
 than it asked for, because a dropped mint is indistinguishable from a clean one.
+
+The weekly refresh applies the same 30% rule to the number of ranked mints, since a partial Dune
+result would otherwise replace the ranks unreviewed — override with `ALLOW_RANKING_SHRINK=1`.
 
 Ranks are published even once the weekly refresh is overdue: last week's order beats no order.
 `yarn solana --check-ranking` is the part that complains — it runs as its own daily job and fails,
